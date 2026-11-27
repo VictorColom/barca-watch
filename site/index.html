@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b18">
+  <meta name="description" content="Calendario, risultati, classifiche e notizie della prima squadra maschile del FC Barcelona.">
+  <title>Barça Watch · FC Barcelona</title>
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <a class="brand" href="#copertina" aria-label="Barça Watch, inizio">
+        <span class="brand-mark" aria-hidden="true"></span><span>BARÇA <b>WATCH</b></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigazione principale">
+        <a href="#competizioni">Competizioni</a><a href="#partite">Partite</a><a href="#statistiche">Statistiche</a><a href="#news">News</a><a href="#curiosita">Curiosità</a>
+      </nav>
+      <span id="season" class="season" hidden></span>
+    </div>
+  </header>
+  <main id="contenuto" class="shell">
+    <section class="hero" id="copertina" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow hero-label">Prima squadra maschile</p>
+        <h1 id="hero-title">FC <em>BARCELONA</em></h1>
+        <p>Partite, risultati e notizie della stagione blaugrana.</p>
+        <a class="button button-primary" href="#partite">Vedi le prossime partite</a>
+      </div>
+      <div class="next-card" id="next-card" aria-live="polite">
+        <p class="eyebrow">Prossima partita</p><p>Caricamento del calendario…</p>
+      </div>
+    </section>
+    <p class="data-status" id="data-status" role="status"></p>
+    <noscript><p class="empty">Attiva JavaScript per consultare i dati oppure visita il <a href="https://www.fcbarcelona.com/en/football/first-team/schedule">calendario ufficiale</a>.</p></noscript>
+    <section class="section" id="competizioni" aria-labelledby="competizioni-title">
+      <div class="section-heading"><div><p class="eyebrow">La stagione del Barça</p><h2 id="competizioni-title">Competizioni</h2></div></div>
+      <div class="competition-grid" id="competition-grid"></div>
+      <div class="competition-panel panel" id="competition-panel" hidden></div>
+    </section>
+    <section class="section" id="partite" aria-labelledby="partite-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">Calendario</p><h2 id="partite-title">Prossime partite</h2></div>
+        <div class="section-actions"><a class="button button-outline" id="calendar-feed" href="./data/barca.ics" download="barca.ics">Scarica calendario .ics</a><button class="button button-outline" type="button" id="copy-feed">Copia link abbonamento</button></div>
+      </div>
+      <p class="supporting" id="calendar-help">Orari italiani. Aggiungi una singola partita oppure abbonati al calendario con il link per ricevere gli aggiornamenti.</p>
+      <p class="calendar-status" id="calendar-status" role="status"></p>
+      <div class="filters" id="filters" aria-label="Filtra le partite per competizione"></div>
+      <div id="fixtures" class="fixture-list panel"></div>
+      <p class="list-footer" id="list-footer" hidden><button id="more-fixtures" class="button button-outline" type="button">Mostra altre partite</button></p>
+    </section>
+    <section class="section" id="statistiche" aria-labelledby="statistiche-title">
+      <div class="section-heading"><div><p class="eyebrow">Il Barça in numeri</p><h2 id="statistiche-title">Statistiche</h2></div></div>
+      <div class="filters" id="stats-filters" aria-label="Filtra le statistiche per competizione"></div>
+      <div id="stats" class="stats-grid"></div>
+    </section>
+    <div class="editorial-grid">
+      <section class="section" id="news" aria-labelledby="news-title">
+        <div class="section-heading"><div><p class="eyebrow">Dal club</p><h2 id="news-title">Ultime notizie</h2></div></div>
+        <div id="news-list" class="news-list"></div>
+        <p class="list-footer"><a class="text-link" href="https://www.fcbarcelona.com/en/football/first-team/news">Tutte le notizie sul sito ufficiale</a></p>
+      </section>
+      <section class="section" id="curiosita" aria-labelledby="curiosita-title">
+        <div class="section-heading"><div><p class="eyebrow">Storia blaugrana</p><h2 id="curiosita-title">Lo sapevi?</h2></div></div>
+        <div id="facts" class="fact-list"></div>
+      </section>
+    </div>
+  </main>
+  <dialog id="calendar-dialog" aria-labelledby="calendar-title">
+    <form method="dialog"><button type="submit" class="button button-outline dialog-close" aria-label="Chiudi">×</button></form>
+    <h2 id="calendar-title">Aggiungi al calendario</h2>
+    <p id="calendar-match"></p>
+    <div class="section-actions"><a class="button button-primary" id="google-event" target="_blank" rel="noopener">Google Calendar</a><a class="button button-outline" id="download-event">Scarica .ics</a></div>
+  </dialog>
+  <footer class="footer"><div class="shell footer-inner">
+    <a href="#copertina" class="brand"><span class="brand-mark" aria-hidden="true"></span><span>BARÇA <b>WATCH</b></span></a>
+    <p>Progetto indipendente per i tifosi del FC Barcelona.</p>
+    <a class="text-link" href="https://github.com/VictorColom/barca-watch">Codice su GitHub</a>
+  </div></footer>
+</body>
+</html>

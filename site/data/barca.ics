@@ -1,0 +1,281 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Barca Watch//Calendario FC Barcelona//IT
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Barça Watch · FC Barcelona
+BEGIN:VEVENT
+UID:barca-138293@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260823T193000Z
+DTEND:20260823T213000Z
+SUMMARY:Elche – FC Barcelona
+LOCATION:Martínez Valero
+URL:https://www.fcbarcelona.com/en/matches/138293/elche-fc-barcelona-la-lig
+ a-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138283@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260827T190000Z
+DTEND:20260827T210000Z
+SUMMARY:FC Barcelona – Athletic Club
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138283/fc-barcelona-athletic-clu
+ b-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138302@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260831T193000Z
+DTEND:20260831T213000Z
+SUMMARY:FC Barcelona – Rayo Vallecano
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138302/fc-barcelona-rayo-valleca
+ no-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138319@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260906T141500Z
+DTEND:20260906T161500Z
+SUMMARY:Valencia CF – FC Barcelona
+LOCATION:Mestalla
+URL:https://www.fcbarcelona.com/en/matches/138319/valencia-cf-fc-barcelona-
+ la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141452@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260909T164500Z
+DTEND:20260909T184500Z
+SUMMARY:FC Barcelona – Feyenoord
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/141452/fc-barcelona-feyenoord-ue
+ fa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138324@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260913T141500Z
+DTEND:20260913T161500Z
+SUMMARY:Levante – FC Barcelona
+LOCATION:Ciutat de Valencia
+URL:https://www.fcbarcelona.com/en/matches/138324/levante-fc-barcelona-la-l
+ iga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138333@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260916T193000Z
+DTEND:20260916T213000Z
+SUMMARY:FC Barcelona – Racing de Santander
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138333/fc-barcelona-racing-de-sa
+ ntander-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138348@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20260919T190000Z
+DTEND:20260919T210000Z
+SUMMARY:Sevilla – FC Barcelona
+LOCATION:Ramón Sánchez-Pizjuán
+URL:https://www.fcbarcelona.com/en/matches/138348/sevilla-fc-barcelona-la-l
+ iga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138352@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261010T163000Z
+DTEND:20261010T183000Z
+SUMMARY:FC Barcelona – Getafe
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138352/fc-barcelona-getafe-la-li
+ ga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141466@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261013T190000Z
+DTEND:20261013T210000Z
+SUMMARY:Galatasaray – FC Barcelona
+LOCATION:RAMS Park
+URL:https://www.fcbarcelona.com/en/matches/141466/galatasaray-fc-barcelona-
+ uefa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138367@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261017T163000Z
+DTEND:20261017T183000Z
+SUMMARY:Real Betis – FC Barcelona
+LOCATION:Estadio La Cartuja de Sevilla
+URL:https://www.fcbarcelona.com/en/matches/138367/real-betis-fc-barcelona-l
+ a-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141487@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261020T190000Z
+DTEND:20261020T210000Z
+SUMMARY:Paris Saint Germain – FC Barcelona
+LOCATION:Parc des Princes
+URL:https://www.fcbarcelona.com/en/matches/141487/paris-saint-germain-fc-ba
+ rcelona-uefa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138374@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261025T200000Z
+DTEND:20261025T220000Z
+SUMMARY:FC Barcelona – Real Madrid
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138374/fc-barcelona-real-madrid-
+ la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138382@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261031T200000Z
+DTEND:20261031T220000Z
+SUMMARY:FC Barcelona – Alavés
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138382/fc-barcelona-alaves-la-li
+ ga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141501@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261103T200000Z
+DTEND:20261103T220000Z
+SUMMARY:FC Barcelona – Aston Villa
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/141501/fc-barcelona-aston-villa-
+ uefa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138391@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261108T200000Z
+DTEND:20261108T220000Z
+SUMMARY:Atlético Madrid – FC Barcelona
+LOCATION:Riyadh Air Metropolitano
+URL:https://www.fcbarcelona.com/en/matches/138391/atletico-madrid-fc-barcel
+ ona-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138403@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261122T130000Z
+DTEND:20261122T150000Z
+SUMMARY:FC Barcelona – Villarreal
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138403/fc-barcelona-villarreal-l
+ a-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141532@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261125T174500Z
+DTEND:20261125T194500Z
+SUMMARY:Sabah – FC Barcelona
+LOCATION:Baku Olympic Stadium
+URL:https://www.fcbarcelona.com/en/matches/141532/sabah-fc-barcelona-uefa-c
+ hampions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138412@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261129T151500Z
+DTEND:20261129T171500Z
+SUMMARY:Deportivo de La Coruña – FC Barcelona
+LOCATION:ABANCA-Riazor
+URL:https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc
+ -barcelona-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138503@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261202T203000Z
+DTEND:20261202T223000Z
+SUMMARY:FC Barcelona – Atlético Madrid
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-mad
+ rid-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138424@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261205T200000Z
+DTEND:20261205T220000Z
+SUMMARY:FC Barcelona – Celta de Vigo
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/138424/fc-barcelona-celta-de-vig
+ o-la-liga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141538@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261208T200000Z
+DTEND:20261208T220000Z
+SUMMARY:FC Barcelona – Manchester City
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-c
+ ity-uefa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-138436@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20261212T173000Z
+DTEND:20261212T193000Z
+SUMMARY:Málaga – FC Barcelona
+LOCATION:La Rosaleda
+URL:https://www.fcbarcelona.com/en/matches/138436/malaga-fc-barcelona-la-li
+ ga-2026-2027
+DESCRIPTION:La Liga
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141570@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20270120T200000Z
+DTEND:20270120T220000Z
+SUMMARY:Sporting Lisbon – FC Barcelona
+LOCATION:Estádio José Alvalade
+URL:https://www.fcbarcelona.com/en/matches/141570/sporting-lisbon-fc-barcel
+ ona-uefa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+BEGIN:VEVENT
+UID:barca-141574@barca-watch
+DTSTAMP:20261127T171702Z
+DTSTART:20270127T200000Z
+DTEND:20270127T220000Z
+SUMMARY:FC Barcelona – Como 1907
+LOCATION:Spotify Camp Nou
+URL:https://www.fcbarcelona.com/en/matches/141574/fc-barcelona-como-1907-ue
+ fa-champions-league-2026-2027
+DESCRIPTION:Champions League
+END:VEVENT
+END:VCALENDAR

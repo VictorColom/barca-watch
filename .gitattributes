@@ -1,0 +1,2 @@
+* text=auto eol=lf
+site/data/*.ics -text !eol whitespace=cr-at-eol

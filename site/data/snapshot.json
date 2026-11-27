@@ -1,0 +1,4136 @@
+{
+  "champions": {
+    "items": [
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 8,
+        "gd": 10,
+        "gf": 18,
+        "losses": 0,
+        "played": 5,
+        "points": 15,
+        "position": 1,
+        "team": "Real Madrid",
+        "wins": 5
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 7,
+        "gd": 15,
+        "gf": 22,
+        "losses": 0,
+        "played": 5,
+        "points": 13,
+        "position": 2,
+        "team": "Paris Saint-Germain",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 6,
+        "gd": 14,
+        "gf": 20,
+        "losses": 1,
+        "played": 5,
+        "points": 12,
+        "position": 3,
+        "team": "Como",
+        "wins": 4
+      },
+      {
+        "barca": true,
+        "draws": 0,
+        "ga": 7,
+        "gd": 11,
+        "gf": 18,
+        "losses": 1,
+        "played": 5,
+        "points": 12,
+        "position": 4,
+        "team": "FC Barcelona",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 10,
+        "gd": 7,
+        "gf": 17,
+        "losses": 1,
+        "played": 5,
+        "points": 12,
+        "position": 5,
+        "team": "Liverpool",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 6,
+        "gd": 4,
+        "gf": 10,
+        "losses": 1,
+        "played": 5,
+        "points": 12,
+        "position": 6,
+        "team": "Real Betis",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 4,
+        "gd": 5,
+        "gf": 9,
+        "losses": 0,
+        "played": 5,
+        "points": 11,
+        "position": 7,
+        "team": "Arsenal",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 9,
+        "gd": 5,
+        "gf": 14,
+        "losses": 1,
+        "played": 5,
+        "points": 10,
+        "position": 8,
+        "team": "Manchester City",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 6,
+        "gd": 4,
+        "gf": 10,
+        "losses": 1,
+        "played": 5,
+        "points": 10,
+        "position": 9,
+        "team": "Sporting CP",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 6,
+        "gd": 2,
+        "gf": 8,
+        "losses": 1,
+        "played": 5,
+        "points": 10,
+        "position": 10,
+        "team": "Borussia Dortmund",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 7,
+        "gd": 5,
+        "gf": 12,
+        "losses": 2,
+        "played": 5,
+        "points": 9,
+        "position": 11,
+        "team": "Aston Villa",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 6,
+        "gd": 4,
+        "gf": 10,
+        "losses": 2,
+        "played": 5,
+        "points": 9,
+        "position": 12,
+        "team": "Internazionale",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 10,
+        "gd": 1,
+        "gf": 11,
+        "losses": 2,
+        "played": 5,
+        "points": 9,
+        "position": 13,
+        "team": "Club Brugge",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 9,
+        "gd": 0,
+        "gf": 9,
+        "losses": 2,
+        "played": 5,
+        "points": 9,
+        "position": 14,
+        "team": "Galatasaray",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 7,
+        "gd": 6,
+        "gf": 13,
+        "losses": 1,
+        "played": 5,
+        "points": 8,
+        "position": 15,
+        "team": "Bayern Munich",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 11,
+        "gd": -4,
+        "gf": 7,
+        "losses": 1,
+        "played": 5,
+        "points": 8,
+        "position": 16,
+        "team": "Fenerbahce",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 6,
+        "gd": 1,
+        "gf": 7,
+        "losses": 2,
+        "played": 5,
+        "points": 7,
+        "position": 17,
+        "team": "VfB Stuttgart",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 5,
+        "gd": 1,
+        "gf": 6,
+        "losses": 2,
+        "played": 5,
+        "points": 7,
+        "position": 18,
+        "team": "Atlético Madrid",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 10,
+        "gd": 0,
+        "gf": 10,
+        "losses": 2,
+        "played": 5,
+        "points": 7,
+        "position": 19,
+        "team": "Manchester United",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 9,
+        "gd": -4,
+        "gf": 5,
+        "losses": 2,
+        "played": 5,
+        "points": 7,
+        "position": 20,
+        "team": "Bodo/Glimt",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 10,
+        "gd": 0,
+        "gf": 10,
+        "losses": 3,
+        "played": 5,
+        "points": 6,
+        "position": 21,
+        "team": "LASK Linz",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 7,
+        "gd": 0,
+        "gf": 7,
+        "losses": 3,
+        "played": 5,
+        "points": 6,
+        "position": 22,
+        "team": "FC Porto",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 12,
+        "gd": -4,
+        "gf": 8,
+        "losses": 3,
+        "played": 5,
+        "points": 6,
+        "position": 23,
+        "team": "RB Leipzig",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 14,
+        "gd": -5,
+        "gf": 9,
+        "losses": 3,
+        "played": 5,
+        "points": 6,
+        "position": 24,
+        "team": "Villarreal",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 10,
+        "gd": 2,
+        "gf": 12,
+        "losses": 2,
+        "played": 5,
+        "points": 5,
+        "position": 25,
+        "team": "AS Roma",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 5,
+        "gd": -1,
+        "gf": 4,
+        "losses": 3,
+        "played": 5,
+        "points": 4,
+        "position": 26,
+        "team": "Shakhtar Donetsk",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 12,
+        "gd": -3,
+        "gf": 9,
+        "losses": 3,
+        "played": 5,
+        "points": 4,
+        "position": 27,
+        "team": "Viking FK",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 13,
+        "gd": -5,
+        "gf": 8,
+        "losses": 3,
+        "played": 5,
+        "points": 4,
+        "position": 28,
+        "team": "Napoli",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 11,
+        "gd": -5,
+        "gf": 6,
+        "losses": 3,
+        "played": 5,
+        "points": 4,
+        "position": 29,
+        "team": "Lille",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 9,
+        "gd": -5,
+        "gf": 4,
+        "losses": 3,
+        "played": 5,
+        "points": 4,
+        "position": 30,
+        "team": "PSV Eindhoven",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 12,
+        "gd": -7,
+        "gf": 5,
+        "losses": 4,
+        "played": 5,
+        "points": 3,
+        "position": 31,
+        "team": "AEK Athens",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 12,
+        "gd": -8,
+        "gf": 4,
+        "losses": 4,
+        "played": 5,
+        "points": 3,
+        "position": 32,
+        "team": "Feyenoord Rotterdam",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 14,
+        "gd": -9,
+        "gf": 5,
+        "losses": 4,
+        "played": 5,
+        "points": 3,
+        "position": 33,
+        "team": "Sabah FK",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 19,
+        "gd": -14,
+        "gf": 5,
+        "losses": 4,
+        "played": 5,
+        "points": 3,
+        "position": 34,
+        "team": "Lens",
+        "wins": 1
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 10,
+        "gd": -5,
+        "gf": 5,
+        "losses": 4,
+        "played": 5,
+        "points": 1,
+        "position": 35,
+        "team": "Slavia Prague",
+        "wins": 0
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 19,
+        "gd": -18,
+        "gf": 1,
+        "losses": 5,
+        "played": 5,
+        "points": 0,
+        "position": 36,
+        "team": "Slovan Bratislava",
+        "wins": 0
+      }
+    ],
+    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+  },
+  "liga": {
+    "items": [
+      {
+        "barca": true,
+        "draws": 0,
+        "ga": 15,
+        "gd": 36,
+        "gf": 51,
+        "losses": 1,
+        "played": 13,
+        "points": 36,
+        "position": 1,
+        "team": "FC Barcelona",
+        "wins": 12
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 11,
+        "gd": 22,
+        "gf": 33,
+        "losses": 2,
+        "played": 13,
+        "points": 33,
+        "position": 2,
+        "team": "Real Madrid",
+        "wins": 11
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 10,
+        "gd": 16,
+        "gf": 26,
+        "losses": 2,
+        "played": 13,
+        "points": 31,
+        "position": 3,
+        "team": "Atlético Madrid",
+        "wins": 10
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 16,
+        "gd": 5,
+        "gf": 21,
+        "losses": 2,
+        "played": 13,
+        "points": 27,
+        "position": 4,
+        "team": "Real Betis",
+        "wins": 8
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 23,
+        "gd": 0,
+        "gf": 23,
+        "losses": 5,
+        "played": 13,
+        "points": 22,
+        "position": 5,
+        "team": "Real Sociedad",
+        "wins": 7
+      },
+      {
+        "barca": false,
+        "draws": 4,
+        "ga": 20,
+        "gd": -2,
+        "gf": 18,
+        "losses": 4,
+        "played": 13,
+        "points": 19,
+        "position": 6,
+        "team": "Sevilla",
+        "wins": 5
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 32,
+        "gd": -12,
+        "gf": 20,
+        "losses": 6,
+        "played": 13,
+        "points": 17,
+        "position": 7,
+        "team": "Racing de Santander",
+        "wins": 5
+      },
+      {
+        "barca": false,
+        "draws": 4,
+        "ga": 12,
+        "gd": 3,
+        "gf": 15,
+        "losses": 4,
+        "played": 12,
+        "points": 16,
+        "position": 8,
+        "team": "Athletic Club",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 4,
+        "ga": 18,
+        "gd": 0,
+        "gf": 18,
+        "losses": 5,
+        "played": 13,
+        "points": 16,
+        "position": 9,
+        "team": "Alavés",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 18,
+        "gd": 1,
+        "gf": 19,
+        "losses": 6,
+        "played": 13,
+        "points": 15,
+        "position": 10,
+        "team": "Villarreal",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 14,
+        "gd": 0,
+        "gf": 14,
+        "losses": 6,
+        "played": 13,
+        "points": 15,
+        "position": 11,
+        "team": "Espanyol",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 6,
+        "ga": 17,
+        "gd": -1,
+        "gf": 16,
+        "losses": 4,
+        "played": 13,
+        "points": 15,
+        "position": 12,
+        "team": "Deportivo de La Coruña",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 23,
+        "gd": -10,
+        "gf": 13,
+        "losses": 6,
+        "played": 13,
+        "points": 15,
+        "position": 13,
+        "team": "Osasuna",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 7,
+        "ga": 12,
+        "gd": -1,
+        "gf": 11,
+        "losses": 4,
+        "played": 13,
+        "points": 13,
+        "position": 14,
+        "team": "Celta de Vigo",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 6,
+        "ga": 22,
+        "gd": -5,
+        "gf": 17,
+        "losses": 5,
+        "played": 13,
+        "points": 12,
+        "position": 15,
+        "team": "Levante",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 22,
+        "gd": -7,
+        "gf": 15,
+        "losses": 6,
+        "played": 12,
+        "points": 12,
+        "position": 16,
+        "team": "Rayo Vallecano",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 20,
+        "gd": -11,
+        "gf": 9,
+        "losses": 7,
+        "played": 13,
+        "points": 12,
+        "position": 17,
+        "team": "Valencia CF",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 21,
+        "gd": -13,
+        "gf": 8,
+        "losses": 7,
+        "played": 13,
+        "points": 12,
+        "position": 18,
+        "team": "Getafe",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 5,
+        "ga": 21,
+        "gd": -6,
+        "gf": 15,
+        "losses": 6,
+        "played": 13,
+        "points": 11,
+        "position": 19,
+        "team": "Elche",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 5,
+        "ga": 24,
+        "gd": -15,
+        "gf": 9,
+        "losses": 8,
+        "played": 13,
+        "points": 5,
+        "position": 20,
+        "team": "Málaga",
+        "wins": 0
+      }
+    ],
+    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+  },
+  "news": {
+    "items": [
+      {
+        "date": "2026-11-27",
+        "title": "Àlex Campos: 'My childhood dream has come true'",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615398/alex-campos-my-childhood-dream-has-come-true"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "When and where to watch Deportivo v Barça",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615039/when-and-where-to-watch-deportivo-de-a-coruna-v-fc-barcelona"
+      },
+      {
+        "date": "2026-11-27",
+        "title": "Back to work as Rodri returns",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615404/rodri-back-with-the-group-as-barca-return-to-work"
+      },
+      {
+        "date": "2026-11-26",
+        "title": "Medical update on Balde",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615012/medical-update-on-balde"
+      },
+      {
+        "date": "2026-11-26",
+        "title": "Gordon rules in Baku",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4614985/gordon-rules-in-baku"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "Àlex Campos makes his Barça first team debut",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4614680/alex-campos-makes-his-fc-barcelona-first-team-debut"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "Sabah 1-4 Barça: Gordon strikes again in Baku",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4614625/sabah-1-4-fc-barcelona-gordon-strikes-again-in-baku"
+      },
+      {
+        "date": "2026-11-25",
+        "title": "PREVIEW | Sabah v Barça",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613170/preview-sabah-v-fc-barcelona"
+      },
+      {
+        "date": "2026-11-24",
+        "title": "Training at Baku Olympic Stadium",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613944/training-at-baku-olympic-stadium"
+      },
+      {
+        "date": "2026-11-24",
+        "title": "'We have to go out with the right attitude'",
+        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613908/hansi-flick-we-have-to-go-out-with-the-right-attitude"
+      }
+    ],
+    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+  },
+  "results": {
+    "items": [
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "SAB",
+          "BCN"
+        ],
+        "competition": "champions",
+        "date": "2026-11-25",
+        "home": "Sabah",
+        "id": "141532",
+        "kickoff": "2026-11-25T17:45:00+00:00",
+        "round": "Matchday 5",
+        "score": [
+          1,
+          4
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/141532/sabah-fc-barcelona-uefa-champions-league-2026-2027",
+        "venue": "Baku Olympic Stadium"
+      },
+      {
+        "away": "Villarreal",
+        "badges": [
+          "BCN",
+          "VIL"
+        ],
+        "competition": "liga",
+        "date": "2026-11-22",
+        "home": "FC Barcelona",
+        "id": "138403",
+        "kickoff": "2026-11-22T13:00:00+00:00",
+        "round": "Matchday 13",
+        "score": [
+          3,
+          2
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138403/fc-barcelona-villarreal-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "ATM",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-11-08",
+        "home": "Atlético Madrid",
+        "id": "138391",
+        "kickoff": "2026-11-08T20:00:00+00:00",
+        "round": "Matchday 12",
+        "score": [
+          1,
+          2
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138391/atletico-madrid-fc-barcelona-la-liga-2026-2027",
+        "venue": "Riyadh Air Metropolitano"
+      },
+      {
+        "away": "Aston Villa",
+        "badges": [
+          "BCN",
+          "AVL"
+        ],
+        "competition": "champions",
+        "date": "2026-11-03",
+        "home": "FC Barcelona",
+        "id": "141501",
+        "kickoff": "2026-11-03T20:00:00+00:00",
+        "round": "Matchday 4",
+        "score": [
+          3,
+          0
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/141501/fc-barcelona-aston-villa-uefa-champions-league-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Alavés",
+        "badges": [
+          "BCN",
+          "CDA"
+        ],
+        "competition": "liga",
+        "date": "2026-10-31",
+        "home": "FC Barcelona",
+        "id": "138382",
+        "kickoff": "2026-10-31T20:00:00+00:00",
+        "round": "Matchday 11",
+        "score": [
+          6,
+          1
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138382/fc-barcelona-alaves-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Real Madrid",
+        "badges": [
+          "BCN",
+          "RMD"
+        ],
+        "competition": "liga",
+        "date": "2026-10-25",
+        "home": "FC Barcelona",
+        "id": "138374",
+        "kickoff": "2026-10-25T20:00:00+00:00",
+        "round": "Matchday 10",
+        "score": [
+          1,
+          2
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138374/fc-barcelona-real-madrid-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "PSG",
+          "BCN"
+        ],
+        "competition": "champions",
+        "date": "2026-10-20",
+        "home": "Paris Saint Germain",
+        "id": "141487",
+        "kickoff": "2026-10-20T19:00:00+00:00",
+        "round": "Matchday 3",
+        "score": [
+          4,
+          2
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/141487/paris-saint-germain-fc-barcelona-uefa-champions-league-2026-2027",
+        "venue": "Parc des Princes"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "BET",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-10-17",
+        "home": "Real Betis",
+        "id": "138367",
+        "kickoff": "2026-10-17T16:30:00+00:00",
+        "round": "Matchday 9",
+        "score": [
+          2,
+          5
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138367/real-betis-fc-barcelona-la-liga-2026-2027",
+        "venue": "Estadio La Cartuja de Sevilla"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "GAL",
+          "BCN"
+        ],
+        "competition": "champions",
+        "date": "2026-10-13",
+        "home": "Galatasaray",
+        "id": "141466",
+        "kickoff": "2026-10-13T19:00:00+00:00",
+        "round": "Matchday 2",
+        "score": [
+          1,
+          4
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/141466/galatasaray-fc-barcelona-uefa-champions-league-2026-2027",
+        "venue": "RAMS Park"
+      },
+      {
+        "away": "Getafe",
+        "badges": [
+          "BCN",
+          "GET"
+        ],
+        "competition": "liga",
+        "date": "2026-10-10",
+        "home": "FC Barcelona",
+        "id": "138352",
+        "kickoff": "2026-10-10T16:30:00+00:00",
+        "round": "Matchday 8",
+        "score": [
+          3,
+          0
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138352/fc-barcelona-getafe-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "SEV",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-09-19",
+        "home": "Sevilla",
+        "id": "138348",
+        "kickoff": "2026-09-19T19:00:00+00:00",
+        "round": "Matchday 7",
+        "score": [
+          1,
+          3
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138348/sevilla-fc-barcelona-la-liga-2026-2027",
+        "venue": "Ramón Sánchez-Pizjuán"
+      },
+      {
+        "away": "Racing de Santander",
+        "badges": [
+          "BCN",
+          "RAC"
+        ],
+        "competition": "liga",
+        "date": "2026-09-16",
+        "home": "FC Barcelona",
+        "id": "138333",
+        "kickoff": "2026-09-16T19:30:00+00:00",
+        "round": "Matchday 6",
+        "score": [
+          7,
+          2
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138333/fc-barcelona-racing-de-santander-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "LEV",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-09-13",
+        "home": "Levante",
+        "id": "138324",
+        "kickoff": "2026-09-13T14:15:00+00:00",
+        "round": "Matchday 5",
+        "score": [
+          2,
+          4
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138324/levante-fc-barcelona-la-liga-2026-2027",
+        "venue": "Ciutat de Valencia"
+      },
+      {
+        "away": "Feyenoord",
+        "badges": [
+          "BCN",
+          "FEY"
+        ],
+        "competition": "champions",
+        "date": "2026-09-09",
+        "home": "FC Barcelona",
+        "id": "141452",
+        "kickoff": "2026-09-09T16:45:00+00:00",
+        "round": "Matchday 1",
+        "score": [
+          5,
+          1
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/141452/fc-barcelona-feyenoord-uefa-champions-league-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "VAL",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-09-06",
+        "home": "Valencia CF",
+        "id": "138319",
+        "kickoff": "2026-09-06T14:15:00+00:00",
+        "round": "Matchday 4",
+        "score": [
+          0,
+          5
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138319/valencia-cf-fc-barcelona-la-liga-2026-2027",
+        "venue": "Mestalla"
+      },
+      {
+        "away": "Rayo Vallecano",
+        "badges": [
+          "BCN",
+          "RAY"
+        ],
+        "competition": "liga",
+        "date": "2026-08-31",
+        "home": "FC Barcelona",
+        "id": "138302",
+        "kickoff": "2026-08-31T19:30:00+00:00",
+        "round": "Matchday 3",
+        "score": [
+          5,
+          2
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138302/fc-barcelona-rayo-vallecano-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Athletic Club",
+        "badges": [
+          "BCN",
+          "ATH"
+        ],
+        "competition": "liga",
+        "date": "2026-08-27",
+        "home": "FC Barcelona",
+        "id": "138283",
+        "kickoff": "2026-08-27T19:00:00+00:00",
+        "round": "Matchday 1",
+        "score": [
+          2,
+          0
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138283/fc-barcelona-athletic-club-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "ELC",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-08-23",
+        "home": "Elche",
+        "id": "138293",
+        "kickoff": "2026-08-23T19:30:00+00:00",
+        "round": "Matchday 2",
+        "score": [
+          0,
+          5
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138293/elche-fc-barcelona-la-liga-2026-2027",
+        "venue": "Martínez Valero"
+      }
+    ],
+    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+  },
+  "schedule": {
+    "items": [
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "DEP",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-11-29",
+        "home": "Deportivo de La Coruña",
+        "id": "138412",
+        "kickoff": "2026-11-29T15:15:00+00:00",
+        "round": "Matchday 14",
+        "url": "https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027",
+        "venue": "ABANCA-Riazor"
+      },
+      {
+        "away": "Atlético Madrid",
+        "badges": [
+          "BCN",
+          "ATM"
+        ],
+        "competition": "liga",
+        "date": "2026-12-02",
+        "home": "FC Barcelona",
+        "id": "138503",
+        "kickoff": "2026-12-02T20:30:00+00:00",
+        "round": "Matchday 23",
+        "url": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-madrid-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Celta de Vigo",
+        "badges": [
+          "BCN",
+          "CLV"
+        ],
+        "competition": "liga",
+        "date": "2026-12-05",
+        "home": "FC Barcelona",
+        "id": "138424",
+        "kickoff": "2026-12-05T20:00:00+00:00",
+        "round": "Matchday 15",
+        "url": "https://www.fcbarcelona.com/en/matches/138424/fc-barcelona-celta-de-vigo-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Manchester City",
+        "badges": [
+          "BCN",
+          "MCI"
+        ],
+        "competition": "champions",
+        "date": "2026-12-08",
+        "home": "FC Barcelona",
+        "id": "141538",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "round": "Matchday 6",
+        "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "MAL",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-12-12",
+        "home": "Málaga",
+        "id": "138436",
+        "kickoff": "2026-12-12T17:30:00+00:00",
+        "round": "Matchday 16",
+        "url": "https://www.fcbarcelona.com/en/matches/138436/malaga-fc-barcelona-la-liga-2026-2027",
+        "venue": "La Rosaleda"
+      },
+      {
+        "away": "Real Sociedad",
+        "badges": [
+          "BCN",
+          "RSO"
+        ],
+        "competition": "liga",
+        "date": "2026-12-20",
+        "home": "FC Barcelona",
+        "id": "138443",
+        "kickoff": null,
+        "round": "Matchday 17",
+        "url": "https://www.fcbarcelona.com/en/matches/138443/fc-barcelona-real-sociedad-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "ESP",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-01-03",
+        "home": "Espanyol",
+        "id": "138452",
+        "kickoff": null,
+        "round": "Matchday 18",
+        "url": "https://www.fcbarcelona.com/en/matches/138452/espanyol-fc-barcelona-la-liga-2026-2027",
+        "venue": "Stage Front Stadium"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "OSA",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-01-10",
+        "home": "Osasuna",
+        "id": "138467",
+        "kickoff": null,
+        "round": "Matchday 19",
+        "url": "https://www.fcbarcelona.com/en/matches/138467/osasuna-fc-barcelona-la-liga-2026-2027",
+        "venue": "El Sadar"
+      },
+      {
+        "away": "Elche",
+        "badges": [
+          "BCN",
+          "ELC"
+        ],
+        "competition": "liga",
+        "date": "2027-01-17",
+        "home": "FC Barcelona",
+        "id": "138472",
+        "kickoff": null,
+        "round": "Matchday 20",
+        "url": "https://www.fcbarcelona.com/en/matches/138472/fc-barcelona-elche-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "SCP",
+          "BCN"
+        ],
+        "competition": "champions",
+        "date": "2027-01-20",
+        "home": "Sporting Lisbon",
+        "id": "141570",
+        "kickoff": "2027-01-20T20:00:00+00:00",
+        "round": "Matchday 7",
+        "url": "https://www.fcbarcelona.com/en/matches/141570/sporting-lisbon-fc-barcelona-uefa-champions-league-2026-2027",
+        "venue": "Estádio José Alvalade"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "CDA",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-01-24",
+        "home": "Alavés",
+        "id": "138481",
+        "kickoff": null,
+        "round": "Matchday 21",
+        "url": "https://www.fcbarcelona.com/en/matches/138481/alaves-fc-barcelona-la-liga-2026-2027",
+        "venue": "Mendizorroza"
+      },
+      {
+        "away": "Como 1907",
+        "badges": [
+          "BCN",
+          "COM"
+        ],
+        "competition": "champions",
+        "date": "2027-01-27",
+        "home": "FC Barcelona",
+        "id": "141574",
+        "kickoff": "2027-01-27T20:00:00+00:00",
+        "round": "Matchday 8",
+        "url": "https://www.fcbarcelona.com/en/matches/141574/fc-barcelona-como-1907-uefa-champions-league-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Valencia CF",
+        "badges": [
+          "BCN",
+          "VAL"
+        ],
+        "competition": "liga",
+        "date": "2027-01-31",
+        "home": "FC Barcelona",
+        "id": "138492",
+        "kickoff": null,
+        "round": "Matchday 22",
+        "url": "https://www.fcbarcelona.com/en/matches/138492/fc-barcelona-valencia-cf-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "VIL",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-02-14",
+        "home": "Villarreal",
+        "id": "138520",
+        "kickoff": null,
+        "round": "Matchday 24",
+        "url": "https://www.fcbarcelona.com/en/matches/138520/villarreal-fc-barcelona-la-liga-2026-2027",
+        "venue": "Estadio de la Cerámica"
+      },
+      {
+        "away": "Levante",
+        "badges": [
+          "BCN",
+          "LEV"
+        ],
+        "competition": "liga",
+        "date": "2027-02-21",
+        "home": "FC Barcelona",
+        "id": "138524",
+        "kickoff": null,
+        "round": "Matchday 25",
+        "url": "https://www.fcbarcelona.com/en/matches/138524/fc-barcelona-levante-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "ATH",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-02-28",
+        "home": "Athletic Club",
+        "id": "138531",
+        "kickoff": null,
+        "round": "Matchday 26",
+        "url": "https://www.fcbarcelona.com/en/matches/138531/athletic-club-fc-barcelona-la-liga-2026-2027",
+        "venue": "San Mamés"
+      },
+      {
+        "away": "Real Betis",
+        "badges": [
+          "BCN",
+          "BET"
+        ],
+        "competition": "liga",
+        "date": "2027-03-07",
+        "home": "FC Barcelona",
+        "id": "138543",
+        "kickoff": null,
+        "round": "Matchday 27",
+        "url": "https://www.fcbarcelona.com/en/matches/138543/fc-barcelona-real-betis-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "Deportivo de La Coruña",
+        "badges": [
+          "BCN",
+          "DEP"
+        ],
+        "competition": "liga",
+        "date": "2027-03-14",
+        "home": "FC Barcelona",
+        "id": "138553",
+        "kickoff": null,
+        "round": "Matchday 28",
+        "url": "https://www.fcbarcelona.com/en/matches/138553/fc-barcelona-deportivo-de-la-coruna-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "RAY",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-03-21",
+        "home": "Rayo Vallecano",
+        "id": "138566",
+        "kickoff": null,
+        "round": "Matchday 29",
+        "url": "https://www.fcbarcelona.com/en/matches/138566/rayo-vallecano-fc-barcelona-la-liga-2026-2027",
+        "venue": "Estadio de Vallecas"
+      },
+      {
+        "away": "Sevilla",
+        "badges": [
+          "BCN",
+          "SEV"
+        ],
+        "competition": "liga",
+        "date": "2027-04-04",
+        "home": "FC Barcelona",
+        "id": "138572",
+        "kickoff": null,
+        "round": "Matchday 30",
+        "url": "https://www.fcbarcelona.com/en/matches/138572/fc-barcelona-sevilla-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "RAC",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-04-11",
+        "home": "Racing de Santander",
+        "id": "138586",
+        "kickoff": null,
+        "round": "Matchday 31",
+        "url": "https://www.fcbarcelona.com/en/matches/138586/racing-de-santander-fc-barcelona-la-liga-2026-2027",
+        "venue": "El Sardinero"
+      },
+      {
+        "away": "Espanyol",
+        "badges": [
+          "BCN",
+          "ESP"
+        ],
+        "competition": "liga",
+        "date": "2027-04-18",
+        "home": "FC Barcelona",
+        "id": "138593",
+        "kickoff": null,
+        "round": "Matchday 32",
+        "url": "https://www.fcbarcelona.com/en/matches/138593/fc-barcelona-espanyol-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "CLV",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-04-21",
+        "home": "Celta de Vigo",
+        "id": "138602",
+        "kickoff": null,
+        "round": "Matchday 33",
+        "url": "https://www.fcbarcelona.com/en/matches/138602/celta-de-vigo-fc-barcelona-la-liga-2026-2027",
+        "venue": "Estadio Abanca-Balaídos"
+      },
+      {
+        "away": "Osasuna",
+        "badges": [
+          "BCN",
+          "OSA"
+        ],
+        "competition": "liga",
+        "date": "2027-05-02",
+        "home": "FC Barcelona",
+        "id": "138612",
+        "kickoff": null,
+        "round": "Matchday 34",
+        "url": "https://www.fcbarcelona.com/en/matches/138612/fc-barcelona-osasuna-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "RMD",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-05-09",
+        "home": "Real Madrid",
+        "id": "138628",
+        "kickoff": null,
+        "round": "Matchday 35",
+        "url": "https://www.fcbarcelona.com/en/matches/138628/real-madrid-fc-barcelona-la-liga-2026-2027",
+        "venue": "Estadio Bernabéu"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "RSO",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-05-16",
+        "home": "Real Sociedad",
+        "id": "138639",
+        "kickoff": null,
+        "round": "Matchday 36",
+        "url": "https://www.fcbarcelona.com/en/matches/138639/real-sociedad-fc-barcelona-la-liga-2026-2027",
+        "venue": "Reale Arena"
+      },
+      {
+        "away": "Málaga",
+        "badges": [
+          "BCN",
+          "MAL"
+        ],
+        "competition": "liga",
+        "date": "2027-05-23",
+        "home": "FC Barcelona",
+        "id": "138643",
+        "kickoff": null,
+        "round": "Matchday 37",
+        "url": "https://www.fcbarcelona.com/en/matches/138643/fc-barcelona-malaga-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "GET",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2027-05-30",
+        "home": "Getafe",
+        "id": "138654",
+        "kickoff": null,
+        "round": "Matchday 38",
+        "url": "https://www.fcbarcelona.com/en/matches/138654/getafe-fc-barcelona-la-liga-2026-2027",
+        "venue": "Estadio Coliseum"
+      }
+    ],
+    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+  },
+  "season": 2026,
+  "stats": {
+    "items": [
+      {
+        "away": "FC Barcelona",
+        "competition": "champions",
+        "date": "2026-11-25",
+        "goals": [
+          {
+            "minute": "31'",
+            "ownGoal": false,
+            "player": "Anthony Gordon"
+          },
+          {
+            "minute": "51'",
+            "ownGoal": false,
+            "player": "Anthony Gordon"
+          },
+          {
+            "minute": "55'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          },
+          {
+            "minute": "60'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          }
+        ],
+        "home": "Sabah",
+        "id": "401915378",
+        "metrics": {
+          "accuratePasses": 633.0,
+          "corners": 6.0,
+          "distanceKm": 118.037,
+          "fouls": 8.0,
+          "offsides": 2.0,
+          "possessionPct": 71.4,
+          "redCards": 0.0,
+          "shots": 25.0,
+          "shotsOnTarget": 14.0,
+          "yellowCards": 0.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Anthony Gordon",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Gabriel Jesus",
+            "shots": 7
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Karim Adeyemi",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Alejandro Balde",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Brian Fariñas",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Frenkie de Jong",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Raphinha",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Álex Campos",
+            "shots": 0
+          }
+        ],
+        "score": [
+          1,
+          4
+        ],
+        "trackingUrl": "https://www.uefa.com/uefachampionsleague/match/2049642--sabah-vs-barcelona/statistics/",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915378"
+      },
+      {
+        "away": "Villarreal",
+        "competition": "liga",
+        "date": "2026-11-22",
+        "goals": [
+          {
+            "minute": "57'",
+            "ownGoal": false,
+            "player": "Gerard Martín"
+          },
+          {
+            "minute": "61'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "67'",
+            "ownGoal": true,
+            "player": "Pau Navarro"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882804",
+        "metrics": {
+          "accuratePasses": 550.0,
+          "corners": 10.0,
+          "fouls": 11.0,
+          "offsides": 2.0,
+          "possessionPct": 69.9,
+          "redCards": 1.0,
+          "shots": 30.0,
+          "shotsOnTarget": 9.0,
+          "yellowCards": 2.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Fermín López",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Gerard Martín",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 9
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Raphinha",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Frenkie de Jong",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          }
+        ],
+        "score": [
+          3,
+          2
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882804"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-11-08",
+        "goals": [
+          {
+            "minute": "45'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "66'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          }
+        ],
+        "home": "Atlético",
+        "id": "401882816",
+        "metrics": {
+          "accuratePasses": 615.0,
+          "corners": 2.0,
+          "fouls": 14.0,
+          "offsides": 1.0,
+          "possessionPct": 63.0,
+          "redCards": 0.0,
+          "shots": 19.0,
+          "shotsOnTarget": 4.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Fermín López",
+            "shots": 6
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Raphinha",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Brian Fariñas",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Frenkie de Jong",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 0
+          }
+        ],
+        "score": [
+          1,
+          2
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882816"
+      },
+      {
+        "away": "Aston Villa",
+        "competition": "champions",
+        "date": "2026-11-03",
+        "goals": [
+          {
+            "minute": "7'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "52'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "64'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401915387",
+        "metrics": {
+          "accuratePasses": 552.0,
+          "corners": 4.0,
+          "distanceKm": 118.455,
+          "fouls": 14.0,
+          "offsides": 1.0,
+          "possessionPct": 64.8,
+          "redCards": 0.0,
+          "shots": 16.0,
+          "shotsOnTarget": 8.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Raphinha",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Lamine Yamal",
+            "shots": 6
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Alejandro Balde",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Brian Fariñas",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Frenkie de Jong",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gabriel Jesus",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          3,
+          0
+        ],
+        "trackingUrl": "https://www.uefa.com/uefachampionsleague/match/2049607--barcelona-vs-aston-villa/statistics/",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915387"
+      },
+      {
+        "away": "Alavés",
+        "competition": "liga",
+        "date": "2026-10-31",
+        "goals": [
+          {
+            "minute": "8'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "23'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "41'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "45'+1'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "64'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "81'",
+            "ownGoal": false,
+            "player": "Anthony Gordon"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882822",
+        "metrics": {
+          "accuratePasses": 771.0,
+          "corners": 4.0,
+          "fouls": 14.0,
+          "offsides": 1.0,
+          "possessionPct": 77.1,
+          "redCards": 0.0,
+          "shots": 13.0,
+          "shotsOnTarget": 7.0,
+          "yellowCards": 2.0
+        },
+        "players": [
+          {
+            "assists": 1,
+            "goals": 2,
+            "player": "Lamine Yamal",
+            "shots": 6
+          },
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Raphinha",
+            "shots": 3
+          },
+          {
+            "assists": 2,
+            "goals": 1,
+            "player": "Fermín López",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Anthony Gordon",
+            "shots": 1
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Gabriel Jesus",
+            "shots": 0
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 0
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Alejandro Balde",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Brian Fariñas",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Frenkie de Jong",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          6,
+          1
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882822"
+      },
+      {
+        "away": "Real Madrid",
+        "competition": "liga",
+        "date": "2026-10-25",
+        "goals": [
+          {
+            "minute": "61'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882832",
+        "metrics": {
+          "accuratePasses": 569.0,
+          "corners": 6.0,
+          "fouls": 15.0,
+          "offsides": 3.0,
+          "possessionPct": 62.2,
+          "redCards": 0.0,
+          "shots": 18.0,
+          "shotsOnTarget": 6.0,
+          "yellowCards": 3.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Raphinha",
+            "shots": 6
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Frenkie de Jong",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Alejandro Balde",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gabriel Jesus",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 0
+          }
+        ],
+        "score": [
+          1,
+          2
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882832"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "champions",
+        "date": "2026-10-20",
+        "goals": [
+          {
+            "minute": "55'",
+            "ownGoal": false,
+            "player": "Xavi Espart"
+          },
+          {
+            "minute": "79'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          }
+        ],
+        "home": "PSG",
+        "id": "401915399",
+        "metrics": {
+          "accuratePasses": 471.0,
+          "corners": 3.0,
+          "distanceKm": 122.093,
+          "fouls": 10.0,
+          "offsides": 1.0,
+          "possessionPct": 52.9,
+          "redCards": 0.0,
+          "shots": 18.0,
+          "shotsOnTarget": 5.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Lamine Yamal",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Xavi Espart",
+            "shots": 1
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Raphinha",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Alejandro Balde",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          4,
+          2
+        ],
+        "trackingUrl": "https://www.uefa.com/uefachampionsleague/match/2049589--paris-vs-barcelona/statistics/",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915399"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-10-17",
+        "goals": [
+          {
+            "minute": "10'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "41'",
+            "ownGoal": false,
+            "player": "Rodri"
+          },
+          {
+            "minute": "51'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          },
+          {
+            "minute": "62'",
+            "ownGoal": false,
+            "player": "Eric García"
+          },
+          {
+            "minute": "81'",
+            "ownGoal": false,
+            "player": "Dani Olmo"
+          }
+        ],
+        "home": "Betis",
+        "id": "401882846",
+        "metrics": {
+          "accuratePasses": 693.0,
+          "corners": 5.0,
+          "fouls": 11.0,
+          "offsides": 2.0,
+          "possessionPct": 69.3,
+          "redCards": 0.0,
+          "shots": 18.0,
+          "shotsOnTarget": 10.0,
+          "yellowCards": 2.0
+        },
+        "players": [
+          {
+            "assists": 1,
+            "goals": 1,
+            "player": "Lamine Yamal",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Gabriel Jesus",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Eric García",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Rodri",
+            "shots": 1
+          },
+          {
+            "assists": 2,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 1
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Raphinha",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          2,
+          5
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882846"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "champions",
+        "date": "2026-10-13",
+        "goals": [
+          {
+            "minute": "43'",
+            "ownGoal": false,
+            "player": "João Cancelo"
+          },
+          {
+            "minute": "50'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "53'",
+            "ownGoal": false,
+            "player": "Anthony Gordon"
+          },
+          {
+            "minute": "65'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          }
+        ],
+        "home": "Galatasaray",
+        "id": "401915435",
+        "metrics": {
+          "accuratePasses": 625.0,
+          "corners": 6.0,
+          "distanceKm": 117.291,
+          "fouls": 10.0,
+          "offsides": 7.0,
+          "possessionPct": 71.0,
+          "redCards": 0.0,
+          "shots": 22.0,
+          "shotsOnTarget": 11.0,
+          "yellowCards": 0.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Anthony Gordon",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Karim Adeyemi",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Fermín López",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "João Cancelo",
+            "shots": 2
+          },
+          {
+            "assists": 2,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 5
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gabriel Jesus",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          1,
+          4
+        ],
+        "trackingUrl": "https://www.uefa.com/uefachampionsleague/match/2049576--galatasaray-vs-barcelona/statistics/",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915435"
+      },
+      {
+        "away": "Getafe",
+        "competition": "liga",
+        "date": "2026-10-10",
+        "goals": [
+          {
+            "minute": "2'",
+            "ownGoal": false,
+            "player": "Anthony Gordon"
+          },
+          {
+            "minute": "30'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          },
+          {
+            "minute": "73'",
+            "ownGoal": false,
+            "player": "Jules Koundé"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882853",
+        "metrics": {
+          "accuratePasses": 787.0,
+          "corners": 9.0,
+          "fouls": 9.0,
+          "offsides": 1.0,
+          "possessionPct": 82.9,
+          "redCards": 0.0,
+          "shots": 23.0,
+          "shotsOnTarget": 8.0,
+          "yellowCards": 2.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Anthony Gordon",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Gabriel Jesus",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Jules Koundé",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 6
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Hamza Abdelkarim",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          3,
+          0
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882853"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-09-19",
+        "goals": [
+          {
+            "minute": "22'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "52'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "69'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          }
+        ],
+        "home": "Sevilla",
+        "id": "401882859",
+        "metrics": {
+          "accuratePasses": 581.0,
+          "corners": 3.0,
+          "fouls": 11.0,
+          "offsides": 2.0,
+          "possessionPct": 69.5,
+          "redCards": 0.0,
+          "shots": 24.0,
+          "shotsOnTarget": 7.0,
+          "yellowCards": 0.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 3,
+            "player": "Raphinha",
+            "shots": 4
+          },
+          {
+            "assists": 2,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 5
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dominik Livakovic",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gabriel Jesus",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          }
+        ],
+        "score": [
+          1,
+          3
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882859"
+      },
+      {
+        "away": "Racing",
+        "competition": "liga",
+        "date": "2026-09-16",
+        "goals": [
+          {
+            "minute": "8'",
+            "ownGoal": false,
+            "player": "João Cancelo"
+          },
+          {
+            "minute": "25'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "36'",
+            "ownGoal": true,
+            "player": "Asier Villalibre"
+          },
+          {
+            "minute": "42'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "67'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "79'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          },
+          {
+            "minute": "89'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882871",
+        "metrics": {
+          "accuratePasses": 588.0,
+          "corners": 18.0,
+          "fouls": 10.0,
+          "offsides": 3.0,
+          "possessionPct": 69.3,
+          "redCards": 0.0,
+          "shots": 30.0,
+          "shotsOnTarget": 9.0,
+          "yellowCards": 3.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 3,
+            "player": "Raphinha",
+            "shots": 6
+          },
+          {
+            "assists": 2,
+            "goals": 1,
+            "player": "Lamine Yamal",
+            "shots": 7
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "João Cancelo",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Gabriel Jesus",
+            "shots": 1
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 8
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Alejandro Balde",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Wojciech Szczesny",
+            "shots": 0
+          }
+        ],
+        "score": [
+          7,
+          2
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882871"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-09-13",
+        "goals": [
+          {
+            "minute": "5'",
+            "ownGoal": false,
+            "player": "Xavi Espart"
+          },
+          {
+            "minute": "19'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "48'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "90'+3'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          }
+        ],
+        "home": "Levante",
+        "id": "401882883",
+        "metrics": {
+          "accuratePasses": 711.0,
+          "corners": 5.0,
+          "fouls": 11.0,
+          "offsides": 2.0,
+          "possessionPct": 74.9,
+          "redCards": 0.0,
+          "shots": 12.0,
+          "shotsOnTarget": 6.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Lamine Yamal",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Karim Adeyemi",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Xavi Espart",
+            "shots": 1
+          },
+          {
+            "assists": 2,
+            "goals": 0,
+            "player": "Raphinha",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          2,
+          4
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882883"
+      },
+      {
+        "away": "Feyenoord",
+        "competition": "champions",
+        "date": "2026-09-09",
+        "goals": [
+          {
+            "minute": "3'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "22'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          },
+          {
+            "minute": "57'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "77'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "85'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401915424",
+        "metrics": {
+          "accuratePasses": 746.0,
+          "corners": 4.0,
+          "distanceKm": 120.03,
+          "fouls": 10.0,
+          "offsides": 2.0,
+          "possessionPct": 71.6,
+          "redCards": 0.0,
+          "shots": 24.0,
+          "shotsOnTarget": 9.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Raphinha",
+            "shots": 3
+          },
+          {
+            "assists": 2,
+            "goals": 1,
+            "player": "Lamine Yamal",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Gabriel Jesus",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Karim Adeyemi",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          5,
+          1
+        ],
+        "trackingUrl": "https://www.uefa.com/uefachampionsleague/match/2049561--barcelona-vs-feyenoord/statistics/",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915424"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-09-06",
+        "goals": [
+          {
+            "minute": "6'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "22'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "50'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "79'",
+            "ownGoal": false,
+            "player": "Pedri"
+          },
+          {
+            "minute": "84'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          }
+        ],
+        "home": "Valencia",
+        "id": "401882888",
+        "metrics": {
+          "accuratePasses": 724.0,
+          "corners": 4.0,
+          "fouls": 6.0,
+          "offsides": 4.0,
+          "possessionPct": 73.5,
+          "redCards": 0.0,
+          "shots": 25.0,
+          "shotsOnTarget": 10.0,
+          "yellowCards": 3.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Lamine Yamal",
+            "shots": 8
+          },
+          {
+            "assists": 2,
+            "goals": 1,
+            "player": "Fermín López",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Raphinha",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Pedri",
+            "shots": 2
+          },
+          {
+            "assists": 2,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gabriel Jesus",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 0
+          }
+        ],
+        "score": [
+          0,
+          5
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882888"
+      },
+      {
+        "away": "Rayo",
+        "competition": "liga",
+        "date": "2026-08-31",
+        "goals": [
+          {
+            "minute": "19'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "21'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "51'",
+            "ownGoal": true,
+            "player": "Florian Lejeune"
+          },
+          {
+            "minute": "71'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "90'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882903",
+        "metrics": {
+          "accuratePasses": 583.0,
+          "corners": 9.0,
+          "fouls": 4.0,
+          "offsides": 3.0,
+          "possessionPct": 68.6,
+          "redCards": 0.0,
+          "shots": 26.0,
+          "shotsOnTarget": 9.0,
+          "yellowCards": 0.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Lamine Yamal",
+            "shots": 6
+          },
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Raphinha",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 1
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Fermín López",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Hamza Abdelkarim",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          5,
+          2
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882903"
+      },
+      {
+        "away": "Athletic",
+        "competition": "liga",
+        "date": "2026-08-27",
+        "goals": [
+          {
+            "minute": "37'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "82'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882921",
+        "metrics": {
+          "accuratePasses": 560.0,
+          "corners": 12.0,
+          "fouls": 13.0,
+          "offsides": 8.0,
+          "possessionPct": 70.2,
+          "redCards": 0.0,
+          "shots": 22.0,
+          "shotsOnTarget": 10.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Fermín López",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Raphinha",
+            "shots": 3
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 7
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Karim Adeyemi",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pau Cubarsí",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Rodri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          2,
+          0
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882921"
+      },
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-08-23",
+        "goals": [
+          {
+            "minute": "14'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "45'+3'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          },
+          {
+            "minute": "67'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "71'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "79'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          }
+        ],
+        "home": "Elche",
+        "id": "401882913",
+        "metrics": {
+          "accuratePasses": 466.0,
+          "corners": 1.0,
+          "fouls": 12.0,
+          "offsides": 3.0,
+          "possessionPct": 54.4,
+          "redCards": 0.0,
+          "shots": 11.0,
+          "shotsOnTarget": 7.0,
+          "yellowCards": 0.0
+        },
+        "players": [
+          {
+            "assists": 1,
+            "goals": 2,
+            "player": "Raphinha",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 2,
+            "player": "Fermín López",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "player": "Karim Adeyemi",
+            "shots": 1
+          },
+          {
+            "assists": 2,
+            "goals": 0,
+            "player": "Anthony Gordon",
+            "shots": 1
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "player": "Xavi Espart",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Lamine Yamal",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Dani Olmo",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Marc Bernal",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Andreas Christensen",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Eric García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gavi",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Gerard Martín",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Joan García",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "João Cancelo",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Jules Koundé",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "player": "Pedri",
+            "shots": 0
+          }
+        ],
+        "score": [
+          0,
+          5
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
+      }
+    ],
+    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+  }
+}
