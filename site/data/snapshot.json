@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-11-27T17:54:45.473589+00:00"
+    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
   },
   "liga": {
     "items": [
@@ -755,7 +755,7 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-11-27T17:54:45.473589+00:00"
+    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
   },
   "news": {
     "items": [
@@ -844,7 +844,7 @@
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaFJ5bndPY3ZiQXlkblFoS3Zoei00Yjh4cjhyY0huOU1UWDcwMV9zWm1PRnYzWk9qdE5zT1BMZzJJVS1BV3R6SFJWQWdqdk4wa2VnWnpTd3pVMG9lYUxGc2xuajdaMW5VX1ROa0VLVEUyX1J1RzZBNWtYNXJ2Vks3MVJJZkZieGtqZmpSRGFWSXhKVjV1dU1zUGJUV0VIaThPRFpsZTU0eWRqMzhuMHlvYnNqUll5VDYxdzl0UmlTWTg3YWFPWW8tTzNaaTdodnJXYnc?oc=5"
       }
     ],
-    "updatedAt": "2026-11-27T17:54:45.473589+00:00"
+    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
   },
   "results": {
     "items": [
@@ -1191,7 +1191,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-11-27T17:54:45.473589+00:00"
+    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
   },
   "schedule": {
     "items": [
@@ -1616,7 +1616,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-11-27T17:54:45.473589+00:00"
+    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
   },
   "season": 2026,
   "stats": {
@@ -4900,6 +4900,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-11-27T17:54:45.473589+00:00"
+    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
   }
 }
