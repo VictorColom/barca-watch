@@ -79,10 +79,23 @@ h3 { font: 700 1.65rem/1.1 var(--heading); }
 .competition-panel details { margin: 0 0 1.1rem; }
 .competition-panel summary { color: var(--gold); cursor: pointer; margin: .6rem 0; }
 .table-scroll { overflow-x: auto; }
+.table-note { margin-bottom: .45rem; }
 table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 th, td { padding: .5rem; border-bottom: 1px solid var(--line); text-align: center; }
 th:nth-child(2), td:nth-child(2) { text-align: left; }
 tr.barca { background: #3b2940; }
+tr.next-opponent { background: #242f55; }
+.opponent-label { display: inline-block; border: 1px solid #626fa4; border-radius: 4px; color: #e0e6ff; white-space: nowrap; font-size: .78rem; font-weight: 600; padding: .08rem .3rem; margin-left: .4rem; }
+.qualification-zone td { text-align: left; font-size: .84rem; font-weight: 700; white-space: nowrap; border-top: 2px solid currentColor; }
+.qualification-zone.direct { background: #14312c; color: #a5edc7; }
+.qualification-zone.playoff { background: #3b3026; color: #ffda8c; }
+.qualification-zone.out { background: #38232e; color: #ffb2c8; }
+.qualification-zone.champions { background: #222b54; color: #c3ceff; }
+.qualification-zone.europa { background: #3b2c24; color: #ffcd9b; }
+.qualification-zone.conference { background: #14312c; color: #a5edc7; }
+.qualification-zone.relegation { background: #38232e; color: #ffb2c8; }
+.qualification-zone.neutral { background: #1b1b2f; color: var(--muted); border-color: var(--line); }
+.qualification-zone.neutral td { border-top-color: var(--line); }
 .player-table th:first-child { text-align: left; }
 .player-table td:nth-child(2), .player-table th:nth-child(2) { text-align: center; }
 .stat-card summary { color: var(--gold); cursor: pointer; margin: .6rem 0; }
@@ -168,5 +181,6 @@ dialog p { margin: .7rem 0 1rem; }
   .fixture-row > .button { grid-column: 2; justify-self: start; min-height: 36px; }
   .fixture-date strong { font-size: 1.55rem; }
   .fixture-date small { font-size: .7rem; }
+  .opponent-label { display: table; margin: .25rem 0 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

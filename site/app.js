@@ -1,10 +1,15 @@
 const club = 'FC Barcelona';
-const official = 'https://www.fcbarcelona.com/en/football/first-team';
 const competitions = {
-  liga: { name: 'La Liga', short: 'Liga', source: `${official}/standings`, icon: 'league' },
+  liga: { name: 'La Liga', short: 'Liga', source: 'https://www.laliga.com/laliga-easports/clasificacion', icon: 'league' },
   copa: { name: 'Copa del Rey', short: 'Copa', source: 'https://rfef.es/es/noticias/competiciones-masculinas/copa-del-rey', icon: 'cup' },
-  champions: { name: 'Champions League', short: 'Champions', source: 'https://www.uefa.com/uefachampionsleague/standings/', icon: 'star' },
+  champions: { name: 'Champions League', short: 'Champions', source: 'https://it.uefa.com/uefachampionsleague/standings/', icon: 'star' },
 };
+const championsZones = {
+  1: { style: 'direct', label: '1º–8º · Dirette agli ottavi' },
+  9: { style: 'playoff', label: '9º–24º · Spareggi (play-off)' },
+  25: { style: 'out', label: '25º–36º · Eliminate' },
+};
+const ligaZoneNames = { champions: 'Champions League', europa: 'Europa League', conference: 'Conference League', relegation: 'Retrocessione' };
 const icons = {
   league: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 9h3v6H3m18-6h-3v6h3"/><circle cx="12" cy="12" r="2"/>',
   cup: '<path d="M7 3h10v7a5 5 0 0 1-10 0V3Zm0 2H3v2a4 4 0 0 0 4 4m10-6h4v2a4 4 0 0 1-4 4M12 15v5m-4 1h8"/>',
@@ -39,11 +44,17 @@ const matchTime = (match) => match.kickoff ? hour.format(new Date(match.kickoff)
 const resultName = (match) => `${match.home} ${match.score.join('–')} ${match.away}`;
 const empty = (message) => `<p class="empty">${safe(message)}</p>`;
 const statLabels = { possessionPct: ['Possesso', '%'], shots: ['Tiri', ''], shotsOnTarget: ['Tiri in porta', ''], accuratePasses: ['Passaggi riusciti', ''], corners: ['Calci d’angolo', ''], offsides: ['Fuorigioco', ''], fouls: ['Falli', ''], yellowCards: ['Gialli', ''], redCards: ['Rossi', ''], distanceKm: ['Distanza totale', ' km'] };
+const clubAliases = { 'sporting lisbon': 'sporting cp', 'sporting portugal': 'sporting cp', 'como 1907': 'como', 'feyenoord rotterdam': 'feyenoord', 'inter milan': 'internazionale', 'fc internazionale': 'internazionale', 'psg': 'paris saint germain' };
+const teamKey = (team) => {
+  const normalized = team.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+  return clubAliases[normalized] ?? normalized;
+};
 
 let data;
 let selectedCompetition = '';
 let fixtureFilter = 'all';
 let statsFilter = 'all';
+let statsOrder = 'goals';
 let shown = 6;
 let calendarObjectUrl;
 const getItems = (key) => data?.[key]?.items ?? [];
@@ -98,14 +109,36 @@ function renderCompetitionPanel() {
   const upcomingMatches = filterBy(upcoming(), key).slice(0, 5);
   const results = filterBy(getItems('results'), key).slice(0, 6);
   const rows = getItems(key);
+  const opponents = key === 'champions' ? new Set(filterBy(upcoming(), key).map((match) => teamKey(match.home === club ? match.away : match.home))) : new Set();
+  const zones = key === 'champions' ? championsZones : ligaZones(rows);
   const table = rows.length ? `<details><summary>Classifica completa${key === 'champions' ? ' · fase campionato' : ''}</summary>
+    <p class="table-note supporting">${key === 'champions' ? 'Le fasce indicano l’esito a fine fase campionato.' : 'Le fasce europee seguono la tabella ufficiale LALIGA e possono variare con la Copa del Rey e i posti aggiuntivi UEFA.'}</p>
     <div class="table-scroll" tabindex="0" role="region" aria-label="Classifica ${item.name}"><table><thead><tr>
     <th scope="col">Pos.</th><th scope="col">Squadra</th><th scope="col">Pt</th><th scope="col">PG</th><th scope="col">V</th><th scope="col">N</th><th scope="col">P</th><th scope="col">DR</th></tr></thead><tbody>
-    ${rows.map((row) => `<tr class="${row.barca ? 'barca' : ''}"><td>${row.position}</td><th scope="row">${safe(row.team)}</th><td>${row.points}</td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.gd}</td></tr>`).join('')}</tbody></table></div></details>` : '';
+    ${rows.map((row) => {
+      const opponent = opponents.has(teamKey(row.team));
+      const zone = zones[row.position];
+      return `${zone ? `<tr class="qualification-zone ${zone.style}"><td colspan="8">${zone.label}</td></tr>` : ''}
+        <tr class="${row.barca ? 'barca' : opponent ? 'next-opponent' : ''}"><td>${row.position}</td><th scope="row">${safe(row.team)}${opponent ? '<span class="opponent-label">Prossima avversaria</span>' : ''}</th><td>${row.points}</td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.gd}</td></tr>`;
+    }).join('')}</tbody></table></div></details>` : '';
   const list = (matches, label, summary, fallback) => `<h3>${label}</h3>${matches.length ? `<ul class="panel-list">${matches.map((match) => `<li><a class="fixture-name" href="${safe(match.url)}">${safe(summary(match))}</a><span class="fixture-meta">${shortDate.format(dateOf(match.date))} · ${safe(roundName(match.round))}${match.score ? '' : ` · ${matchTime(match)}`}</span></li>`).join('')}</ul>` : `<p class="supporting">${fallback}</p>`}`;
   panel.innerHTML = `<h3>${item.name}</h3>${table}${list(upcomingMatches, 'Prossimi incontri', teamName, 'Nessun incontro pubblicato nel calendario del club.')}
     ${list(results, 'Ultimi risultati', resultName, 'Nessun risultato disponibile per questa stagione.')}
     <p class="list-footer"><a class="text-link" href="${item.source}">${key === 'copa' ? 'Copa del Rey sul sito RFEF' : 'Classifica ufficiale'}</a></p>`;
+}
+
+function ligaZones(rows) {
+  const groups = [];
+  for (const row of rows) {
+    const last = groups.at(-1);
+    if (last && last.style === row.zone) last.end = row.position;
+    else groups.push({ style: row.zone, start: row.position, end: row.position });
+  }
+  if (!groups.some(({ style }) => style)) return {};
+  return Object.fromEntries(groups.map(({ style, start, end }) => {
+    const range = start === end ? `${start}º` : `${start}º–${end}º`;
+    return [start, { style: style || 'neutral', label: `${range} · ${ligaZoneNames[style] ?? 'Altre posizioni'}` }];
+  }));
 }
 
 function setupFilters(id, update) {
@@ -130,9 +163,9 @@ function renderFixtures() {
 }
 
 function renderNews() {
-  $('news-list').innerHTML = getItems('news').slice(0, 6).map((item) => `<article class="news-card">
-    <span class="news-icon">${icon('news')}</span><div><time datetime="${safe(item.date)}">${shortDate.format(dateOf(item.date))} · FC Barcelona</time>
-    <a href="${safe(item.url)}" lang="en">${safe(item.title)}</a></div></article>`).join('') || empty('Notizie in attesa di aggiornamento.');
+  $('news-list').innerHTML = getItems('news').filter((item) => item.publisher).slice(0, 6).map((item) => `<article class="news-card">
+    <span class="news-icon">${icon('news')}</span><div><time datetime="${safe(item.publishedAt)}">${shortDate.format(dateOf(item.date))} · ${safe(item.publisher)}</time>
+    <a href="${safe(item.url)}" lang="it">${safe(item.title)}</a></div></article>`).join('') || empty('Nessuna notizia recente dalle fonti italiane selezionate.');
 }
 
 function renderFacts() {
@@ -141,21 +174,47 @@ function renderFacts() {
 
 function renderStats() {
   const stats = filterBy(getItems('stats'), statsFilter);
-  const scorers = new Map();
+  const totals = new Map();
+  const playerTotal = (name) => {
+    if (!totals.has(name)) totals.set(name, { name, goals: 0, assists: 0 });
+    return totals.get(name);
+  };
   for (const match of stats) {
     for (const goal of match.goals ?? []) {
-      if (!goal.ownGoal) scorers.set(goal.player, (scorers.get(goal.player) ?? 0) + 1);
+      if (!goal.ownGoal) playerTotal(goal.player).goals += 1;
+    }
+    for (const player of match.players ?? []) {
+      if (player.assists) playerTotal(player.player).assists += player.assists;
     }
   }
-  const scorerRows = [...scorers].sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0], 'it'));
   const distanceRows = stats.filter((match) => match.metrics?.distanceKm != null);
-  const slots = stats.filter((match) => Array.isArray(match.goals)).length;
-  const coverage = slots === stats.length ? `${slots} partite con dati marcatori` : `${slots} di ${stats.length} partite con dati marcatori`;
-  $('stats').innerHTML = `<article class="panel stat-card"><h3>Marcatori</h3>
-    ${scorerRows.length ? `<p class="supporting">${coverage} · Stagione corrente</p><table class="player-table" aria-label="Marcatori del Barcellona"><thead><tr><th scope="col">Giocatore</th><th scope="col">Gol</th></tr></thead><tbody>${scorerRows.map(([player, total]) => `<tr><th scope="row">${safe(player)}</th><td>${total}</td></tr>`).join('')}</tbody></table>` : `<p class="supporting">${slots && slots === stats.length ? 'Nessun gol segnato dal Barça nelle partite selezionate.' : 'Nessun marcatore disponibile per questa selezione.'}</p>`}</article>
+  const goalCoverage = stats.filter((match) => Array.isArray(match.goals)).length;
+  const assistCoverage = stats.filter((match) => match.players?.length).length;
+  $('stats').innerHTML = `<article class="panel stat-card"><h3>Gol e assist</h3>
+    ${totals.size ? `<p class="supporting">Copertura · Gol ${goalCoverage}/${stats.length} partite, assist ${assistCoverage}/${stats.length}</p>
+    <div class="filters" id="leaderboard-sort" aria-label="Ordina i giocatori"><button class="filter" type="button" data-order="goals">Per gol</button><button class="filter" type="button" data-order="assists">Per assist</button></div>
+    <table class="player-table" aria-label="Gol e assist dei giocatori del Barcellona"><thead><tr><th scope="col">Giocatore</th><th scope="col" id="goals-heading">Gol</th><th scope="col" id="assists-heading">Assist</th></tr></thead><tbody id="leaderboard"></tbody></table>` : '<p class="supporting">Nessun gol o assist disponibile per questa selezione.</p>'}</article>
     <article class="panel stat-card"><h3>Partita per partita</h3>
     ${stats.length ? `<label class="supporting" for="match-stats-select">Scegli una partita conclusa</label><select id="match-stats-select">${stats.map((match, index) => `<option value="${index}">${shortDate.format(dateOf(match.date))} · ${safe(resultName(match))}</option>`).join('')}</select><div id="stat-detail" aria-live="polite"></div>` : '<p class="supporting">Nessuna partita conclusa con statistiche disponibili per questa selezione.</p>'}
-    ${distanceRows.length ? `<details class="distance-list"><summary>Chilometri del Barça per partita (${distanceRows.length})</summary><table class="player-table" aria-label="Chilometri del Barcellona per partita"><thead><tr><th scope="col">Partita di Champions</th><th scope="col">Km</th></tr></thead><tbody>${distanceRows.map((match) => `<tr><th scope="row"><a class="text-link" href="${safe(match.trackingUrl)}">${safe(teamName(match))}</a></th><td>${number.format(match.metrics.distanceKm)}</td></tr>`).join('')}</tbody></table></details>` : ''}</article>`;
+    ${distanceRows.length ? `<details class="distance-list" open><summary>Chilometri del Barça per partita (${distanceRows.length})</summary><table class="player-table" aria-label="Chilometri del Barcellona per partita"><thead><tr><th scope="col">Partita di Champions</th><th scope="col">Km</th></tr></thead><tbody>${distanceRows.map((match) => `<tr><th scope="row"><a class="text-link" href="${safe(match.trackingUrl)}">${safe(teamName(match))}</a></th><td>${number.format(match.metrics.distanceKm)}</td></tr>`).join('')}</tbody></table></details>` : ''}</article>`;
+  if (totals.size) {
+    const controls = $('leaderboard-sort');
+    const updateLeaderboard = () => {
+      const secondary = statsOrder === 'goals' ? 'assists' : 'goals';
+      const rows = [...totals.values()].sort((a, b) => b[statsOrder] - a[statsOrder] || b[secondary] - a[secondary] || a.name.localeCompare(b.name, 'it'));
+      $('leaderboard').innerHTML = rows.map(({ name, goals, assists }) => `<tr><th scope="row">${safe(name)}</th><td>${goals}</td><td>${assists}</td></tr>`).join('');
+      $(`${statsOrder}-heading`).setAttribute('aria-sort', 'descending');
+      $(`${secondary}-heading`).removeAttribute('aria-sort');
+      for (const control of controls.children) control.setAttribute('aria-pressed', String(control.dataset.order === statsOrder));
+    };
+    controls.addEventListener('click', (event) => {
+      const order = event.target.closest('[data-order]');
+      if (!order) return;
+      statsOrder = order.dataset.order;
+      updateLeaderboard();
+    });
+    updateLeaderboard();
+  }
   if (stats.length) {
     const picker = $('match-stats-select');
     picker.addEventListener('change', () => renderMatchStats(stats[Number(picker.value)]));

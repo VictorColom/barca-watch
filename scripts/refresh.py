@@ -3,10 +3,12 @@ import re
 import sys
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
 
@@ -23,6 +25,14 @@ FIXTURE_CODES = {'la liga': 'liga', 'copa del rey': 'copa', 'copa del rey mapfre
 ESPN = 'https://site.api.espn.com/apis/site/v2/sports/soccer'
 ESPN_LEAGUES = {'liga': 'esp.1', 'copa': 'esp.copa_del_rey', 'champions': 'uefa.champions'}
 UEFA = 'https://www.uefa.com'
+LIGA_TABLE = 'https://www.laliga.com/laliga-easports/clasificacion'
+NEWS_FEED = 'https://news.google.com/rss/search?' + urlencode({
+    'q': '("FC Barcelona" OR "Barça" OR "Barcellona") (calcio OR Liga OR Champions OR Flick) -femminile -basket -Femení when:7d',
+    'hl': 'it', 'gl': 'IT', 'ceid': 'IT:it',
+})
+ITALIAN_PUBLISHERS = {'calcio.com', 'corrieredellosport.it', 'dazn.com', 'eurosport.it', 'gazzetta.it',
+                      'goal.com', 'it.uefa.com', 'sport.sky.it', 'sportmediaset.mediaset.it',
+                      'tuttomercatoweb.com', 'tuttosport.com'}
 
 
 def download(url):
@@ -88,15 +98,19 @@ def fixtures(html, completed=False):
 
 
 def liga(html):
+    page = json.loads(capture(r'<script id="__NEXT_DATA__"[^>]*>(.*?)</script>', html))['props']['pageProps']
+    if int(page['season']) != SEASON or page['competition'] != 'primera-division':
+        raise ValueError('Classifica Liga di un’altra competizione o stagione')
+    keys = {'position': 'position', 'points': 'points', 'played': 'played', 'wins': 'won', 'draws': 'drawn',
+            'losses': 'lost', 'gf': 'goals_for', 'ga': 'goals_against', 'gd': 'goal_difference'}
+    zones = {'Champions League': 'champions', 'Europa League': 'europa',
+             'Conference League': 'conference', 'Descenso': 'relegation'}
     rows = []
-    for attrs, row in re.findall(r'<tr([^>]*table-standings-row[^>]*)>(.*?)</tr>', html, re.S):
-        team = field('team-row__name', row)
-        position = field('position-row__number', row)
-        stats = re.findall(r'<td class="table-stat-row[^"<>]*">\s*(-?\d+)\s*</td>', row)
-        if team and position and len(stats) == 8:
-            keys = ('points', 'played', 'wins', 'draws', 'losses', 'gf', 'ga', 'gd')
-            rows.append({'team': team, 'position': int(position), 'barca': '--barca' in attrs,
-                         **dict(zip(keys, map(int, stats)))})
+    for row in page['standings']:
+        team = row['team']
+        zone = (row.get('qualify') or {}).get('name')
+        rows.append({'team': team['nickname'] or team['name'], 'barca': team['slug'] == 'fc-barcelona',
+                     'zone': zones.get(zone), **{key: int(row[name]) for key, name in keys.items()}})
     return verify_standings(rows, 20)
 
 
@@ -130,22 +144,41 @@ def verify_standings(rows, expected):
     return sorted(rows, key=lambda row: row['position'])
 
 
-def news(html):
-    items = {}
-    for date_label, block in re.findall(r'<div class="feed__month">([^<]+)</div>(.*?)(?=<div class="feed__month">|$)', html, re.S):
-        try:
-            date = datetime.strptime(f'{clean(date_label)} {TODAY.year}', '%B %d %Y').date()
-            if date > TODAY + timedelta(days=1):
-                date = date.replace(year=date.year - 1)
-        except ValueError:
+def italian_news(xml):
+    try:
+        channel = ElementTree.fromstring(xml).find('channel')
+    except ElementTree.ParseError as error:
+        raise ValueError('Feed delle notizie non valido') from error
+    if channel is None or channel.findtext('language') != 'it':
+        raise ValueError('Feed italiano assente dalla fonte')
+    items = []
+    seen_titles = set()
+    for article in channel.findall('item'):
+        source = article.find('source')
+        if source is None or not source.text:
             continue
-        for path, card in re.findall(r'<a href="(/en/(?:football/first-team/)?news/\d+/[^"<>]+)"[^>]*>(.*?)</a>', block, re.S):
-            title = field('thumbnail__title', card)
-            if title:
-                items.setdefault(path, {'date': date.isoformat(), 'title': title, 'url': urljoin(BASE, path)})
-    if not items:
-        raise ValueError('Notizie della prima squadra assenti dalla fonte')
-    return list(items.values())[:10]
+        domain = (urlsplit(source.get('url', '')).hostname or '').removeprefix('www.')
+        if domain not in ITALIAN_PUBLISHERS:
+            continue
+        title = article.findtext('title', '').removesuffix(f' - {source.text}').strip()
+        lower_title = title.casefold()
+        if not re.search(r'\b(barcellona|barça|fc barcelona|blaugrana)\b', lower_title) or lower_title in seen_titles:
+            continue
+        if re.search(r'femminil|femení|basket|futsal|eurolega|pronostic|scommess|\bquote\b', lower_title):
+            continue
+        link = article.findtext('link', '')
+        url = urlsplit(link)
+        if url.scheme != 'https' or url.hostname != 'news.google.com' or not url.path.startswith('/rss/articles/'):
+            continue
+        try:
+            instant = parsedate_to_datetime(article.findtext('pubDate', '')).astimezone(timezone.utc)
+        except (ValueError, TypeError):
+            continue
+        if NOW - timedelta(days=8) <= instant <= NOW + timedelta(minutes=30):
+            seen_titles.add(lower_title)
+            items.append({'date': instant.astimezone(ROME).date().isoformat(), 'publishedAt': instant.isoformat(),
+                          'title': title, 'url': link, 'publisher': source.text})
+    return sorted(items, key=lambda item: item['publishedAt'], reverse=True)[:12]
 
 
 def espn_matches(text, competition):
@@ -333,9 +366,9 @@ def main():
     data = previous if previous.get('season') == SEASON else {'season': SEASON}
     sources = {'schedule': (f'{FIRST_TEAM}/schedule', fixtures),
                'results': (f'{FIRST_TEAM}/results', lambda text: fixtures(text, completed=True)),
-               'liga': (f'{FIRST_TEAM}/standings', liga),
+               'liga': (LIGA_TABLE, liga),
                'champions': (f'https://site.api.espn.com/apis/v2/sports/soccer/uefa.champions/standings?season={SEASON}', champions),
-               'news': (f'{FIRST_TEAM}/news', news)}
+               'news': (NEWS_FEED, italian_news)}
     fresh = []
     with ThreadPoolExecutor(max_workers=3) as executor:
         requests = {executor.submit(download, url): name for name, (url, _) in sources.items()}
@@ -343,7 +376,7 @@ def main():
             name = requests[request]
             try:
                 items = sources[name][1](request.result())
-                if not items and data.get(name, {}).get('items'):
+                if name in ('schedule', 'results') and not items and data.get(name, {}).get('items'):
                     if name == 'results' or any(match['date'] >= TODAY.isoformat() for match in data[name]['items']):
                         raise ValueError('La fonte ha restituito una lista inattesa vuota')
                 data[name] = {'updatedAt': NOW.isoformat(), 'items': items}

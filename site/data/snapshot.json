@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+    "updatedAt": "2026-11-27T17:26:02.074584+00:00"
   },
   "liga": {
     "items": [
@@ -485,7 +485,8 @@
         "points": 36,
         "position": 1,
         "team": "FC Barcelona",
-        "wins": 12
+        "wins": 12,
+        "zone": "champions"
       },
       {
         "barca": false,
@@ -498,7 +499,8 @@
         "points": 33,
         "position": 2,
         "team": "Real Madrid",
-        "wins": 11
+        "wins": 11,
+        "zone": "champions"
       },
       {
         "barca": false,
@@ -510,8 +512,9 @@
         "played": 13,
         "points": 31,
         "position": 3,
-        "team": "Atlético Madrid",
-        "wins": 10
+        "team": "Atlético de Madrid",
+        "wins": 10,
+        "zone": "champions"
       },
       {
         "barca": false,
@@ -524,7 +527,8 @@
         "points": 27,
         "position": 4,
         "team": "Real Betis",
-        "wins": 8
+        "wins": 8,
+        "zone": "champions"
       },
       {
         "barca": false,
@@ -537,7 +541,8 @@
         "points": 22,
         "position": 5,
         "team": "Real Sociedad",
-        "wins": 7
+        "wins": 7,
+        "zone": "champions"
       },
       {
         "barca": false,
@@ -549,8 +554,9 @@
         "played": 13,
         "points": 19,
         "position": 6,
-        "team": "Sevilla",
-        "wins": 5
+        "team": "Sevilla FC",
+        "wins": 5,
+        "zone": "europa"
       },
       {
         "barca": false,
@@ -562,8 +568,9 @@
         "played": 13,
         "points": 17,
         "position": 7,
-        "team": "Racing de Santander",
-        "wins": 5
+        "team": "R. Racing Club",
+        "wins": 5,
+        "zone": "conference"
       },
       {
         "barca": false,
@@ -576,7 +583,8 @@
         "points": 16,
         "position": 8,
         "team": "Athletic Club",
-        "wins": 4
+        "wins": 4,
+        "zone": null
       },
       {
         "barca": false,
@@ -588,8 +596,9 @@
         "played": 13,
         "points": 16,
         "position": 9,
-        "team": "Alavés",
-        "wins": 4
+        "team": "Deportivo Alavés",
+        "wins": 4,
+        "zone": null
       },
       {
         "barca": false,
@@ -601,8 +610,9 @@
         "played": 13,
         "points": 15,
         "position": 10,
-        "team": "Villarreal",
-        "wins": 4
+        "team": "Villarreal CF",
+        "wins": 4,
+        "zone": null
       },
       {
         "barca": false,
@@ -614,8 +624,9 @@
         "played": 13,
         "points": 15,
         "position": 11,
-        "team": "Espanyol",
-        "wins": 4
+        "team": "RCD Espanyol de Barcelona",
+        "wins": 4,
+        "zone": null
       },
       {
         "barca": false,
@@ -627,8 +638,9 @@
         "played": 13,
         "points": 15,
         "position": 12,
-        "team": "Deportivo de La Coruña",
-        "wins": 3
+        "team": "RC Deportivo",
+        "wins": 3,
+        "zone": null
       },
       {
         "barca": false,
@@ -640,8 +652,9 @@
         "played": 13,
         "points": 15,
         "position": 13,
-        "team": "Osasuna",
-        "wins": 4
+        "team": "CA Osasuna",
+        "wins": 4,
+        "zone": null
       },
       {
         "barca": false,
@@ -653,8 +666,9 @@
         "played": 13,
         "points": 13,
         "position": 14,
-        "team": "Celta de Vigo",
-        "wins": 2
+        "team": "Celta",
+        "wins": 2,
+        "zone": null
       },
       {
         "barca": false,
@@ -666,8 +680,9 @@
         "played": 13,
         "points": 12,
         "position": 15,
-        "team": "Levante",
-        "wins": 2
+        "team": "Levante UD",
+        "wins": 2,
+        "zone": null
       },
       {
         "barca": false,
@@ -680,7 +695,8 @@
         "points": 12,
         "position": 16,
         "team": "Rayo Vallecano",
-        "wins": 3
+        "wins": 3,
+        "zone": null
       },
       {
         "barca": false,
@@ -693,7 +709,8 @@
         "points": 12,
         "position": 17,
         "team": "Valencia CF",
-        "wins": 3
+        "wins": 3,
+        "zone": null
       },
       {
         "barca": false,
@@ -705,8 +722,9 @@
         "played": 13,
         "points": 12,
         "position": 18,
-        "team": "Getafe",
-        "wins": 3
+        "team": "Getafe CF",
+        "wins": 3,
+        "zone": "relegation"
       },
       {
         "barca": false,
@@ -718,8 +736,9 @@
         "played": 13,
         "points": 11,
         "position": 19,
-        "team": "Elche",
-        "wins": 2
+        "team": "Elche CF",
+        "wins": 2,
+        "zone": "relegation"
       },
       {
         "barca": false,
@@ -731,66 +750,101 @@
         "played": 13,
         "points": 5,
         "position": 20,
-        "team": "Málaga",
-        "wins": 0
+        "team": "Málaga CF",
+        "wins": 0,
+        "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+    "updatedAt": "2026-11-27T17:26:02.074584+00:00"
   },
   "news": {
     "items": [
       {
         "date": "2026-11-27",
-        "title": "Àlex Campos: 'My childhood dream has come true'",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615398/alex-campos-my-childhood-dream-has-come-true"
+        "publishedAt": "2026-11-27T15:11:16+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Bisiwu può partire in prestito a gennaio: dall'Ajax ai Rangers, ci pensano tre club",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTByaDZWQ3ZQVlhGbHpFYUNLWXI0dHdoZFc2V28ydUx0VFZKdEVaeGpFa0l2cTFsR053b25SdlRxNEtTZ0twdWpjLWlSVmtfa0ctV3JmVjBZYTV6Sl92ckI3Tl9sSC04Tm9ORnRQVG1naDdzcWpPbEZ1ZkFNSzJIN2Z5T3lad0VVcGtURUdnbl9qX1o4ZC1hZTJaZlpleGpqZmJKWVlXNEt1REZlTXp2Y0k3bjFFTWtKTnRnY0k0WQ?oc=5"
       },
       {
         "date": "2026-11-27",
-        "title": "When and where to watch Deportivo v Barça",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615039/when-and-where-to-watch-deportivo-de-a-coruna-v-fc-barcelona"
+        "publishedAt": "2026-11-27T12:56:12+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, riecco Rodri: possibile convocazione col Deportivo. Balde resta in dubbio",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaDBkalYyQXlpRDI4ZUJESFU2cXAzaDJyakVqdUhoeGhZSFVsR1FXMlFlZnRIdzBoMVRSQ1NwZlBwdVl3a2Vnck54MFBJZVdDSk5UN1pXbnZXZ0NJc25UakE0V0ZXUmVmOE5DZTNkT3IxQ1ZWb2VkWlF1bzZRX2pldU9rTnFnZFk2dzFpeGNrMFpqN1JlanE1NnVQLWFPS3JiLUFVUnBBQjNITFhMRFVTa1V1SGpYczliV2l0Y25kdw?oc=5"
       },
       {
         "date": "2026-11-27",
-        "title": "Back to work as Rodri returns",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615404/rodri-back-with-the-group-as-barca-return-to-work"
+        "publishedAt": "2026-11-27T10:42:52+00:00",
+        "publisher": "Calcio.com",
+        "title": "Barcellona, Frenkie de Jong diventa il difensore perfetto per Hansi Flick: precisione storica contro il Sabah",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdC1oaEJMd1hJTHRFcVNZdUZRd3htZTFRSEF5NmRoc1VtN2tnQTRYWmRYOTVMaGlxMG5ZT085T3lPY1ZnOGxMTUNGZGFmT2dJejY3LXVZeXMtaGlEUi1GeGZrWjUtMWhTMmJRODZSdmhwS3ZFcUs1M1lUNXhfbVNEaGQ5bFIxLURlNlFMUXpNdHhmUlZzWFJGczQyVThWTmZkcnpMcldOSmVJU0JUQTVQdUlNblVnTktEU2JBdC05UXFWUVdUbE9NZ1YyRzlXbUFfOGg5M2FWUUo?oc=5"
+      },
+      {
+        "date": "2026-11-27",
+        "publishedAt": "2026-11-26T23:15:00+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Il nuovo Bellingham, le ironie sul Barça e una Champions che lo incorona: Mou è tornato Special One",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2pWbTRSZ25MOTRtZGQxRHN6dm1RR2NxaV9oZGZrMEU5bU41OW9IVk1jZ1pmdVo5OFdlaU9hV3psTUFXN2RrWnliV3AwR1FyR3RZX3FPdllqUHFpTHBJc1I3WWl1MElaTG1LMFoydFdoRzFjd2RuaF9JNjdHdUl3TmtNc3VBWFpEb0pCY1V6dU1xeTR3c044LWJlMC1hNkVtYkttSEdDMkxqOThlcGNzNHJtSWVPY0phNWFMenFn?oc=5"
       },
       {
         "date": "2026-11-26",
-        "title": "Medical update on Balde",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4615012/medical-update-on-balde"
+        "publishedAt": "2026-11-26T11:37:21+00:00",
+        "publisher": "Calcio.com",
+        "title": "Champions League, Gavi dopo Sabah-Barcellona: \"Ho una mentalità unica, sono un giocatore di squadra\"",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdF91c1ZjSWtCeDl6RFk1S0Vlcm9nSzNMd1VLTmROYjZkQXYzZGdKNVNBeTRBNVF0QVE1LXpGUUtGUFpVWXRCODdBV2FMVWpNTmxzc0dZcC1OeElQb2N3cjJoUkN5Zk5wRS0yekRJX2NiZEpJbENsQndNWUl1SlN3VjV4Ti1nTUp5S1U0TnpFWnNVMnFIbU90UXA4WVFQRkU1SVNFTmExdEI3bFJSVFFOanF4Z3pJUVNtSlI4MFpUNDU?oc=5"
       },
       {
         "date": "2026-11-26",
-        "title": "Gordon rules in Baku",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4614985/gordon-rules-in-baku"
+        "publishedAt": "2026-11-26T08:00:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Biglietti Barcellona Champions League 2026/27: come acquistarli, calendario della fase campionato e prezzi",
+        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNWQ5RjBhb20xcExDR3JPX0haZkV6aW1QT3NyT0NwRktpdDRwQzFIeGYyalVsQmQ1bzNsNlRFcC1aaFNJV1FTMkRjNHo4R1p3dmZjdW5YUjlHQ2M2QURLUk5lRmhxMkUyMDZFZ2lQOTcyMENCQnpoNC0wd3FyMGZVelVlQUp1TEgzZ0x0M29Ca0NtLVdaSFZmT2FmeWRxSXF5WjhWbGk0cDNROGpucXlPWEdOa093aG1hamFBY3VoaURneVk1REg2OEJNcGl4alFUNElZWGstMTMtaWVSa1kyVEstSTR5WC1QN3hRT0s0bjRtdW5yaDk0NW1HZFY0R05sdnM4NUlB?oc=5"
       },
       {
         "date": "2026-11-25",
-        "title": "Àlex Campos makes his Barça first team debut",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4614680/alex-campos-makes-his-fc-barcelona-first-team-debut"
+        "publishedAt": "2026-11-25T22:06:00+00:00",
+        "publisher": "Tuttosport",
+        "title": "Goleada Barcellona, crollo Bayern. Vincono Liverpool e Atletico, Bruno Fernandes illude lo United",
+        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd25Uelc1UnpxWGF5S3RMZFZzakJaNTJnYmp2VVdzV2hUX2xjeW1nZ3NpZUNhQXJscmJwak55Tkp3OUNTMm1lTHpiWTZZVFczQlR0bUtyLVVlTW44R2NlelZxNnB1YTZnVE9kaDVBaFpDOUlHSnU0cEhMdXh4RC1SUzdIdnVUeFNmdDFxVVBoY1VJemJ6aDA5Mk1xOXpxV1hRRGpxLTRfdTRod285Um5QMGxRNWcwOElRb0dORF9oTmlYdHpFV1FrVU96Wm5TNWQ2ekR6TTJ0TERQRFp0QVpqemsyTWI5YmdXclBZdnpPU3FvYjlzZkk4ajZsZkNBU0pm0gGDAkFVX3lxTE00Skloa3F3dFZHY08xMHVHWnlVbkVXUXM2WEpVSGFOckd2dzR1Z2pKLXRDX0g5Q3BMTTVXMEotR2RMVnRsUEdBeTdSOFR3UGFONXI4QjE2TTdEUExrbC1GRjlmVGdNQnMwSzN5SXdVcDNzdUNSUjVvbWhxUDBKX2JidFdmT1BhNU1Cb21faXdFRDhudUlXUjVidGF5dUc4REhOQzN3THNLc25Od2w2UmZDLXppNHpJTWFGd1ZLaGp5R01yLUgzTFBEYzRXT2dGNFE0RHU2QzJoVFlESnVvcVV3TDc4UVlNdXRQT2wtVWlsMHJDSEwyNENYcUZCaE1rb3ZWZ2M?oc=5"
       },
       {
         "date": "2026-11-25",
-        "title": "Sabah 1-4 Barça: Gordon strikes again in Baku",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4614625/sabah-1-4-fc-barcelona-gordon-strikes-again-in-baku"
+        "publishedAt": "2026-11-25T19:53:14+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Champions, la classifica aggiornata: Barcellona al 4° posto, Villarreal in zona playoff",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0xxbE9yZU9pS3FERkVEREstQTNka0pZWk9NQ08wLWtWcGt3OFo5ZXN2UURuX1ZqdnNTYk16U1VTX0Y2b0thNVpDd0pfQm5OVXZuT1Z0aHowSGRSQXRhSWgtdF80LTBCSHhKNFZkSkN4bFJDWkFIWWNWU1NKZ2xDSkZKNElJWnhNX0IyRzNfa2pEd05SOG9vc1BzZ0QzR3lZaExCRVF6cXhaU3hhUXczZllWSTdKS2pUb0RyM2xlcw?oc=5"
       },
       {
         "date": "2026-11-25",
-        "title": "PREVIEW | Sabah v Barça",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613170/preview-sabah-v-fc-barcelona"
+        "publishedAt": "2026-11-25T18:42:14+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Champions League, Barcellona avanti a Baku: segna Gordon. Pari Slavia-Villarreal",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjhOZUprQXZPMzlzVkNHWEExTVNEdXQ3SXh0V3Zhc0lPWTJzV0Qyb1lxVjFYNXR0am1ESnR1RXdKSWtyV3NESWlrb204dHoyLVBVYW1BZUxidzktbGJFM0FaNG0wUWltUXo3SXUzd2Faa3RJWTlaSmQzSFNsemg3S282RE1ucDRKUzhaSEZkeTRUNW9uX3ROQ2RCcHFYRzI3ejYta0lZeFpGTXdvZl9IMjZ1VERFa2tmcy1ibHpCRQ?oc=5"
       },
       {
-        "date": "2026-11-24",
-        "title": "Training at Baku Olympic Stadium",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613944/training-at-baku-olympic-stadium"
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-25T17:45:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Sabah FK-Barcellona: le ultime notizie sulle formazioni e gli indisponibili",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakp2aF9MTGFYOWp1MlVyV3lzMFBMV2g0ajZvdks4Q3UtSmplS1JiTnhHYmRFUzUtMl9Yb3FLR2RXTVQwRzFDWkxHR1JmajhpQWU3amViZ2ZocWRLQlJNY1lvbnMwdUYxOUNKLWFteHlrQVRHRGpUbThYWS1ZRWZsc1lhbXF5MnU3QURSb280eGJ2VHp5MEEzYlBIakZVWkwwMW56UEo2NWRkLUxUM2xRZzVWX0JTTXJVNVBieHB3?oc=5"
       },
       {
-        "date": "2026-11-24",
-        "title": "'We have to go out with the right attitude'",
-        "url": "https://www.fcbarcelona.com/en/football/first-team/news/4613908/hansi-flick-we-have-to-go-out-with-the-right-attitude"
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-25T17:45:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Sabah FK-Barcellona in diretta oggi: dove vedere la partita in TV e streaming",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaEx2T2ljazZqbkZyXzVUUUtpdlN5dGVDeDdwaElCZ3RrU1QzNDBpMERRRzdHc0dvOW0zbFZZMFhYQW9vMzN0MmZLaTdac0t3NUNoakRzUzVGRGhQUkJXS0pyeU8wOXlTTGdmbzluaTJKYzI3VlBTOFhlamp3Y1NrNnNsR2hqUjRTYlMwTlJnVmhINmtnN2UtbUlITlFxYTZ1eGdFT1BOTW9Nd0h4blEzVUNJelRBMUpBazFCRUhpbE1DcTZQV1dj?oc=5"
+      },
+      {
+        "date": "2026-11-25",
+        "publishedAt": "2026-11-25T16:48:32+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Sabah-Barcellona, le formazioni ufficiali: de Jong in difesa, Gavi dal 1' e tridente rivoluzionato",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaFJ5bndPY3ZiQXlkblFoS3Zoei00Yjh4cjhyY0huOU1UWDcwMV9zWm1PRnYzWk9qdE5zT1BMZzJJVS1BV3R6SFJWQWdqdk4wa2VnWnpTd3pVMG9lYUxGc2xuajdaMW5VX1ROa0VLVEUyX1J1RzZBNWtYNXJ2Vks3MVJJZkZieGtqZmpSRGFWSXhKVjV1dU1zUGJUV0VIaThPRFpsZTU0eWRqMzhuMHlvYnNqUll5VDYxdzl0UmlTWTg3YWFPWW8tTzNaaTdodnJXYnc?oc=5"
       }
     ],
-    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+    "updatedAt": "2026-11-27T17:26:02.074584+00:00"
   },
   "results": {
     "items": [
@@ -1137,7 +1191,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+    "updatedAt": "2026-11-27T17:26:02.074584+00:00"
   },
   "schedule": {
     "items": [
@@ -1562,7 +1616,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+    "updatedAt": "2026-11-27T17:26:02.074584+00:00"
   },
   "season": 2026,
   "stats": {
@@ -4131,6 +4185,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-11-27T17:17:02.291306+00:00"
+    "updatedAt": "2026-11-27T17:26:02.074584+00:00"
   }
 }
