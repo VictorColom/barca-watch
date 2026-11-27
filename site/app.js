@@ -4,11 +4,7 @@ const competitions = {
   copa: { name: 'Copa del Rey', short: 'Copa', source: 'https://rfef.es/es/noticias/competiciones-masculinas/copa-del-rey', icon: 'cup' },
   champions: { name: 'Champions League', short: 'Champions', source: 'https://it.uefa.com/uefachampionsleague/standings/', icon: 'star' },
 };
-const championsZones = {
-  1: { style: 'direct', label: '1º–8º · Dirette agli ottavi' },
-  9: { style: 'playoff', label: '9º–24º · Spareggi (play-off)' },
-  25: { style: 'out', label: '25º–36º · Eliminate' },
-};
+const championsBreaks = { 9: 'playoff', 25: 'out' };
 const ligaZoneNames = { champions: 'Champions League', europa: 'Europa League', conference: 'Conference League', relegation: 'Retrocessione' };
 const icons = {
   league: '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 9h3v6H3m18-6h-3v6h3"/><circle cx="12" cy="12" r="2"/>',
@@ -110,16 +106,18 @@ function renderCompetitionPanel() {
   const results = filterBy(getItems('results'), key).slice(0, 6);
   const rows = getItems(key);
   const opponents = key === 'champions' ? new Set(filterBy(upcoming(), key).map((match) => teamKey(match.home === club ? match.away : match.home))) : new Set();
-  const zones = key === 'champions' ? championsZones : ligaZones(rows);
+  const zones = key === 'liga' ? ligaZones(rows) : {};
   const table = rows.length ? `<details><summary>Classifica completa${key === 'champions' ? ' · fase campionato' : ''}</summary>
-    <p class="table-note supporting">${key === 'champions' ? 'Le fasce indicano l’esito a fine fase campionato.' : 'Le fasce europee seguono la tabella ufficiale LALIGA e possono variare con la Copa del Rey e i posti aggiuntivi UEFA.'}</p>
-    <div class="table-scroll" tabindex="0" role="region" aria-label="Classifica ${item.name}"><table><thead><tr>
+    ${key === 'champions' ? '<p id="qualification-help" class="sr-only">A fine fase campionato, le prime otto accedono direttamente agli ottavi, dalla nona alla ventiquattresima si giocano gli spareggi e dalla venticinquesima sono eliminate.</p>' : '<p class="table-note supporting">Le fasce europee seguono la tabella ufficiale LALIGA e possono variare con la Copa del Rey e i posti aggiuntivi UEFA.</p>'}
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Classifica ${item.name}"${key === 'champions' ? ' aria-describedby="qualification-help"' : ''}><table><thead><tr>
     <th scope="col">Pos.</th><th scope="col">Squadra</th><th scope="col">Pt</th><th scope="col">PG</th><th scope="col">V</th><th scope="col">N</th><th scope="col">P</th><th scope="col">DR</th></tr></thead><tbody>
     ${rows.map((row) => {
       const opponent = opponents.has(teamKey(row.team));
       const zone = zones[row.position];
+      const separator = key === 'champions' ? championsBreaks[row.position] : undefined;
+      const classes = [row.barca ? 'barca' : '', opponent ? 'next-opponent' : '', separator ? `qualification-break ${separator}` : ''].filter(Boolean).join(' ');
       return `${zone ? `<tr class="qualification-zone ${zone.style}"><td colspan="8">${zone.label}</td></tr>` : ''}
-        <tr class="${row.barca ? 'barca' : opponent ? 'next-opponent' : ''}"><td>${row.position}</td><th scope="row">${safe(row.team)}${opponent ? '<span class="opponent-label">Prossima avversaria</span>' : ''}</th><td>${row.points}</td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.gd}</td></tr>`;
+        <tr class="${classes}"><td>${row.position}</td><th scope="row">${safe(row.team)}${opponent ? '<span class="opponent-label">Prossima avversaria</span>' : ''}</th><td>${row.points}</td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.gd}</td></tr>`;
     }).join('')}</tbody></table></div></details>` : '';
   const list = (matches, label, summary, fallback) => `<h3>${label}</h3>${matches.length ? `<ul class="panel-list">${matches.map((match) => `<li><a class="fixture-name" href="${safe(match.url)}">${safe(summary(match))}</a><span class="fixture-meta">${shortDate.format(dateOf(match.date))} · ${safe(roundName(match.round))}${match.score ? '' : ` · ${matchTime(match)}`}</span></li>`).join('')}</ul>` : `<p class="supporting">${fallback}</p>`}`;
   panel.innerHTML = `<h3>${item.name}</h3>${table}${list(upcomingMatches, 'Prossimi incontri', teamName, 'Nessun incontro pubblicato nel calendario del club.')}

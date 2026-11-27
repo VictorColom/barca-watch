@@ -20,6 +20,7 @@ button { font: inherit; color: inherit; }
 button, a { -webkit-tap-highlight-color: transparent; }
 :focus-visible { outline: 2px solid var(--gold); outline-offset: 4px; }
 [hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 h1, h2, h3, p { margin: 0; }
 section { scroll-margin-top: 1.5rem; }
 .shell { width: min(1192px, calc(100% - 64px)); margin-inline: auto; }
@@ -84,12 +85,11 @@ table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 th, td { padding: .5rem; border-bottom: 1px solid var(--line); text-align: center; }
 th:nth-child(2), td:nth-child(2) { text-align: left; }
 tr.barca { background: #3b2940; }
-tr.next-opponent { background: #242f55; }
-.opponent-label { display: inline-block; border: 1px solid #626fa4; border-radius: 4px; color: #e0e6ff; white-space: nowrap; font-size: .78rem; font-weight: 600; padding: .08rem .3rem; margin-left: .4rem; }
+tr.next-opponent { background: linear-gradient(90deg, #7788c323, #7788c30c 66%, transparent); }
+.opponent-label { display: inline-block; color: #b4bbd7; white-space: nowrap; font-size: .78rem; font-weight: 500; margin-left: .45rem; }
+.qualification-break.playoff > * { border-top: 2px solid #a48959; }
+.qualification-break.out > * { border-top: 2px solid #936274; }
 .qualification-zone td { text-align: left; font-size: .84rem; font-weight: 700; white-space: nowrap; border-top: 2px solid currentColor; }
-.qualification-zone.direct { background: #14312c; color: #a5edc7; }
-.qualification-zone.playoff { background: #3b3026; color: #ffda8c; }
-.qualification-zone.out { background: #38232e; color: #ffb2c8; }
 .qualification-zone.champions { background: #222b54; color: #c3ceff; }
 .qualification-zone.europa { background: #3b2c24; color: #ffcd9b; }
 .qualification-zone.conference { background: #14312c; color: #a5edc7; }
