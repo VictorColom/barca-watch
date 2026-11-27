@@ -38,8 +38,9 @@ const roundName = (round) => {
 };
 const matchTime = (match) => match.kickoff ? hour.format(new Date(match.kickoff)) : 'Data e ora da confermare';
 const resultName = (match) => `${match.home} ${match.score.join('–')} ${match.away}`;
+const minutesPlayed = (match, player) => match.playerTracking?.[player.shirt]?.minutes ?? player.minutes;
 const empty = (message) => `<p class="empty">${safe(message)}</p>`;
-const statLabels = { possessionPct: ['Possesso', '%'], shots: ['Tiri', ''], shotsOnTarget: ['Tiri in porta', ''], accuratePasses: ['Passaggi riusciti', ''], corners: ['Calci d’angolo', ''], offsides: ['Fuorigioco', ''], fouls: ['Falli', ''], yellowCards: ['Gialli', ''], redCards: ['Rossi', ''], distanceKm: ['Distanza totale', ' km'] };
+const statLabels = { possessionPct: ['Possesso', '%'], shots: ['Tiri', ''], shotsOnTarget: ['Tiri in porta', ''], accuratePasses: ['Passaggi riusciti', ''], corners: ['Calci d’angolo', ''], offsides: ['Fuorigioco', ''], fouls: ['Falli', ''], yellowCards: ['Gialli', ''], redCards: ['Rossi', ''] };
 const clubAliases = { 'sporting lisbon': 'sporting cp', 'sporting portugal': 'sporting cp', 'como 1907': 'como', 'feyenoord rotterdam': 'feyenoord', 'inter milan': 'internazionale', 'fc internazionale': 'internazionale', 'psg': 'paris saint germain' };
 const teamKey = (team) => {
   const normalized = team.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
@@ -173,7 +174,7 @@ function renderStats() {
   const stats = filterBy(getItems('stats'), statsFilter);
   const totals = new Map();
   const playerTotal = (name) => {
-    if (!totals.has(name)) totals.set(name, { name, goals: 0, assists: 0 });
+    if (!totals.has(name)) totals.set(name, { name, goals: 0, assists: 0, minutes: null });
     return totals.get(name);
   };
   for (const match of stats) {
@@ -181,28 +182,38 @@ function renderStats() {
       if (!goal.ownGoal) playerTotal(goal.player).goals += 1;
     }
     for (const player of match.players ?? []) {
-      if (player.assists) playerTotal(player.player).assists += player.assists;
+      const minutes = minutesPlayed(match, player);
+      if (player.assists || minutes != null) {
+        const total = playerTotal(player.player);
+        total.assists += player.assists;
+        if (minutes != null) total.minutes = (total.minutes ?? 0) + minutes;
+      }
     }
   }
   const distanceRows = stats.filter((match) => match.metrics?.distanceKm != null);
   const goalCoverage = stats.filter((match) => Array.isArray(match.goals)).length;
   const assistCoverage = stats.filter((match) => match.players?.length).length;
-  $('stats').innerHTML = `<article class="panel stat-card"><h3>Gol e assist</h3>
-    ${totals.size ? `<p class="supporting">Copertura · Gol ${goalCoverage}/${stats.length} partite, assist ${assistCoverage}/${stats.length}</p>
-    <div class="filters" id="leaderboard-sort" aria-label="Ordina i giocatori"><button class="filter" type="button" data-order="goals">Per gol</button><button class="filter" type="button" data-order="assists">Per assist</button></div>
-    <table class="player-table" aria-label="Gol e assist dei giocatori del Barcellona"><thead><tr><th scope="col">Giocatore</th><th scope="col" id="goals-heading">Gol</th><th scope="col" id="assists-heading">Assist</th></tr></thead><tbody id="leaderboard"></tbody></table>` : '<p class="supporting">Nessun gol o assist disponibile per questa selezione.</p>'}</article>
-    <article class="panel stat-card"><h3>Partita per partita</h3>
+  const minuteCoverage = stats.filter((match) => match.players?.length && match.players.every((player) => minutesPlayed(match, player) != null)).length;
+  const leaderboard = `<article class="panel stat-card"><h3>Gol, assist e minuti</h3>
+    ${totals.size ? `<p class="supporting">Copertura su ${stats.length} partite · Gol ${goalCoverage}, assist ${assistCoverage}, minuti ${minuteCoverage}</p>
+    <div class="filters" id="leaderboard-sort" aria-label="Ordina i giocatori"><button class="filter" type="button" data-order="goals">Per gol</button><button class="filter" type="button" data-order="assists">Per assist</button><button class="filter" type="button" data-order="minutes">Per minuti</button></div>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Classifica giocatori del Barça"><table class="player-table"><thead><tr><th scope="col">Giocatore</th><th scope="col" id="goals-heading">Gol</th><th scope="col" id="assists-heading">Assist</th><th scope="col" id="minutes-heading">Minuti</th></tr></thead><tbody id="leaderboard"></tbody></table></div>` : '<p class="supporting">Nessuna statistica dei giocatori disponibile per questa selezione.</p>'}</article>`;
+  $('stats').innerHTML = `<article class="panel stat-card"><h3>Partita per partita</h3>
     ${stats.length ? `<label class="supporting" for="match-stats-select">Scegli una partita conclusa</label><select id="match-stats-select">${stats.map((match, index) => `<option value="${index}">${shortDate.format(dateOf(match.date))} · ${safe(resultName(match))}</option>`).join('')}</select><div id="stat-detail" aria-live="polite"></div>` : '<p class="supporting">Nessuna partita conclusa con statistiche disponibili per questa selezione.</p>'}
-    ${distanceRows.length ? `<details class="distance-list" open><summary>Chilometri del Barça per partita (${distanceRows.length})</summary><table class="player-table" aria-label="Chilometri del Barcellona per partita"><thead><tr><th scope="col">Partita di Champions</th><th scope="col">Km</th></tr></thead><tbody>${distanceRows.map((match) => `<tr><th scope="row"><a class="text-link" href="${safe(match.trackingUrl)}">${safe(teamName(match))}</a></th><td>${number.format(match.metrics.distanceKm)}</td></tr>`).join('')}</tbody></table></details>` : ''}</article>`;
+    ${distanceRows.length ? `<details class="distance-list" open><summary>Chilometri del Barça per partita (${distanceRows.length})</summary><table class="player-table" aria-label="Chilometri del Barcellona per partita"><thead><tr><th scope="col">Partita di Champions</th><th scope="col">Km</th></tr></thead><tbody>${distanceRows.map((match) => `<tr><th scope="row"><a class="text-link" href="${safe(match.trackingUrl)}">${safe(teamName(match))}</a></th><td>${number.format(match.metrics.distanceKm)}</td></tr>`).join('')}</tbody></table></details>` : ''}</article>${leaderboard}`;
   if (totals.size) {
     const controls = $('leaderboard-sort');
     const updateLeaderboard = () => {
       const secondary = statsOrder === 'goals' ? 'assists' : 'goals';
-      const rows = [...totals.values()].sort((a, b) => b[statsOrder] - a[statsOrder] || b[secondary] - a[secondary] || a.name.localeCompare(b.name, 'it'));
-      $('leaderboard').innerHTML = rows.map(({ name, goals, assists }) => `<tr><th scope="row">${safe(name)}</th><td>${goals}</td><td>${assists}</td></tr>`).join('');
-      $(`${statsOrder}-heading`).setAttribute('aria-sort', 'descending');
-      $(`${secondary}-heading`).removeAttribute('aria-sort');
-      for (const control of controls.children) control.setAttribute('aria-pressed', String(control.dataset.order === statsOrder));
+      const rows = [...totals.values()].sort((a, b) => (b[statsOrder] ?? -1) - (a[statsOrder] ?? -1) || b[secondary] - a[secondary] || a.name.localeCompare(b.name, 'it'));
+      $('leaderboard').innerHTML = rows.map(({ name, goals, assists, minutes }) => `<tr><th scope="row">${safe(name)}</th><td>${goals}</td><td>${assists}</td><td>${minutes == null ? '—' : number.format(minutes)}</td></tr>`).join('');
+      for (const control of controls.children) {
+        const active = control.dataset.order === statsOrder;
+        control.setAttribute('aria-pressed', String(active));
+        const heading = $(`${control.dataset.order}-heading`);
+        if (active) heading.setAttribute('aria-sort', 'descending');
+        else heading.removeAttribute('aria-sort');
+      }
     };
     controls.addEventListener('click', (event) => {
       const order = event.target.closest('[data-order]');
@@ -222,14 +233,20 @@ function renderStats() {
 function renderMatchStats(match) {
   const numbers = Object.entries(statLabels).map(([key, [label, unit]]) => {
     const value = match.metrics?.[key];
-    return value == null && key !== 'distanceKm' ? '' : `<div><dt>${label}</dt><dd>${value == null ? 'Dato non pubblicato' : number.format(value) + unit}</dd></div>`;
+    return value == null ? '' : `<div><dt>${label}</dt><dd>${number.format(value) + unit}</dd></div>`;
   }).join('');
+  const distance = match.metrics?.distanceKm;
   const goals = match.goals?.map((goal) => `${goal.player}${goal.minute ? ` ${goal.minute}` : ''}${goal.ownGoal ? ' (autogol avversario)' : ''}`);
   const players = match.players ?? [];
-  const playerStats = players.length ? `<details><summary>Gol, assist e tiri per giocatore</summary><table class="player-table" aria-label="Statistiche giocatori del Barcellona"><thead><tr><th scope="col">Giocatore</th><th scope="col">Gol</th><th scope="col">Assist</th><th scope="col">Tiri</th></tr></thead><tbody>${players.map(({ player, goals, assists, shots }) => `<tr><th scope="row">${safe(player)}</th><td>${goals}</td><td>${assists}</td><td>${shots}</td></tr>`).join('')}</tbody></table></details>` : '';
+  const playerSource = match.playerTracking ? 'Minuti ufficiali e chilometri UEFA dove disponibili.' : 'Minuti stimati da formazioni, sostituzioni ed espulsioni ESPN.';
+  const playerStats = players.length ? `<details><summary>Minuti, chilometri e statistiche per giocatore</summary><p class="supporting">${playerSource} Minuti al netto del recupero.</p><div class="table-scroll" tabindex="0" role="region" aria-label="Statistiche giocatori del Barça per partita"><table class="player-table"><thead><tr><th scope="col">Giocatore</th><th scope="col">Minuti</th><th scope="col">Km</th><th scope="col">Gol</th><th scope="col">Assist</th><th scope="col">Tiri</th></tr></thead><tbody>${players.map((player) => {
+    const km = match.playerTracking?.[player.shirt]?.distanceKm;
+    return `<tr><th scope="row">${safe(player.player)}</th><td>${minutesPlayed(match, player) ?? '—'}</td><td>${km == null ? '—' : number.format(km)}</td><td>${player.goals}</td><td>${player.assists}</td><td>${player.shots}</td></tr>`;
+  }).join('')}</tbody></table></div></details>` : '';
   $('stat-detail').innerHTML = `<p class="stats-score">${safe(resultName(match))}</p>
+    <dl class="match-highlights"><div><dt>Chilometri del Barça</dt><dd${distance == null ? ' class="stat-unavailable"' : ''}>${distance == null ? 'Dato non disponibile' : `${number.format(distance)} km`}</dd></div><div><dt>Durata della partita</dt><dd${match.matchMinutes == null ? ' class="stat-unavailable"' : ''}>${match.matchMinutes == null ? 'Dato non disponibile' : `${match.matchMinutes} min`}</dd></div></dl>
     <p class="supporting">Marcatori Barça · ${goals?.length ? safe(goals.join(', ')) : Array.isArray(goals) ? 'Nessun gol' : 'Dati non disponibili'}</p>
-    <dl class="numbers">${numbers}</dl>${playerStats}
+    ${playerStats}<dl class="numbers">${numbers}</dl>
     <p class="list-footer">${match.url ? `<a class="text-link" href="${safe(match.url)}">Tabellino ESPN</a>` : ''}${match.trackingUrl ? ` · <a class="text-link" href="${safe(match.trackingUrl)}">Dati UEFA</a>` : ''}</p>`;
 }
 

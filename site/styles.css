@@ -38,27 +38,13 @@ section { scroll-margin-top: 1.5rem; }
 .season { border: 1px solid #3a3451; background: #1d192c; border-radius: 5px; padding: .32rem .68rem; font-size: .84rem; white-space: nowrap; color: #eddfef; }
 
 .hero { min-height: 390px; margin-top: 30px; border: 1px solid #393149; border-radius: 13px; overflow: hidden; position: relative; isolation: isolate; padding: clamp(1.4rem, 4vw, 3.25rem); display: grid; grid-template-columns: 1fr minmax(240px, 310px); gap: 2rem; align-items: center; background: #191330; }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#100c20 1%,#110d21eb 23%,#10102470 65%,#140e2866), url('./assets/stadio.webp') center 48% / cover; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#100c20 1%,#110d21eb 23%,#10102470 65%,#140e2866), url('./assets/stadio-notturno.webp') center 48% / cover; }
 .hero-copy { max-width: 600px; min-width: 0; container-type: inline-size; }
 .eyebrow { color: var(--gold); font-size: .8rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
 .hero-label { display: flex; align-items: center; gap: .65rem; }
 .hero-label::before { content: ""; width: 21px; height: 2px; background: var(--gold); }
-.hero-heading { position: relative; width: fit-content; max-width: 100%; }
-.hero h1 { margin: .45rem 0 .75rem; font: 600 clamp(3.35rem, 8.5vw, 7.25rem)/.91 var(--heading); font-size: min(21cqi, clamp(3.35rem, 8.5vw, 7.25rem)); letter-spacing: -.015em; }
-.hero-fc { display: block; width: max-content; font-size: .7em; line-height: .86; color: #9398b2; }
-.hero-word { display: inline-block; position: relative; white-space: nowrap; vertical-align: top; filter: drop-shadow(0 1px 0 #0e1024b3) drop-shadow(0 -1px 0 #8388ae3b); }
-.hero-word-text { display: block; color: #5b5e77; }
-.hero-title-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
-.hero-word.wave-ready .hero-title-canvas { opacity: 1; }
-.hero-word.wave-ready .hero-word-text { opacity: 0; }
-.hero-motion { position: absolute; inset-inline-start: clamp(3.25rem, 22%, 6rem); inset-block-start: 0; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #797d9e55; background: #16142675; color: #a8aecb; cursor: pointer; }
-.hero-motion:hover { border-color: #a7accb; background: #232238; }
-.hero-motion span { width: 9px; height: 11px; border-inline: 2px solid currentColor; }
-.hero-motion[data-paused] span { width: 0; height: 0; border: 0; border-block: 5px solid transparent; border-inline-start: 8px solid currentColor; margin-inline-start: 2px; }
-@supports (background-clip: text) or (-webkit-background-clip: text) {
-  .hero-fc { background: linear-gradient(115deg, #999eb8, #747e9e 70%, #8c7489); color: transparent; -webkit-background-clip: text; background-clip: text; }
-  .hero-word-text { background-color: #5b5e77; background-image: linear-gradient(#63678282, #63678282), url('./assets/tessuto-notturno.webp'); background-size: 100% 100%, 100% 170%; background-position: center; color: transparent; -webkit-background-clip: text; background-clip: text; }
-}
+.hero h1 { margin: .45rem 0 .7rem; font: 800 clamp(3.35rem, 8.5vw, 7.25rem)/.85 var(--heading); font-size: min(21cqi, clamp(3.35rem, 8.5vw, 7.25rem)); letter-spacing: -.025em; }
+.hero h1 em { display: block; font-style: normal; color: var(--gold); }
 .hero-copy > p:not(.eyebrow) { color: #e3dae9; margin-bottom: 1.3rem; }
 .button { border: 1px solid transparent; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 42px; border-radius: 6px; padding: .52rem .86rem; text-decoration: none; font-size: .86rem; font-weight: 700; line-height: 1.25; }
 .button-primary { background: var(--gold); color: #21162e; }
@@ -118,12 +104,17 @@ tr.next-opponent { background: linear-gradient(90deg, #7788c323, #7788c30c 66%, 
 .filters { display: flex; flex-wrap: wrap; gap: .45rem; margin: .9rem 0; }
 .filter { border-radius: 5px; border: 1px solid var(--line); background: transparent; padding: .36rem .75rem; color: var(--muted); cursor: pointer; font-weight: 700; font-size: .84rem; min-height: 36px; }
 .filter[aria-pressed="true"], .filter:hover { border-color: #80656c; background: #312439; color: var(--white); }
-.stats-grid { display: grid; grid-template-columns: minmax(220px, 1fr) minmax(0, 1.8fr); gap: .9rem; }
+.stats-grid { display: grid; grid-template-columns: minmax(0, 1.65fr) minmax(230px, 1fr); gap: .9rem; }
 .stat-card { padding: 1rem 1.05rem; min-width: 0; }
 .stat-card h3 { margin-bottom: .6rem; }
 .stat-card .supporting { margin: .45rem 0; }
 .stat-card select { display: block; width: 100%; margin: .45rem 0 .65rem; padding: .55rem .65rem; background: #1d1b30; color: var(--white); font: inherit; border: 1px solid #47435d; border-radius: 5px; }
 .stats-score { font: 700 1.5rem/1.2 var(--heading); margin: .5rem 0; }
+.match-highlights { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .45rem; margin: .7rem 0; }
+.match-highlights div { padding: .6rem .7rem; border: 1px solid #403b56; border-radius: 6px; background: #1c1b31; }
+.match-highlights dt { color: var(--muted); font-size: .83rem; }
+.match-highlights dd { margin: .1rem 0 0; font: 700 1.65rem/1.05 var(--heading); color: var(--gold); }
+.match-highlights .stat-unavailable { font: 500 .86rem/1.35 var(--body); color: var(--muted); }
 .numbers { display: grid; grid-template-columns: 1fr 1fr; gap: .45rem .8rem; margin: .65rem 0; }
 .numbers div { border-top: 1px solid var(--line); padding-top: .4rem; }
 .numbers dt, .numbers dd { margin: 0; }
@@ -181,7 +172,6 @@ dialog p { margin: .7rem 0 1rem; }
   .hero { margin-top: 16px; grid-template-columns: 1fr; gap: 1.2rem; }
   .hero::before { background-position: 62% center; }
   .hero h1 { font-size: clamp(3.15rem, 13.5vw, 5rem); font-size: min(20cqi, clamp(3.15rem, 13.5vw, 5rem)); }
-  .hero-motion { width: 44px; height: 44px; inset-block-start: -.35rem; }
   .section { margin: 1.8rem 0; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: .65rem; }
   .competition-grid, .editorial-grid, .stats-grid { grid-template-columns: 1fr; gap: .55rem; }

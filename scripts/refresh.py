@@ -35,11 +35,11 @@ ITALIAN_PUBLISHERS = {'calcio.com', 'corrieredellosport.it', 'dazn.com', 'eurosp
                       'tuttomercatoweb.com', 'tuttosport.com'}
 
 
-def download(url):
+def download(url, limit=5_000_000):
     request = Request(url, headers={'User-Agent': 'BarcaWatch/1.0 (+https://github.com/VictorColom/barca-watch)'})
     with urlopen(request, timeout=25) as response:
-        content = response.read(5_000_001)
-        if len(content) > 5_000_000:
+        content = response.read(limit + 1)
+        if len(content) > limit:
             raise ValueError('Risposta della fonte troppo grande')
         return content.decode('utf-8')
 
@@ -229,6 +229,77 @@ def uefa_distance(html, match):
     return float(value) if value and float(value) > 0 else None
 
 
+def uefa_player_tracking(url, match):
+    match_id = capture(r'/match/(\d+)--', url)
+    if not match_id:
+        raise ValueError('Identificativo partita UEFA assente')
+    lineup = json.loads(download(f'https://match.uefa.com/v5/matches/{match_id}/lineups'))
+    side = 'homeTeam' if match['home'] == 'FC Barcelona' else 'awayTeam'
+    team = lineup[side]
+    if lineup['matchId'] != match_id or team['team']['id'] != '50080':
+        raise ValueError('Formazione UEFA di un’altra partita o squadra')
+
+    shirts = {member['player']['id']: str(member['jerseyNumber']) for member in [*team['field'], *team['bench']]
+              if member.get('jerseyNumber') is not None}
+    raw = download(f'https://matchstats.uefa.com/v1/player-statistics/{match_id}', limit=10_000_000)
+    tracked = {}
+    for player in json.loads(raw):
+        shirt = shirts.get(player.get('playerId'))
+        if player.get('teamId') != '50080' or shirt is None:
+            continue
+        stats = {stat['name']: stat.get('value', '') for stat in player['statistics']
+                 if stat['name'] in ('minutes_played_official', 'distance_covered')}
+        reported_minutes = stats.get('minutes_played_official', '')
+        reported_distance = stats.get('distance_covered', '')
+        values = {}
+        if re.fullmatch(r'\d+', reported_minutes) and int(reported_minutes) <= 120:
+            values['minutes'] = int(reported_minutes)
+        if re.fullmatch(r'\d+(?:\.\d+)?', reported_distance) and float(reported_distance) > 0:
+            values['distanceKm'] = float(reported_distance)
+        if values:
+            tracked[shirt] = values
+    if not tracked:
+        raise ValueError('Statistiche individuali UEFA non ancora pubblicate')
+    return tracked
+
+
+def espn_minutes(data, roster):
+    events = [event for event in data.get('keyEvents', []) if not event.get('shootout')]
+    if not any(event['type']['type'] == 'end-regular-time' for event in events):
+        return None, {}
+    duration = 120 if any(event.get('period', {}).get('number') in (3, 4) for event in events) else 90
+    entries = {player['athlete']['id']: 0 for player in roster if player.get('starter')}
+    exits = {}
+    for event in events:
+        if event.get('team', {}).get('id') != '83':
+            continue
+        kind = event['type']['type']
+        if kind != 'substitution' and not ('red-card' in kind or 'second-yellow' in kind):
+            continue
+        participants = [person.get('athlete', {}).get('id') for person in event.get('participants', [])]
+        clock = event.get('clock', {})
+        minute = re.match(r'^(\d+)', clock.get('displayValue', ''))
+        if not minute or not all(participants):
+            continue
+        time = min(int(minute.group(1)), duration)
+        if kind == 'substitution' and len(participants) == 2:
+            entered, departed = participants
+            entries[entered] = time
+            exits.setdefault(departed, time)
+        elif kind != 'substitution' and participants:
+            exits.setdefault(participants[0], time)
+
+    minutes = {}
+    for player in roster:
+        athlete = player['athlete']['id']
+        if athlete not in entries or (player.get('subbedOut') and athlete not in exits):
+            continue
+        end = exits.get(athlete, duration)
+        if end >= entries[athlete]:
+            minutes[athlete] = end - entries[athlete]
+    return duration, minutes
+
+
 def espn_details(text, match):
     data = json.loads(text)
     if data['header']['id'] != match['id']:
@@ -240,6 +311,9 @@ def espn_details(text, match):
     detail = {'metrics': {metrics[stat['name']]: float(stat['displayValue']) for stat in (info or {}).get('statistics', [])
                           if stat['name'] in metrics and re.fullmatch(r'\d+(?:\.\d+)?', stat['displayValue'])}}
     roster = next((team['roster'] for team in data.get('rosters', []) if team['team']['id'] == '83'), [])
+    duration, minutes = espn_minutes(data, roster)
+    if duration is not None:
+        detail['matchMinutes'] = duration
     players = []
     scored = {}
     for player in roster:
@@ -247,7 +321,8 @@ def espn_details(text, match):
         name = player['athlete']['displayName']
         if stats.get('appearances'):
             players.append({'player': name, 'goals': stats.get('totalGoals', 0),
-                            'assists': stats.get('goalAssists', 0), 'shots': stats.get('totalShots', 0)})
+                            'assists': stats.get('goalAssists', 0), 'shots': stats.get('totalShots', 0),
+                            'minutes': minutes.get(player['athlete']['id']), 'shirt': player.get('jersey')})
             if stats.get('totalGoals'):
                 scored[player['athlete']['id']] = (name, stats['totalGoals'])
     goals = []
@@ -272,7 +347,8 @@ def espn_details(text, match):
 def enrich_match(match, tracking_url, previous):
     detail = {**previous, **match}
     recent = match['date'] >= (TODAY - timedelta(days=3)).isoformat()
-    if 'goals' not in detail or not detail.get('metrics') or recent:
+    missing_shirts = tracking_url and any('shirt' not in player for player in detail.get('players', []))
+    if 'goals' not in detail or not detail.get('metrics') or 'matchMinutes' not in detail or missing_shirts or recent:
         try:
             url = f"{ESPN}/{ESPN_LEAGUES[match['competition']]}/summary?event={match['id']}"
             stats = espn_details(download(url), match)
@@ -288,6 +364,12 @@ def enrich_match(match, tracking_url, previous):
                 detail['trackingUrl'] = tracking_url
         except (OSError, TypeError, ValueError, KeyError) as error:
             print(f"::warning::UEFA {match['id']}: {error}", file=sys.stderr)
+    if tracking_url and ('playerTracking' not in detail or recent):
+        try:
+            detail['playerTracking'] = uefa_player_tracking(tracking_url, match)
+            detail['trackingUrl'] = tracking_url
+        except (OSError, TypeError, ValueError, KeyError) as error:
+            print(f"::warning::Giocatori UEFA {match['id']}: {error}", file=sys.stderr)
     return detail
 
 
