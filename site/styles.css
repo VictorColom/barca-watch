@@ -45,19 +45,19 @@ section { scroll-margin-top: 1.5rem; }
 .hero-label::before { content: ""; width: 21px; height: 2px; background: var(--gold); }
 .hero-heading { position: relative; width: fit-content; max-width: 100%; }
 .hero h1 { margin: .45rem 0 .75rem; font: 600 clamp(3.35rem, 8.5vw, 7.25rem)/.91 var(--heading); font-size: min(21cqi, clamp(3.35rem, 8.5vw, 7.25rem)); letter-spacing: -.015em; }
-.hero-fc { display: block; width: max-content; font-size: .7em; line-height: .86; color: #cbd1ff; }
-.hero-word { display: inline-block; position: relative; white-space: nowrap; vertical-align: top; filter: brightness(.7) saturate(.82) drop-shadow(0 0 .12em #45377a37); }
-.hero-word-text { display: block; color: #f3749f; }
+.hero-fc { display: block; width: max-content; font-size: .7em; line-height: .86; color: #9398b2; }
+.hero-word { display: inline-block; position: relative; white-space: nowrap; vertical-align: top; filter: drop-shadow(0 1px 0 #0e1024b3) drop-shadow(0 -1px 0 #8388ae3b); }
+.hero-word-text { display: block; color: #5b5e77; }
 .hero-title-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
 .hero-word.wave-ready .hero-title-canvas { opacity: 1; }
 .hero-word.wave-ready .hero-word-text { opacity: 0; }
-.hero-motion { position: absolute; inset-inline-end: 0; inset-block-start: 0; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #a2a6d14d; background: #18152e92; color: #e6e8fa; cursor: pointer; }
-.hero-motion:hover { border-color: #c1c6f6; background: #242044; }
+.hero-motion { position: absolute; inset-inline-start: clamp(3.25rem, 22%, 6rem); inset-block-start: 0; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #797d9e55; background: #16142675; color: #a8aecb; cursor: pointer; }
+.hero-motion:hover { border-color: #a7accb; background: #232238; }
 .hero-motion span { width: 9px; height: 11px; border-inline: 2px solid currentColor; }
 .hero-motion[data-paused] span { width: 0; height: 0; border: 0; border-block: 5px solid transparent; border-inline-start: 8px solid currentColor; margin-inline-start: 2px; }
 @supports (background-clip: text) or (-webkit-background-clip: text) {
-  .hero-fc { background: linear-gradient(110deg, #ccd1e7 0%, #8291c0 56%, #b87491 100%); color: transparent; -webkit-background-clip: text; background-clip: text; }
-  .hero-word-text { background: url('./assets/bandiera.webp') center / 100% 150%, linear-gradient(104deg,#5368ea 7%,#e6547e 32%,#657aff 58%,#d8426a 76%); color: transparent; -webkit-background-clip: text; background-clip: text; }
+  .hero-fc { background: linear-gradient(115deg, #999eb8, #747e9e 70%, #8c7489); color: transparent; -webkit-background-clip: text; background-clip: text; }
+  .hero-word-text { background-color: #5b5e77; background-image: linear-gradient(#63678282, #63678282), url('./assets/tessuto-notturno.webp'); background-size: 100% 100%, 100% 170%; background-position: center; color: transparent; -webkit-background-clip: text; background-clip: text; }
 }
 .hero-copy > p:not(.eyebrow) { color: #e3dae9; margin-bottom: 1.3rem; }
 .button { border: 1px solid transparent; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 42px; border-radius: 6px; padding: .52rem .86rem; text-decoration: none; font-size: .86rem; font-weight: 700; line-height: 1.25; }

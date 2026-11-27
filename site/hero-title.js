@@ -8,10 +8,10 @@ async function animateTitle() {
   const maskContext = mask.getContext('2d');
   if (!context || !maskContext || !window.ResizeObserver || !window.IntersectionObserver) return;
 
-  const flag = new Image();
-  flag.src = new URL('./assets/bandiera.webp', import.meta.url);
+  const texture = new Image();
+  texture.src = new URL('./assets/tessuto-notturno.webp', import.meta.url);
   try {
-    await Promise.all([flag.decode(), document.fonts?.ready]);
+    await Promise.all([texture.decode(), document.fonts?.ready]);
   } catch {
     return;
   }
@@ -24,29 +24,26 @@ async function animateTitle() {
   let lastPaint = 0;
   let seconds = 0;
 
-  function drawFlag() {
+  function drawTexture() {
     const { width, height } = canvas;
     const step = Math.max(1, Math.ceil(width / 76));
-    const sourceWidth = flag.naturalWidth;
-    const sourceHeight = flag.naturalHeight;
+    const sourceWidth = texture.naturalWidth;
+    const sourceHeight = texture.naturalHeight;
 
-    context.clearRect(0, 0, width, height);
+    context.fillStyle = '#636782';
+    context.fillRect(0, 0, width, height);
     for (let x = 0; x < width; x += step) {
       const slice = Math.min(step, width - x);
       const position = x / width;
-      const wave = position * 11 - seconds * 1.4;
-      const ripple = position * 20 + seconds * .8;
-      const fold = Math.sin(wave) * .065 + Math.sin(ripple) * .025;
-      const sourceX = sourceWidth * (.06 + position * .88 + Math.sin(wave) * .015);
-      const sourceY = sourceHeight * (.22 + fold);
-      context.drawImage(flag, sourceX, sourceY, slice / width * sourceWidth * .91, sourceHeight * .57,
+      const wave = position * 9 - seconds * .62;
+      const sourceX = sourceWidth * (.06 + position * .88 + Math.sin(wave) * .007);
+      const sourceY = sourceHeight * (.22 + Math.sin(wave) * .027);
+      context.globalAlpha = .49 + Math.cos(wave) * .035;
+      context.drawImage(texture, sourceX, sourceY, slice / width * sourceWidth * .89, sourceHeight * .57,
         x, 0, slice, height);
-
-      const light = Math.cos(wave) * .12 + Math.cos(ripple) * .03;
-      context.fillStyle = light >= 0 ? `rgba(240,225,255,${light})` : `rgba(12,9,38,${-light})`;
-      context.fillRect(x, 0, slice, height);
     }
 
+    context.globalAlpha = 1;
     context.globalCompositeOperation = 'destination-in';
     context.drawImage(mask, 0, 0);
     context.globalCompositeOperation = 'source-over';
@@ -68,13 +65,13 @@ async function animateTitle() {
     const baseline = (height + metrics.actualBoundingBoxAscent - metrics.actualBoundingBoxDescent) / 2;
     maskContext.setTransform(density * squeeze, 0, 0, density, density * (1 + metrics.actualBoundingBoxLeft * squeeze), 0);
     maskContext.fillText(text, 0, baseline);
-    drawFlag();
+    drawTexture();
   }
 
   function tick(now) {
     if (now - lastPaint >= 1000 / 30) {
       if (lastPaint) seconds += Math.min(now - lastPaint, 80) / 1000;
-      drawFlag();
+      drawTexture();
       lastPaint = now;
     }
     animation = requestAnimationFrame(tick);
@@ -86,7 +83,7 @@ async function animateTitle() {
     word.classList.toggle('wave-ready', motionAllowed);
     toggle.hidden = !motionAllowed;
     toggle.toggleAttribute('data-paused', paused);
-    toggle.setAttribute('aria-label', paused ? 'Riprendi il movimento della bandiera' : 'Metti in pausa la bandiera');
+    toggle.setAttribute('aria-label', paused ? 'Riprendi l’animazione del titolo' : 'Metti in pausa l’animazione del titolo');
 
     if (playing && !animation) {
       lastPaint = 0;
