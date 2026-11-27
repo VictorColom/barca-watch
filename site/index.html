@@ -12,6 +12,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <script type="module" src="./app.js"></script>
+  <script type="module" src="./hero-title.js"></script>
 </head>
 <body>
   <a class="skip" href="#contenuto">Vai al contenuto</a>
@@ -30,7 +31,10 @@
     <section class="hero" id="copertina" aria-labelledby="hero-title">
       <div class="hero-copy">
         <p class="eyebrow hero-label">Prima squadra maschile</p>
-        <h1 id="hero-title">FC <em>BARCELONA</em></h1>
+        <div class="hero-heading">
+          <h1 id="hero-title"><span class="hero-fc">FC</span> <span class="hero-word"><span class="hero-word-text">BARCELONA</span><canvas class="hero-title-canvas" aria-hidden="true"></canvas></span></h1>
+          <button class="hero-motion" type="button" aria-label="Metti in pausa la bandiera" hidden><span aria-hidden="true"></span></button>
+        </div>
         <p>Partite, risultati e notizie della stagione blaugrana.</p>
         <a class="button button-primary" href="#partite">Vedi le prossime partite</a>
       </div>

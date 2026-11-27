@@ -39,12 +39,26 @@ section { scroll-margin-top: 1.5rem; }
 
 .hero { min-height: 390px; margin-top: 30px; border: 1px solid #393149; border-radius: 13px; overflow: hidden; position: relative; isolation: isolate; padding: clamp(1.4rem, 4vw, 3.25rem); display: grid; grid-template-columns: 1fr minmax(240px, 310px); gap: 2rem; align-items: center; background: #191330; }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(90deg,#100c20 1%,#110d21eb 23%,#10102470 65%,#140e2866), url('./assets/stadio.webp') center 48% / cover; }
-.hero-copy { max-width: 600px; }
+.hero-copy { max-width: 600px; min-width: 0; container-type: inline-size; }
 .eyebrow { color: var(--gold); font-size: .8rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
 .hero-label { display: flex; align-items: center; gap: .65rem; }
 .hero-label::before { content: ""; width: 21px; height: 2px; background: var(--gold); }
-.hero h1 { margin: .45rem 0 .7rem; font: 800 clamp(3.35rem, 8.5vw, 7.25rem)/.85 var(--heading); letter-spacing: -.025em; }
-.hero h1 em { display: block; font-style: normal; color: var(--gold); }
+.hero-heading { position: relative; width: fit-content; max-width: 100%; }
+.hero h1 { margin: .45rem 0 .75rem; font: 600 clamp(3.35rem, 8.5vw, 7.25rem)/.91 var(--heading); font-size: min(21cqi, clamp(3.35rem, 8.5vw, 7.25rem)); letter-spacing: -.015em; }
+.hero-fc { display: block; width: max-content; font-size: .7em; line-height: .86; color: #cbd1ff; }
+.hero-word { display: inline-block; position: relative; white-space: nowrap; vertical-align: top; filter: brightness(.7) saturate(.82) drop-shadow(0 0 .12em #45377a37); }
+.hero-word-text { display: block; color: #f3749f; }
+.hero-title-canvas { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.hero-word.wave-ready .hero-title-canvas { opacity: 1; }
+.hero-word.wave-ready .hero-word-text { opacity: 0; }
+.hero-motion { position: absolute; inset-inline-end: 0; inset-block-start: 0; width: 36px; height: 36px; display: grid; place-items: center; border-radius: 50%; border: 1px solid #a2a6d14d; background: #18152e92; color: #e6e8fa; cursor: pointer; }
+.hero-motion:hover { border-color: #c1c6f6; background: #242044; }
+.hero-motion span { width: 9px; height: 11px; border-inline: 2px solid currentColor; }
+.hero-motion[data-paused] span { width: 0; height: 0; border: 0; border-block: 5px solid transparent; border-inline-start: 8px solid currentColor; margin-inline-start: 2px; }
+@supports (background-clip: text) or (-webkit-background-clip: text) {
+  .hero-fc { background: linear-gradient(110deg, #ccd1e7 0%, #8291c0 56%, #b87491 100%); color: transparent; -webkit-background-clip: text; background-clip: text; }
+  .hero-word-text { background: url('./assets/bandiera.webp') center / 100% 150%, linear-gradient(104deg,#5368ea 7%,#e6547e 32%,#657aff 58%,#d8426a 76%); color: transparent; -webkit-background-clip: text; background-clip: text; }
+}
 .hero-copy > p:not(.eyebrow) { color: #e3dae9; margin-bottom: 1.3rem; }
 .button { border: 1px solid transparent; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: .45rem; min-height: 42px; border-radius: 6px; padding: .52rem .86rem; text-decoration: none; font-size: .86rem; font-weight: 700; line-height: 1.25; }
 .button-primary { background: var(--gold); color: #21162e; }
@@ -80,22 +94,18 @@ h3 { font: 700 1.65rem/1.1 var(--heading); }
 .competition-panel details { margin: 0 0 1.1rem; }
 .competition-panel summary { color: var(--gold); cursor: pointer; margin: .6rem 0; }
 .table-scroll { overflow-x: auto; }
-.table-note { margin-bottom: .45rem; }
 table { width: 100%; border-collapse: collapse; font-size: .92rem; }
 th, td { padding: .5rem; border-bottom: 1px solid var(--line); text-align: center; }
 th:nth-child(2), td:nth-child(2) { text-align: left; }
 tr.barca { background: #3b2940; }
 tr.next-opponent { background: linear-gradient(90deg, #7788c323, #7788c30c 66%, transparent); }
 .opponent-label { display: inline-block; color: #b4bbd7; white-space: nowrap; font-size: .78rem; font-weight: 500; margin-left: .45rem; }
-.qualification-break.playoff > * { border-top: 2px solid #a48959; }
-.qualification-break.out > * { border-top: 2px solid #936274; }
-.qualification-zone td { text-align: left; font-size: .84rem; font-weight: 700; white-space: nowrap; border-top: 2px solid currentColor; }
-.qualification-zone.champions { background: #222b54; color: #c3ceff; }
-.qualification-zone.europa { background: #3b2c24; color: #ffcd9b; }
-.qualification-zone.conference { background: #14312c; color: #a5edc7; }
-.qualification-zone.relegation { background: #38232e; color: #ffb2c8; }
-.qualification-zone.neutral { background: #1b1b2f; color: var(--muted); border-color: var(--line); }
-.qualification-zone.neutral td { border-top-color: var(--line); }
+.qualification-break > * { border-top: 2px solid var(--separator-color); }
+.qualification-break.playoff { --separator-color: #a48959; }
+.qualification-break.out, .qualification-break.relegation { --separator-color: #936274; }
+.qualification-break.champions { --separator-color: #7785d2; }
+.qualification-break.europa { --separator-color: #bc8d58; }
+.qualification-break.conference { --separator-color: #5d9d84; }
 .player-table th:first-child { text-align: left; }
 .player-table td:nth-child(2), .player-table th:nth-child(2) { text-align: center; }
 .stat-card summary { color: var(--gold); cursor: pointer; margin: .6rem 0; }
@@ -170,7 +180,8 @@ dialog p { margin: .7rem 0 1rem; }
   .main-nav a { font-size: .86rem; }
   .hero { margin-top: 16px; grid-template-columns: 1fr; gap: 1.2rem; }
   .hero::before { background-position: 62% center; }
-  .hero h1 { font-size: clamp(3.15rem, 13.5vw, 5rem); }
+  .hero h1 { font-size: clamp(3.15rem, 13.5vw, 5rem); font-size: min(20cqi, clamp(3.15rem, 13.5vw, 5rem)); }
+  .hero-motion { width: 44px; height: 44px; inset-block-start: -.35rem; }
   .section { margin: 1.8rem 0; }
   .section-heading { align-items: flex-start; flex-direction: column; gap: .65rem; }
   .competition-grid, .editorial-grid, .stats-grid { grid-template-columns: 1fr; gap: .55rem; }

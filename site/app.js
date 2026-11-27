@@ -106,18 +106,21 @@ function renderCompetitionPanel() {
   const results = filterBy(getItems('results'), key).slice(0, 6);
   const rows = getItems(key);
   const opponents = key === 'champions' ? new Set(filterBy(upcoming(), key).map((match) => teamKey(match.home === club ? match.away : match.home))) : new Set();
-  const zones = key === 'liga' ? ligaZones(rows) : {};
+  const zones = key === 'liga' ? ligaZones(rows) : [];
+  const separators = key === 'champions' ? championsBreaks : Object.fromEntries(zones.map(({ style, start, end }) =>
+    [style === 'relegation' ? start : end + 1, style]));
+  const qualificationHelp = key === 'champions'
+    ? 'A fine fase campionato, le prime otto accedono direttamente agli ottavi, dalla nona alla ventiquattresima si giocano gli spareggi e dalla venticinquesima sono eliminate.'
+    : zones.map(({ style, start, end }) => `${ligaZoneNames[style]}, ${start === end ? `posizione ${start}` : `dalla posizione ${start} alla ${end}`}.`).join(' ');
   const table = rows.length ? `<details><summary>Classifica completa${key === 'champions' ? ' · fase campionato' : ''}</summary>
-    ${key === 'champions' ? '<p id="qualification-help" class="sr-only">A fine fase campionato, le prime otto accedono direttamente agli ottavi, dalla nona alla ventiquattresima si giocano gli spareggi e dalla venticinquesima sono eliminate.</p>' : '<p class="table-note supporting">Le fasce europee seguono la tabella ufficiale LALIGA e possono variare con la Copa del Rey e i posti aggiuntivi UEFA.</p>'}
-    <div class="table-scroll" tabindex="0" role="region" aria-label="Classifica ${item.name}"${key === 'champions' ? ' aria-describedby="qualification-help"' : ''}><table><thead><tr>
+    <p id="qualification-help" class="sr-only">${qualificationHelp}${key === 'liga' ? ' Le fasce europee seguono la tabella ufficiale LALIGA e possono variare con la Copa del Rey e i posti aggiuntivi UEFA.' : ''}</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="Classifica ${item.name}" aria-describedby="qualification-help"><table><thead><tr>
     <th scope="col">Pos.</th><th scope="col">Squadra</th><th scope="col">Pt</th><th scope="col">PG</th><th scope="col">V</th><th scope="col">N</th><th scope="col">P</th><th scope="col">DR</th></tr></thead><tbody>
     ${rows.map((row) => {
       const opponent = opponents.has(teamKey(row.team));
-      const zone = zones[row.position];
-      const separator = key === 'champions' ? championsBreaks[row.position] : undefined;
+      const separator = separators[row.position];
       const classes = [row.barca ? 'barca' : '', opponent ? 'next-opponent' : '', separator ? `qualification-break ${separator}` : ''].filter(Boolean).join(' ');
-      return `${zone ? `<tr class="qualification-zone ${zone.style}"><td colspan="8">${zone.label}</td></tr>` : ''}
-        <tr class="${classes}"><td>${row.position}</td><th scope="row">${safe(row.team)}${opponent ? '<span class="opponent-label">Prossima avversaria</span>' : ''}</th><td>${row.points}</td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.gd}</td></tr>`;
+      return `<tr class="${classes}"><td>${row.position}</td><th scope="row">${safe(row.team)}${opponent ? '<span class="opponent-label">Prossima avversaria</span>' : ''}</th><td>${row.points}</td><td>${row.played}</td><td>${row.wins}</td><td>${row.draws}</td><td>${row.losses}</td><td>${row.gd}</td></tr>`;
     }).join('')}</tbody></table></div></details>` : '';
   const list = (matches, label, summary, fallback) => `<h3>${label}</h3>${matches.length ? `<ul class="panel-list">${matches.map((match) => `<li><a class="fixture-name" href="${safe(match.url)}">${safe(summary(match))}</a><span class="fixture-meta">${shortDate.format(dateOf(match.date))} · ${safe(roundName(match.round))}${match.score ? '' : ` · ${matchTime(match)}`}</span></li>`).join('')}</ul>` : `<p class="supporting">${fallback}</p>`}`;
   panel.innerHTML = `<h3>${item.name}</h3>${table}${list(upcomingMatches, 'Prossimi incontri', teamName, 'Nessun incontro pubblicato nel calendario del club.')}
@@ -132,11 +135,7 @@ function ligaZones(rows) {
     if (last && last.style === row.zone) last.end = row.position;
     else groups.push({ style: row.zone, start: row.position, end: row.position });
   }
-  if (!groups.some(({ style }) => style)) return {};
-  return Object.fromEntries(groups.map(({ style, start, end }) => {
-    const range = start === end ? `${start}º` : `${start}º–${end}º`;
-    return [start, { style: style || 'neutral', label: `${range} · ${ligaZoneNames[style] ?? 'Altre posizioni'}` }];
-  }));
+  return groups.filter(({ style }) => style);
 }
 
 function setupFilters(id, update) {
