@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
+    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
   },
   "liga": {
     "items": [
@@ -546,6 +546,20 @@
       },
       {
         "barca": false,
+        "draws": 2,
+        "ga": 33,
+        "gd": -10,
+        "gf": 23,
+        "losses": 6,
+        "played": 14,
+        "points": 20,
+        "position": 6,
+        "team": "R. Racing Club",
+        "wins": 6,
+        "zone": "europa"
+      },
+      {
+        "barca": false,
         "draws": 4,
         "ga": 20,
         "gd": -2,
@@ -553,22 +567,8 @@
         "losses": 4,
         "played": 13,
         "points": 19,
-        "position": 6,
-        "team": "Sevilla FC",
-        "wins": 5,
-        "zone": "europa"
-      },
-      {
-        "barca": false,
-        "draws": 2,
-        "ga": 32,
-        "gd": -12,
-        "gf": 20,
-        "losses": 6,
-        "played": 13,
-        "points": 17,
         "position": 7,
-        "team": "R. Racing Club",
+        "team": "Sevilla FC",
         "wins": 5,
         "zone": "conference"
       },
@@ -673,11 +673,11 @@
       {
         "barca": false,
         "draws": 6,
-        "ga": 22,
-        "gd": -5,
-        "gf": 17,
-        "losses": 5,
-        "played": 13,
+        "ga": 25,
+        "gd": -7,
+        "gf": 18,
+        "losses": 6,
+        "played": 14,
         "points": 12,
         "position": 15,
         "team": "Levante UD",
@@ -755,10 +755,17 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
+    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-11-27",
+        "publishedAt": "2026-11-27T20:49:00+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Aston Villa, Emery torna sulla Champions: \"Ko contro Barça e Galatasaray sono diversi\"",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmF1Z2ZqR2Qza2xTRGdrZThDWnh2eEF1bDFGdHlRdXplSVlvdmdhZHFXU2l2WHY0YUVHYmc2WnpfbmZBbGVVS0FxWDczZTZDU04xWkxiX180Y0tteFl5ZHhKRnNCUlkwSDh3X0x3bFN5X2JzT25zRWRUX0hBaFBrNU5Bd1pySFd5YnZPNkpmdXJXM0ZEY1FQdEs2UDBrMkQzbm0wRzVsQmNLbkJITFhQV2V0RzA4cGs?oc=5"
+      },
       {
         "date": "2026-11-27",
         "publishedAt": "2026-11-27T15:11:16+00:00",
@@ -831,20 +838,13 @@
       },
       {
         "date": "2026-11-25",
-        "publishedAt": "2026-11-25T17:45:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Sabah FK-Barcellona in diretta oggi: dove vedere la partita in TV e streaming",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQaEx2T2ljazZqbkZyXzVUUUtpdlN5dGVDeDdwaElCZ3RrU1QzNDBpMERRRzdHc0dvOW0zbFZZMFhYQW9vMzN0MmZLaTdac0t3NUNoakRzUzVGRGhQUkJXS0pyeU8wOXlTTGdmbzluaTJKYzI3VlBTOFhlamp3Y1NrNnNsR2hqUjRTYlMwTlJnVmhINmtnN2UtbUlITlFxYTZ1eGdFT1BOTW9Nd0h4blEzVUNJelRBMUpBazFCRUhpbE1DcTZQV1dj?oc=5"
-      },
-      {
-        "date": "2026-11-25",
         "publishedAt": "2026-11-25T16:48:32+00:00",
         "publisher": "TUTTOmercatoWEB",
         "title": "Sabah-Barcellona, le formazioni ufficiali: de Jong in difesa, Gavi dal 1' e tridente rivoluzionato",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaFJ5bndPY3ZiQXlkblFoS3Zoei00Yjh4cjhyY0huOU1UWDcwMV9zWm1PRnYzWk9qdE5zT1BMZzJJVS1BV3R6SFJWQWdqdk4wa2VnWnpTd3pVMG9lYUxGc2xuajdaMW5VX1ROa0VLVEUyX1J1RzZBNWtYNXJ2Vks3MVJJZkZieGtqZmpSRGFWSXhKVjV1dU1zUGJUV0VIaThPRFpsZTU0eWRqMzhuMHlvYnNqUll5VDYxdzl0UmlTWTg3YWFPWW8tTzNaaTdodnJXYnc?oc=5"
       }
     ],
-    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
+    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
   },
   "results": {
     "items": [
@@ -1191,7 +1191,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
+    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
   },
   "schedule": {
     "items": [
@@ -1616,7 +1616,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
+    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
   },
   "season": 2026,
   "stats": {
@@ -4900,6 +4900,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-11-27T17:57:06.882354+00:00"
+    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
   }
 }
