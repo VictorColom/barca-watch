@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
+    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
   },
   "liga": {
     "items": [
@@ -490,40 +490,40 @@
       },
       {
         "barca": false,
-        "draws": 0,
-        "ga": 11,
-        "gd": 22,
-        "gf": 33,
+        "draws": 1,
+        "ga": 12,
+        "gd": 17,
+        "gf": 29,
         "losses": 2,
-        "played": 13,
-        "points": 33,
+        "played": 14,
+        "points": 34,
         "position": 2,
+        "team": "Atlético de Madrid",
+        "wins": 11,
+        "zone": "champions"
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 13,
+        "gd": 21,
+        "gf": 34,
+        "losses": 3,
+        "played": 14,
+        "points": 33,
+        "position": 3,
         "team": "Real Madrid",
         "wins": 11,
         "zone": "champions"
       },
       {
         "barca": false,
-        "draws": 1,
-        "ga": 10,
-        "gd": 16,
-        "gf": 26,
-        "losses": 2,
-        "played": 13,
-        "points": 31,
-        "position": 3,
-        "team": "Atlético de Madrid",
-        "wins": 10,
-        "zone": "champions"
-      },
-      {
-        "barca": false,
         "draws": 3,
-        "ga": 16,
-        "gd": 5,
+        "ga": 17,
+        "gd": 4,
         "gf": 21,
-        "losses": 2,
-        "played": 13,
+        "losses": 3,
+        "played": 14,
         "points": 27,
         "position": 4,
         "team": "Real Betis",
@@ -561,43 +561,43 @@
       {
         "barca": false,
         "draws": 4,
-        "ga": 20,
-        "gd": -2,
-        "gf": 18,
+        "ga": 15,
+        "gd": 4,
+        "gf": 19,
         "losses": 4,
         "played": 13,
         "points": 19,
         "position": 7,
-        "team": "Sevilla FC",
+        "team": "Athletic Club",
         "wins": 5,
         "zone": "conference"
       },
       {
         "barca": false,
         "draws": 4,
-        "ga": 12,
-        "gd": 3,
-        "gf": 15,
-        "losses": 4,
-        "played": 12,
-        "points": 16,
+        "ga": 19,
+        "gd": 1,
+        "gf": 20,
+        "losses": 5,
+        "played": 14,
+        "points": 19,
         "position": 8,
-        "team": "Athletic Club",
-        "wins": 4,
+        "team": "Deportivo Alavés",
+        "wins": 5,
         "zone": null
       },
       {
         "barca": false,
         "draws": 4,
-        "ga": 18,
-        "gd": 0,
+        "ga": 20,
+        "gd": -2,
         "gf": 18,
-        "losses": 5,
+        "losses": 4,
         "played": 13,
-        "points": 16,
+        "points": 19,
         "position": 9,
-        "team": "Deportivo Alavés",
-        "wins": 4,
+        "team": "Sevilla FC",
+        "wins": 5,
         "zone": null
       },
       {
@@ -645,13 +645,27 @@
       {
         "barca": false,
         "draws": 3,
+        "ga": 22,
+        "gd": -6,
+        "gf": 16,
+        "losses": 6,
+        "played": 13,
+        "points": 15,
+        "position": 13,
+        "team": "Rayo Vallecano",
+        "wins": 4,
+        "zone": null
+      },
+      {
+        "barca": false,
+        "draws": 3,
         "ga": 23,
         "gd": -10,
         "gf": 13,
         "losses": 6,
         "played": 13,
         "points": 15,
-        "position": 13,
+        "position": 14,
         "team": "CA Osasuna",
         "wins": 4,
         "zone": null
@@ -665,7 +679,7 @@
         "losses": 4,
         "played": 13,
         "points": 13,
-        "position": 14,
+        "position": 15,
         "team": "Celta",
         "wins": 2,
         "zone": null
@@ -679,23 +693,9 @@
         "losses": 6,
         "played": 14,
         "points": 12,
-        "position": 15,
+        "position": 16,
         "team": "Levante UD",
         "wins": 2,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 3,
-        "ga": 22,
-        "gd": -7,
-        "gf": 15,
-        "losses": 6,
-        "played": 12,
-        "points": 12,
-        "position": 16,
-        "team": "Rayo Vallecano",
-        "wins": 3,
         "zone": null
       },
       {
@@ -729,11 +729,11 @@
       {
         "barca": false,
         "draws": 5,
-        "ga": 21,
-        "gd": -6,
-        "gf": 15,
-        "losses": 6,
-        "played": 13,
+        "ga": 24,
+        "gd": -7,
+        "gf": 17,
+        "losses": 7,
+        "played": 14,
         "points": 11,
         "position": 19,
         "team": "Elche CF",
@@ -743,11 +743,11 @@
       {
         "barca": false,
         "draws": 5,
-        "ga": 24,
-        "gd": -15,
-        "gf": 9,
-        "losses": 8,
-        "played": 13,
+        "ga": 28,
+        "gd": -16,
+        "gf": 12,
+        "losses": 9,
+        "played": 14,
         "points": 5,
         "position": 20,
         "team": "Málaga CF",
@@ -755,23 +755,37 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
+    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T20:11:43+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Vitor Roque ripensa al Barça: \"Mi parlavano a malapena, non puoi essere pronto subito\"",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXhRUTc5RGNZaExCYWZRSGNFS2dwMUZ0bGdNazJ6UlVJQ0E5TzVIVG1qQzlGcW1MV0tqbFRsYUVFSDRWQ0NFVU5wUUhhckZqcm1GcGpoaS1WZW1yZVQ4QTBJeDduMXVCWWkxU3M3ZmduVW1WVERkMWgwMDVKeUFpem40UlBWVmVPOWVmckV1cTl4cTFmbGJpVWloREduMkhYNVRsQThNd0hfcDB3U2ZONlF5NHpzS2RhTUJLSg?oc=5"
+      },
+      {
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T15:25:58+00:00",
+        "publisher": "Goal.com",
+        "title": "Deportivo de A Coruna-Barcellona oggi in diretta: dove vedere la partita in TV e streaming",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWNUYm5MNnhjZTdyNVBiTWJ6QWN3WmhWRkVNc3FKOTZfbnN5Tnp4aWZBTWlDZ0JyODhIMmZ4ZUFTNlowbGlWSGcxUk16S1hlaWt6SXFVYkdFMlFKV2g4czZWSmNDUFh1ZlFvRi1WQnRuOTZMcEU1QnIzZGRPX2FPQWJzMXNsRlpHa0RXREZvX05ydnl6RVgwaUtBTlBiemhxSThlamtpcFVwMjNTaXhsREtsSk5SOE8tZm1RdEtvNzRCY3VSSUViNlNDdUcwa0VieFczYmRVN1U?oc=5"
+      },
+      {
+        "date": "2026-11-28",
+        "publishedAt": "2026-11-28T08:12:54+00:00",
+        "publisher": "Goal.com",
+        "title": "Come acquistare i biglietti per la Supercoppa di Spagna 2027: date, Barcellona-Atletico Madrid, Real Madrid-Real Sociedad, prezzi e altro",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ3IyTGhLTno1bDlzckpsSmNNd2xYZm9aMGtNd2ZHMnlnSFVoNkRELVF5eXFnbkJEeER4VFhuZGl5Mnc0NW9qblBIdEZTeF9HV0FQck5CRExkZlJSNjJJWjh4SDZKMngwV2NScHhqalJ6T2dqVmQyVS0ybllaYUZuaU11TlJpbWY2M2oxZDduYURoLXhoQ09xZnh5a3BVVTctckowU2hqb3ppMnAyRzh0TEZOS3ROb2o1c3RKazA0RmR4UGlnb2tCN09Oc2FiZTBwSy1iUk5pN1NqUUFaUU56Y1Q4Q1I4R3dHX1RXaW9CZTVubk15TlJqX013T1JpSG1abGtyVTlscmZqWjVDbzN4cXhJOFBHbzlzTFo0WUEzRnUwNXBneU5saTV6VlpNN0VaYjZV?oc=5"
+      },
       {
         "date": "2026-11-27",
         "publishedAt": "2026-11-27T20:49:00+00:00",
         "publisher": "TUTTOmercatoWEB",
         "title": "Aston Villa, Emery torna sulla Champions: \"Ko contro Barça e Galatasaray sono diversi\"",
         "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmF1Z2ZqR2Qza2xTRGdrZThDWnh2eEF1bDFGdHlRdXplSVlvdmdhZHFXU2l2WHY0YUVHYmc2WnpfbmZBbGVVS0FxWDczZTZDU04xWkxiX180Y0tteFl5ZHhKRnNCUlkwSDh3X0x3bFN5X2JzT25zRWRUX0hBaFBrNU5Bd1pySFd5YnZPNkpmdXJXM0ZEY1FQdEs2UDBrMkQzbm0wRzVsQmNLbkJITFhQV2V0RzA4cGs?oc=5"
-      },
-      {
-        "date": "2026-11-27",
-        "publishedAt": "2026-11-27T15:11:16+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Bisiwu può partire in prestito a gennaio: dall'Ajax ai Rangers, ci pensano tre club",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTByaDZWQ3ZQVlhGbHpFYUNLWXI0dHdoZFc2V28ydUx0VFZKdEVaeGpFa0l2cTFsR053b25SdlRxNEtTZ0twdWpjLWlSVmtfa0ctV3JmVjBZYTV6Sl92ckI3Tl9sSC04Tm9ORnRQVG1naDdzcWpPbEZ1ZkFNSzJIN2Z5T3lad0VVcGtURUdnbl9qX1o4ZC1hZTJaZlpleGpqZmJKWVlXNEt1REZlTXp2Y0k3bjFFTWtKTnRnY0k0WQ?oc=5"
       },
       {
         "date": "2026-11-27",
@@ -828,23 +842,9 @@
         "publisher": "TUTTOmercatoWEB",
         "title": "Champions League, Barcellona avanti a Baku: segna Gordon. Pari Slavia-Villarreal",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjhOZUprQXZPMzlzVkNHWEExTVNEdXQ3SXh0V3Zhc0lPWTJzV0Qyb1lxVjFYNXR0am1ESnR1RXdKSWtyV3NESWlrb204dHoyLVBVYW1BZUxidzktbGJFM0FaNG0wUWltUXo3SXUzd2Faa3RJWTlaSmQzSFNsemg3S282RE1ucDRKUzhaSEZkeTRUNW9uX3ROQ2RCcHFYRzI3ejYta0lZeFpGTXdvZl9IMjZ1VERFa2tmcy1ibHpCRQ?oc=5"
-      },
-      {
-        "date": "2026-11-25",
-        "publishedAt": "2026-11-25T17:45:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Sabah FK-Barcellona: le ultime notizie sulle formazioni e gli indisponibili",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPakp2aF9MTGFYOWp1MlVyV3lzMFBMV2g0ajZvdks4Q3UtSmplS1JiTnhHYmRFUzUtMl9Yb3FLR2RXTVQwRzFDWkxHR1JmajhpQWU3amViZ2ZocWRLQlJNY1lvbnMwdUYxOUNKLWFteHlrQVRHRGpUbThYWS1ZRWZsc1lhbXF5MnU3QURSb280eGJ2VHp5MEEzYlBIakZVWkwwMW56UEo2NWRkLUxUM2xRZzVWX0JTTXJVNVBieHB3?oc=5"
-      },
-      {
-        "date": "2026-11-25",
-        "publishedAt": "2026-11-25T16:48:32+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Sabah-Barcellona, le formazioni ufficiali: de Jong in difesa, Gavi dal 1' e tridente rivoluzionato",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOaFJ5bndPY3ZiQXlkblFoS3Zoei00Yjh4cjhyY0huOU1UWDcwMV9zWm1PRnYzWk9qdE5zT1BMZzJJVS1BV3R6SFJWQWdqdk4wa2VnWnpTd3pVMG9lYUxGc2xuajdaMW5VX1ROa0VLVEUyX1J1RzZBNWtYNXJ2Vks3MVJJZkZieGtqZmpSRGFWSXhKVjV1dU1zUGJUV0VIaThPRFpsZTU0eWRqMzhuMHlvYnNqUll5VDYxdzl0UmlTWTg3YWFPWW8tTzNaaTdodnJXYnc?oc=5"
       }
     ],
-    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
+    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
   },
   "results": {
     "items": [
@@ -1191,7 +1191,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
+    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
   },
   "schedule": {
     "items": [
@@ -1616,7 +1616,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
+    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
   },
   "season": 2026,
   "stats": {
@@ -4900,6 +4900,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-11-28T05:19:20.425703+00:00"
+    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
   }
 }
