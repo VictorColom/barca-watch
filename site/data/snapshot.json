@@ -470,22 +470,22 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
+    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
   },
   "liga": {
     "items": [
       {
         "barca": true,
         "draws": 0,
-        "ga": 15,
-        "gd": 36,
-        "gf": 51,
+        "ga": 16,
+        "gd": 40,
+        "gf": 56,
         "losses": 1,
-        "played": 13,
-        "points": 36,
+        "played": 14,
+        "points": 39,
         "position": 1,
         "team": "FC Barcelona",
-        "wins": 12,
+        "wins": 13,
         "zone": "champions"
       },
       {
@@ -532,17 +532,31 @@
       },
       {
         "barca": false,
-        "draws": 1,
-        "ga": 23,
+        "draws": 4,
+        "ga": 22,
         "gd": 0,
-        "gf": 23,
-        "losses": 5,
-        "played": 13,
+        "gf": 22,
+        "losses": 4,
+        "played": 14,
         "points": 22,
         "position": 5,
+        "team": "Sevilla FC",
+        "wins": 6,
+        "zone": "champions"
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 27,
+        "gd": -2,
+        "gf": 25,
+        "losses": 6,
+        "played": 14,
+        "points": 22,
+        "position": 6,
         "team": "Real Sociedad",
         "wins": 7,
-        "zone": "champions"
+        "zone": "europa"
       },
       {
         "barca": false,
@@ -553,10 +567,10 @@
         "losses": 6,
         "played": 14,
         "points": 20,
-        "position": 6,
+        "position": 7,
         "team": "R. Racing Club",
         "wins": 6,
-        "zone": "europa"
+        "zone": "conference"
       },
       {
         "barca": false,
@@ -567,10 +581,10 @@
         "losses": 4,
         "played": 13,
         "points": 19,
-        "position": 7,
+        "position": 8,
         "team": "Athletic Club",
         "wins": 5,
-        "zone": "conference"
+        "zone": null
       },
       {
         "barca": false,
@@ -581,36 +595,36 @@
         "losses": 5,
         "played": 14,
         "points": 19,
-        "position": 8,
+        "position": 9,
         "team": "Deportivo Alavés",
         "wins": 5,
         "zone": null
       },
       {
         "barca": false,
-        "draws": 4,
-        "ga": 20,
-        "gd": -2,
-        "gf": 18,
-        "losses": 4,
-        "played": 13,
-        "points": 19,
-        "position": 9,
-        "team": "Sevilla FC",
+        "draws": 3,
+        "ga": 19,
+        "gd": 2,
+        "gf": 21,
+        "losses": 6,
+        "played": 14,
+        "points": 18,
+        "position": 10,
+        "team": "Villarreal CF",
         "wins": 5,
         "zone": null
       },
       {
         "barca": false,
-        "draws": 3,
-        "ga": 18,
-        "gd": 1,
-        "gf": 19,
+        "draws": 4,
+        "ga": 24,
+        "gd": -10,
+        "gf": 14,
         "losses": 6,
-        "played": 13,
-        "points": 15,
-        "position": 10,
-        "team": "Villarreal CF",
+        "played": 14,
+        "points": 16,
+        "position": 11,
+        "team": "CA Osasuna",
         "wins": 4,
         "zone": null
       },
@@ -623,7 +637,7 @@
         "losses": 6,
         "played": 13,
         "points": 15,
-        "position": 11,
+        "position": 12,
         "team": "RCD Espanyol de Barcelona",
         "wins": 4,
         "zone": null
@@ -631,13 +645,13 @@
       {
         "barca": false,
         "draws": 6,
-        "ga": 17,
-        "gd": -1,
-        "gf": 16,
-        "losses": 4,
-        "played": 13,
+        "ga": 22,
+        "gd": -5,
+        "gf": 17,
+        "losses": 5,
+        "played": 14,
         "points": 15,
-        "position": 12,
+        "position": 13,
         "team": "RC Deportivo",
         "wins": 3,
         "zone": null
@@ -651,37 +665,37 @@
         "losses": 6,
         "played": 13,
         "points": 15,
-        "position": 13,
+        "position": 14,
         "team": "Rayo Vallecano",
         "wins": 4,
         "zone": null
       },
       {
         "barca": false,
-        "draws": 3,
-        "ga": 23,
-        "gd": -10,
-        "gf": 13,
-        "losses": 6,
-        "played": 13,
-        "points": 15,
-        "position": 14,
-        "team": "CA Osasuna",
-        "wins": 4,
-        "zone": null
-      },
-      {
-        "barca": false,
         "draws": 7,
-        "ga": 12,
-        "gd": -1,
-        "gf": 11,
-        "losses": 4,
-        "played": 13,
+        "ga": 14,
+        "gd": -2,
+        "gf": 12,
+        "losses": 5,
+        "played": 14,
         "points": 13,
         "position": 15,
         "team": "Celta",
         "wins": 2,
+        "zone": null
+      },
+      {
+        "barca": false,
+        "draws": 4,
+        "ga": 21,
+        "gd": -11,
+        "gf": 10,
+        "losses": 7,
+        "played": 14,
+        "points": 13,
+        "position": 16,
+        "team": "Valencia CF",
+        "wins": 3,
         "zone": null
       },
       {
@@ -693,23 +707,9 @@
         "losses": 6,
         "played": 14,
         "points": 12,
-        "position": 16,
+        "position": 17,
         "team": "Levante UD",
         "wins": 2,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 3,
-        "ga": 20,
-        "gd": -11,
-        "gf": 9,
-        "losses": 7,
-        "played": 13,
-        "points": 12,
-        "position": 17,
-        "team": "Valencia CF",
-        "wins": 3,
         "zone": null
       },
       {
@@ -755,10 +755,73 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
+    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-29T23:38:18+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Il Barça allunga, show con polemiche in Premier e ko Dortmund: il punto sul calcio estero",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjZUR2diUWxfVF9rNXMtVjZsYXE0T2VXR2NyNGVrVFQ3a2FqOXRiUnF0WERMbUJOeG83bWwzVGhVb3JHd09QODhMMGFHd0lDdW5aNnJlUGhQWDVCMTJ2cmdaSnpJYXdaNXlmOEtTQW03azJoRjV6NEF4MTllamk5YXhVRjU2T1Utb292emNsdlRSUG9IaEZTYmV2Z2lDdjNhcldLY0lxLUFUbWR3SjViOG93VTAybk4xajRvckpVSzRrOGthTWc?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T19:56:56+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Flick: \"Volevamo offrire una prestazione di alto livello, serviva partire forte\"",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM3llbHdZSEJndzdJZEJTUHltRDZ4SUZhUGNFYl9DN0RqUGVKY3VNOFZrOGkyS0UxcW1fdWxjWTVEMk9IclFabEZaN0JnZUZjNEplUFBoRDRkNVZXTXZOUkF1d2Y2SkNta3ZURGZXX1BmQ3h2dmNfbGRFNDNXLWQzcjlMT0tHbWxPN1JDV20xbXdSZTByd1BWRGR3alRmUFZDZHY5Y1hrSzRDaHBzcFRlX18tOUZaVkxDdC14Uy1lSGNvMXVNaUEzeTJIS0JYVkU?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T18:56:00+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Raphinha: \"Con il Real avevamo solo perso 3 punti, la fiducia era intatta\"",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZkdvWWNmbzd5WWhFWVpicXVLVDl4VGRWX2hweEswWlBWbFpyUFdJdnlfa0hqcGVhdlZTQW5JZkswNXRTZm13dE1wdkZ1YmttOU1pU2tZOUIwcWw0Rkx1bHBxQ3ZYcEtBcVRKVjBmSGRrdFVMRzJubjJXVVBUR0JuWWpJMXZFLVYwQUhmdlVlcDRYdkdGRXpyNGpTUktRNGthTTM2aWdtdmZBdHZ1V2dpNkRn?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T17:41:07+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Dani Olmo: \"Assist di Gordon? Pallone perfetto, mi è bastato colpirlo di testa\"",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVzNDanFBSlJSUlkxMEhESHpnZ3dvZEtmNmtqT2p6MkhHM1AzalNCSW93cUZxSXFIWVltTmNmQXFEVnZubHl4eTFreE5XLW5KMll6NXE5MWlvbnFXVzJZZEplNmNQRDZjRmxjR3U3WV96RlY5UkhDWU5EUzlYOUE2aHI2aGdSWjVUZlNhSjdUX2ZXN2pQS19MY3prcjBjTkE0eDdnV2NKajUwRDNXZTlWRXVlak00YmFQcXVXNXc0WjNUUkpLRnRv?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T17:19:06+00:00",
+        "publisher": "Tuttosport",
+        "title": "Barcellona show, cinquina al Deportivo nel segno di Raphinha e fuga in testa alla classifica",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxONldmYnhQbFdyNGo5QTRUcUNiam96RkpoSkJRUE52UG9iTUlwLXpjTXBESktsOE10M3BvSHdNcXFtR1MtQnh4aXRxMklmZk9lVEg5a3F2QmpQVnlTakI3X1N5OTM5RkJtLXlOV2FURkRabXl4X2lZZWxxSkJiX3lxblN5TEMtOGVjUGNRWFBkR2RCNFFRUU51eDM4S09ZZEV5eFY5VjQ5TEJMbG5UN29vV1ZmV09zVjdWbGVheGZyNVBhSVhJQnBhTGNUbjFUYk41MnYxWTRIbTlSZmU2dFBIQXVPNnozRTFLUTh0VmowY3F3YXlWLUJPVNIB-wFBVV95cUxQb2ZpNmpGeEh5Z2NTdVZtZF9Yd1l6cTNmbERmTXo1T0dweEk1MWN4NVRRLTZiRHJpTGQySVlMc2d6dVBMWWpBRDhnaktTUW5qNE01Y1RqRlozX2NQTmJLRkxtbDlBZ2d5cTV4MEo2NTMyMVhJNFF3alVxeXRsMFhZbnFsbW9LaEJiYVcwbnU1c1BEbW5hZzlESWVRQ1J1WUFSeUpwMWhmOHlNaGw2dDBWVHFrdTlLV2FVa3JOMWJBdk5xNl9sdGlqR2FZdjBVQ255NnBvSUpXaTJyaVRwMTZ0ZEZ6NTNGTXZLMzBWRVAtcDhTMmlTSXM1bW5tMA?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T17:11:59+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "LaLiga, cinquina esterna del Barcellona a La Coruña: super Raphinha, il Real va a -6",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdHQyQ1lheUc2TUJnejZNTDBfRUIwbFlESWNjSlVrRUhDNTRBdmp3UUh2NTJldVM0SFBtREpjb2hudmEtTHk2XzhDVXJqZVhKckJzSDB2Q0dBdDVOOG1DRXdvQ1NocmlobnVBemFZcUhwMTBoVjFaTEZxTUNob3h2aVpJTzlOaEZJV3RlSk9EN3I2MmhxejQwQjE1ZnhKRFVvX3JuMDhGTmc2VWFMRThnNkQ5RDZITnV0?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T14:42:00+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, occhi sul talento del Dortmund Gadou: sarà duello con altri due top club",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNlQ3ZG1mLWM0MXQxc3MxQjlwY3lVV3RHMWtoN2JlclhuNkJIaHRTN0pmMUpuYXFRR2p1anlBUC0yQ2RKVjV6aUtueU1XbUswVXhwQ0FIa1lxOUVkUVh6NUpNTXNEQnlSZllpM1loaVh5YWRPQWFmQVFtWHNEVW96UGFybm13TzR1ZXEtVk5SSnBZLXhaNW81NU5LTFBWNmQwTVROMmxpdlFWbDBFaUNIeXFzUW5xSFplWWd1MA?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T14:11:06+00:00",
+        "publisher": "Goal.com",
+        "title": "Deportivo La Coruña-Barcellona in diretta oggi: dove vederla in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOR3NmcUFxOVFQb2xvUjhxYzRickZ1cWlYbzRoWTZUbURYUWd3WUo0MzFqOG1TNXlFOVdmWERQX1dHVTR3cXVYMnRHZk5DcWRUdnpaN2pGdDZYRDhXSkdGWW9reDNqd1lXaDdwa2QyXzc3R0hGOWhCUXFhckxzbUlYcDhTRnBHRGh6a0Z5RjFzWHdOelJLZUVJb0EwdjBRYkFZVGZJR0t6ckVmenFpeTNBRnJ5X2t1NHdfWGxjblo3V3BkVEtoVXF2UA?oc=5"
+      },
+      {
+        "date": "2026-11-29",
+        "publishedAt": "2026-11-29T11:04:01+00:00",
+        "publisher": "DAZN",
+        "title": "Deportivo-Barcellona oggi su DAZN in streaming: orario e watchalong gratis | DAZN News Italia",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEEwc2kwUmx2cnpzczJYaVBLT0w1NWhHT19nR1c1YllkbDBMdDM5MlpXZFpyWV93b1FjcWp1TVN2TTBpb0l1VTgxcFd3RXE2b25mYnZ0OUU5ejZTdXJoMGJhLURPZVNFWEl6Q1kzUFF4WXFWT01MNzFwZkFTdWJfU2FaaTZKQ1JNYUlDMXZ4dlhCR1Z3NXhJYnZ4dDg0ZTUyUWJUbEtZcmpLOWZ3VlBid3FWdGl0eGRpcUYxTEZxVkI1bG41anVkZkxGOA?oc=5"
+      },
       {
         "date": "2026-11-28",
         "publishedAt": "2026-11-28T20:11:43+00:00",
@@ -779,75 +842,31 @@
         "publisher": "Goal.com",
         "title": "Come acquistare i biglietti per la Supercoppa di Spagna 2027: date, Barcellona-Atletico Madrid, Real Madrid-Real Sociedad, prezzi e altro",
         "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ3IyTGhLTno1bDlzckpsSmNNd2xYZm9aMGtNd2ZHMnlnSFVoNkRELVF5eXFnbkJEeER4VFhuZGl5Mnc0NW9qblBIdEZTeF9HV0FQck5CRExkZlJSNjJJWjh4SDZKMngwV2NScHhqalJ6T2dqVmQyVS0ybllaYUZuaU11TlJpbWY2M2oxZDduYURoLXhoQ09xZnh5a3BVVTctckowU2hqb3ppMnAyRzh0TEZOS3ROb2o1c3RKazA0RmR4UGlnb2tCN09Oc2FiZTBwSy1iUk5pN1NqUUFaUU56Y1Q4Q1I4R3dHX1RXaW9CZTVubk15TlJqX013T1JpSG1abGtyVTlscmZqWjVDbzN4cXhJOFBHbzlzTFo0WUEzRnUwNXBneU5saTV6VlpNN0VaYjZV?oc=5"
-      },
-      {
-        "date": "2026-11-27",
-        "publishedAt": "2026-11-27T20:49:00+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Aston Villa, Emery torna sulla Champions: \"Ko contro Barça e Galatasaray sono diversi\"",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZmF1Z2ZqR2Qza2xTRGdrZThDWnh2eEF1bDFGdHlRdXplSVlvdmdhZHFXU2l2WHY0YUVHYmc2WnpfbmZBbGVVS0FxWDczZTZDU04xWkxiX180Y0tteFl5ZHhKRnNCUlkwSDh3X0x3bFN5X2JzT25zRWRUX0hBaFBrNU5Bd1pySFd5YnZPNkpmdXJXM0ZEY1FQdEs2UDBrMkQzbm0wRzVsQmNLbkJITFhQV2V0RzA4cGs?oc=5"
-      },
-      {
-        "date": "2026-11-27",
-        "publishedAt": "2026-11-27T12:56:12+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, riecco Rodri: possibile convocazione col Deportivo. Balde resta in dubbio",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaDBkalYyQXlpRDI4ZUJESFU2cXAzaDJyakVqdUhoeGhZSFVsR1FXMlFlZnRIdzBoMVRSQ1NwZlBwdVl3a2Vnck54MFBJZVdDSk5UN1pXbnZXZ0NJc25UakE0V0ZXUmVmOE5DZTNkT3IxQ1ZWb2VkWlF1bzZRX2pldU9rTnFnZFk2dzFpeGNrMFpqN1JlanE1NnVQLWFPS3JiLUFVUnBBQjNITFhMRFVTa1V1SGpYczliV2l0Y25kdw?oc=5"
-      },
-      {
-        "date": "2026-11-27",
-        "publishedAt": "2026-11-27T10:42:52+00:00",
-        "publisher": "Calcio.com",
-        "title": "Barcellona, Frenkie de Jong diventa il difensore perfetto per Hansi Flick: precisione storica contro il Sabah",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdC1oaEJMd1hJTHRFcVNZdUZRd3htZTFRSEF5NmRoc1VtN2tnQTRYWmRYOTVMaGlxMG5ZT085T3lPY1ZnOGxMTUNGZGFmT2dJejY3LXVZeXMtaGlEUi1GeGZrWjUtMWhTMmJRODZSdmhwS3ZFcUs1M1lUNXhfbVNEaGQ5bFIxLURlNlFMUXpNdHhmUlZzWFJGczQyVThWTmZkcnpMcldOSmVJU0JUQTVQdUlNblVnTktEU2JBdC05UXFWUVdUbE9NZ1YyRzlXbUFfOGg5M2FWUUo?oc=5"
-      },
-      {
-        "date": "2026-11-27",
-        "publishedAt": "2026-11-26T23:15:00+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Il nuovo Bellingham, le ironie sul Barça e una Champions che lo incorona: Mou è tornato Special One",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZ2pWbTRSZ25MOTRtZGQxRHN6dm1RR2NxaV9oZGZrMEU5bU41OW9IVk1jZ1pmdVo5OFdlaU9hV3psTUFXN2RrWnliV3AwR1FyR3RZX3FPdllqUHFpTHBJc1I3WWl1MElaTG1LMFoydFdoRzFjd2RuaF9JNjdHdUl3TmtNc3VBWFpEb0pCY1V6dU1xeTR3c044LWJlMC1hNkVtYkttSEdDMkxqOThlcGNzNHJtSWVPY0phNWFMenFn?oc=5"
-      },
-      {
-        "date": "2026-11-26",
-        "publishedAt": "2026-11-26T11:37:21+00:00",
-        "publisher": "Calcio.com",
-        "title": "Champions League, Gavi dopo Sabah-Barcellona: \"Ho una mentalità unica, sono un giocatore di squadra\"",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdF91c1ZjSWtCeDl6RFk1S0Vlcm9nSzNMd1VLTmROYjZkQXYzZGdKNVNBeTRBNVF0QVE1LXpGUUtGUFpVWXRCODdBV2FMVWpNTmxzc0dZcC1OeElQb2N3cjJoUkN5Zk5wRS0yekRJX2NiZEpJbENsQndNWUl1SlN3VjV4Ti1nTUp5S1U0TnpFWnNVMnFIbU90UXA4WVFQRkU1SVNFTmExdEI3bFJSVFFOanF4Z3pJUVNtSlI4MFpUNDU?oc=5"
-      },
-      {
-        "date": "2026-11-26",
-        "publishedAt": "2026-11-26T08:00:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Biglietti Barcellona Champions League 2026/27: come acquistarli, calendario della fase campionato e prezzi",
-        "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQNWQ5RjBhb20xcExDR3JPX0haZkV6aW1QT3NyT0NwRktpdDRwQzFIeGYyalVsQmQ1bzNsNlRFcC1aaFNJV1FTMkRjNHo4R1p3dmZjdW5YUjlHQ2M2QURLUk5lRmhxMkUyMDZFZ2lQOTcyMENCQnpoNC0wd3FyMGZVelVlQUp1TEgzZ0x0M29Ca0NtLVdaSFZmT2FmeWRxSXF5WjhWbGk0cDNROGpucXlPWEdOa093aG1hamFBY3VoaURneVk1REg2OEJNcGl4alFUNElZWGstMTMtaWVSa1kyVEstSTR5WC1QN3hRT0s0bjRtdW5yaDk0NW1HZFY0R05sdnM4NUlB?oc=5"
-      },
-      {
-        "date": "2026-11-25",
-        "publishedAt": "2026-11-25T22:06:00+00:00",
-        "publisher": "Tuttosport",
-        "title": "Goleada Barcellona, crollo Bayern. Vincono Liverpool e Atletico, Bruno Fernandes illude lo United",
-        "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPd25Uelc1UnpxWGF5S3RMZFZzakJaNTJnYmp2VVdzV2hUX2xjeW1nZ3NpZUNhQXJscmJwak55Tkp3OUNTMm1lTHpiWTZZVFczQlR0bUtyLVVlTW44R2NlelZxNnB1YTZnVE9kaDVBaFpDOUlHSnU0cEhMdXh4RC1SUzdIdnVUeFNmdDFxVVBoY1VJemJ6aDA5Mk1xOXpxV1hRRGpxLTRfdTRod285Um5QMGxRNWcwOElRb0dORF9oTmlYdHpFV1FrVU96Wm5TNWQ2ekR6TTJ0TERQRFp0QVpqemsyTWI5YmdXclBZdnpPU3FvYjlzZkk4ajZsZkNBU0pm0gGDAkFVX3lxTE00Skloa3F3dFZHY08xMHVHWnlVbkVXUXM2WEpVSGFOckd2dzR1Z2pKLXRDX0g5Q3BMTTVXMEotR2RMVnRsUEdBeTdSOFR3UGFONXI4QjE2TTdEUExrbC1GRjlmVGdNQnMwSzN5SXdVcDNzdUNSUjVvbWhxUDBKX2JidFdmT1BhNU1Cb21faXdFRDhudUlXUjVidGF5dUc4REhOQzN3THNLc25Od2w2UmZDLXppNHpJTWFGd1ZLaGp5R01yLUgzTFBEYzRXT2dGNFE0RHU2QzJoVFlESnVvcVV3TDc4UVlNdXRQT2wtVWlsMHJDSEwyNENYcUZCaE1rb3ZWZ2M?oc=5"
-      },
-      {
-        "date": "2026-11-25",
-        "publishedAt": "2026-11-25T19:53:14+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Champions, la classifica aggiornata: Barcellona al 4° posto, Villarreal in zona playoff",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPb0xxbE9yZU9pS3FERkVEREstQTNka0pZWk9NQ08wLWtWcGt3OFo5ZXN2UURuX1ZqdnNTYk16U1VTX0Y2b0thNVpDd0pfQm5OVXZuT1Z0aHowSGRSQXRhSWgtdF80LTBCSHhKNFZkSkN4bFJDWkFIWWNWU1NKZ2xDSkZKNElJWnhNX0IyRzNfa2pEd05SOG9vc1BzZ0QzR3lZaExCRVF6cXhaU3hhUXczZllWSTdKS2pUb0RyM2xlcw?oc=5"
-      },
-      {
-        "date": "2026-11-25",
-        "publishedAt": "2026-11-25T18:42:14+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Champions League, Barcellona avanti a Baku: segna Gordon. Pari Slavia-Villarreal",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjhOZUprQXZPMzlzVkNHWEExTVNEdXQ3SXh0V3Zhc0lPWTJzV0Qyb1lxVjFYNXR0am1ESnR1RXdKSWtyV3NESWlrb204dHoyLVBVYW1BZUxidzktbGJFM0FaNG0wUWltUXo3SXUzd2Faa3RJWTlaSmQzSFNsemg3S282RE1ucDRKUzhaSEZkeTRUNW9uX3ROQ2RCcHFYRzI3ejYta0lZeFpGTXdvZl9IMjZ1VERFa2tmcy1ibHpCRQ?oc=5"
       }
     ],
-    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
+    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
   },
   "results": {
     "items": [
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "DEP",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-11-29",
+        "home": "Deportivo de La Coruña",
+        "id": "138412",
+        "kickoff": "2026-11-29T15:15:00+00:00",
+        "round": "Matchday 14",
+        "score": [
+          1,
+          5
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027",
+        "venue": "ABANCA-Riazor"
+      },
       {
         "away": "FC Barcelona",
         "badges": [
@@ -1191,25 +1210,10 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
+    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
   },
   "schedule": {
     "items": [
-      {
-        "away": "FC Barcelona",
-        "badges": [
-          "DEP",
-          "BCN"
-        ],
-        "competition": "liga",
-        "date": "2026-11-29",
-        "home": "Deportivo de La Coruña",
-        "id": "138412",
-        "kickoff": "2026-11-29T15:15:00+00:00",
-        "round": "Matchday 14",
-        "url": "https://www.fcbarcelona.com/en/matches/138412/deportivo-de-la-coruna-fc-barcelona-la-liga-2026-2027",
-        "venue": "ABANCA-Riazor"
-      },
       {
         "away": "Atlético Madrid",
         "badges": [
@@ -1616,11 +1620,192 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
+    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
   },
   "season": 2026,
   "stats": {
     "items": [
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-11-29",
+        "goals": [
+          {
+            "minute": "2'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          },
+          {
+            "minute": "20'",
+            "ownGoal": false,
+            "player": "Dani Olmo"
+          },
+          {
+            "minute": "50'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "83'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "90'+1'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          }
+        ],
+        "home": "Deportivo",
+        "id": "401882794",
+        "matchMinutes": 90,
+        "metrics": {
+          "accuratePasses": 711.0,
+          "corners": 8.0,
+          "fouls": 8.0,
+          "offsides": 2.0,
+          "possessionPct": 74.0,
+          "redCards": 0.0,
+          "shots": 23.0,
+          "shotsOnTarget": 12.0,
+          "yellowCards": 2.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 3,
+            "minutes": 90,
+            "player": "Raphinha",
+            "shirt": "11",
+            "shots": 7
+          },
+          {
+            "assists": 2,
+            "goals": 1,
+            "minutes": 90,
+            "player": "Lamine Yamal",
+            "shirt": "10",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 57,
+            "player": "Dani Olmo",
+            "shirt": "20",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 84,
+            "player": "Anthony Gordon",
+            "shirt": "17",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pedri",
+            "shirt": "8",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 65,
+            "player": "Eric García",
+            "shirt": "24",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 57,
+            "player": "João Cancelo",
+            "shirt": "2",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pau Cubarsí",
+            "shirt": "5",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 25,
+            "player": "Andreas Christensen",
+            "shirt": "15",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 65,
+            "player": "Frenkie de Jong",
+            "shirt": "21",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 33,
+            "player": "Gavi",
+            "shirt": "6",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Gerard Martín",
+            "shirt": "18",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Joan García",
+            "shirt": "1",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 25,
+            "player": "Jules Koundé",
+            "shirt": "23",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 6,
+            "player": "Karim Adeyemi",
+            "shirt": "14",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 33,
+            "player": "Rodri",
+            "shirt": "16",
+            "shots": 0
+          }
+        ],
+        "score": [
+          1,
+          5
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882794"
+      },
       {
         "away": "FC Barcelona",
         "competition": "champions",
@@ -4900,6 +5085,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-11-29T05:19:35.117747+00:00"
+    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
   }
 }
