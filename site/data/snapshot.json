@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
+    "updatedAt": "2026-12-01T05:27:21.433872+00:00"
   },
   "liga": {
     "items": [
@@ -617,28 +617,28 @@
       {
         "barca": false,
         "draws": 4,
+        "ga": 14,
+        "gd": 0,
+        "gf": 14,
+        "losses": 6,
+        "played": 14,
+        "points": 16,
+        "position": 11,
+        "team": "RCD Espanyol de Barcelona",
+        "wins": 4,
+        "zone": null
+      },
+      {
+        "barca": false,
+        "draws": 4,
         "ga": 24,
         "gd": -10,
         "gf": 14,
         "losses": 6,
         "played": 14,
         "points": 16,
-        "position": 11,
-        "team": "CA Osasuna",
-        "wins": 4,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 3,
-        "ga": 14,
-        "gd": 0,
-        "gf": 14,
-        "losses": 6,
-        "played": 13,
-        "points": 15,
         "position": 12,
-        "team": "RCD Espanyol de Barcelona",
+        "team": "CA Osasuna",
         "wins": 4,
         "zone": null
       },
@@ -700,6 +700,20 @@
       },
       {
         "barca": false,
+        "draws": 4,
+        "ga": 21,
+        "gd": -13,
+        "gf": 8,
+        "losses": 7,
+        "played": 14,
+        "points": 13,
+        "position": 17,
+        "team": "Getafe CF",
+        "wins": 3,
+        "zone": null
+      },
+      {
+        "barca": false,
         "draws": 6,
         "ga": 25,
         "gd": -7,
@@ -707,23 +721,9 @@
         "losses": 6,
         "played": 14,
         "points": 12,
-        "position": 17,
+        "position": 18,
         "team": "Levante UD",
         "wins": 2,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 3,
-        "ga": 21,
-        "gd": -13,
-        "gf": 8,
-        "losses": 7,
-        "played": 13,
-        "points": 12,
-        "position": 18,
-        "team": "Getafe CF",
-        "wins": 3,
         "zone": "relegation"
       },
       {
@@ -755,10 +755,24 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
+    "updatedAt": "2026-12-01T05:27:21.433872+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-30T20:42:22+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, la metamorfosi di Raphinha: da esterno a bomber, è lui il re dei gol in Europa",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWdkSVB0X0ZERGN1dDJ0ZXBrZnFnbjhVTzVGZlZPR1o5cEc0dThmTlIwLWpkRXVjRWhmSV9CYUR4Y045SHdiRFctY0VNY1RxZ0Item51TnBsRTlKanZtWTVCMkI2endmXy1DQVJDMk85TmRkREZEMDYtOFJXTUltNk1wcjVTSGw3MmFFcHFNelE4VmxKUUZhSWJkdXZfMUI4NlZ3R2FmZG1wZ3IyUjVvYWlQOXo?oc=5"
+      },
+      {
+        "date": "2026-11-30",
+        "publishedAt": "2026-11-30T17:56:41+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "De Jong, che sfortuna! Un altro mese di stop per il centrocampista olandese del Barça",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLWgwQmtBQ3VsTUkyQWNROFNWeTFpU0NxYVFZXzB6YWhXTVktc0dzY1RucDc0R1hNVzhyRFlBaWpLbmtKRXk4ZjlIMEJrMlBSNWktZmd3SzQ0TV9VNnk5S2lFUW9wV2EtODNiV2YtS0U2MGt6U21zNGpUeEVXMUkwYklES1NvYV9BVzdTMG5Sbk5SQnZzSHJtcExKYUFielI4ZGJEbWNodk5fOUJmOVp3?oc=5"
+      },
       {
         "date": "2026-11-30",
         "publishedAt": "2026-11-29T23:38:18+00:00",
@@ -828,23 +842,9 @@
         "publisher": "TUTTOmercatoWEB",
         "title": "Vitor Roque ripensa al Barça: \"Mi parlavano a malapena, non puoi essere pronto subito\"",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNLXhRUTc5RGNZaExCYWZRSGNFS2dwMUZ0bGdNazJ6UlVJQ0E5TzVIVG1qQzlGcW1MV0tqbFRsYUVFSDRWQ0NFVU5wUUhhckZqcm1GcGpoaS1WZW1yZVQ4QTBJeDduMXVCWWkxU3M3ZmduVW1WVERkMWgwMDVKeUFpem40UlBWVmVPOWVmckV1cTl4cTFmbGJpVWloREduMkhYNVRsQThNd0hfcDB3U2ZONlF5NHpzS2RhTUJLSg?oc=5"
-      },
-      {
-        "date": "2026-11-28",
-        "publishedAt": "2026-11-28T15:25:58+00:00",
-        "publisher": "Goal.com",
-        "title": "Deportivo de A Coruna-Barcellona oggi in diretta: dove vedere la partita in TV e streaming",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLWNUYm5MNnhjZTdyNVBiTWJ6QWN3WmhWRkVNc3FKOTZfbnN5Tnp4aWZBTWlDZ0JyODhIMmZ4ZUFTNlowbGlWSGcxUk16S1hlaWt6SXFVYkdFMlFKV2g4czZWSmNDUFh1ZlFvRi1WQnRuOTZMcEU1QnIzZGRPX2FPQWJzMXNsRlpHa0RXREZvX05ydnl6RVgwaUtBTlBiemhxSThlamtpcFVwMjNTaXhsREtsSk5SOE8tZm1RdEtvNzRCY3VSSUViNlNDdUcwa0VieFczYmRVN1U?oc=5"
-      },
-      {
-        "date": "2026-11-28",
-        "publishedAt": "2026-11-28T08:12:54+00:00",
-        "publisher": "Goal.com",
-        "title": "Come acquistare i biglietti per la Supercoppa di Spagna 2027: date, Barcellona-Atletico Madrid, Real Madrid-Real Sociedad, prezzi e altro",
-        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ3IyTGhLTno1bDlzckpsSmNNd2xYZm9aMGtNd2ZHMnlnSFVoNkRELVF5eXFnbkJEeER4VFhuZGl5Mnc0NW9qblBIdEZTeF9HV0FQck5CRExkZlJSNjJJWjh4SDZKMngwV2NScHhqalJ6T2dqVmQyVS0ybllaYUZuaU11TlJpbWY2M2oxZDduYURoLXhoQ09xZnh5a3BVVTctckowU2hqb3ppMnAyRzh0TEZOS3ROb2o1c3RKazA0RmR4UGlnb2tCN09Oc2FiZTBwSy1iUk5pN1NqUUFaUU56Y1Q4Q1I4R3dHX1RXaW9CZTVubk15TlJqX013T1JpSG1abGtyVTlscmZqWjVDbzN4cXhJOFBHbzlzTFo0WUEzRnUwNXBneU5saTV6VlpNN0VaYjZV?oc=5"
       }
     ],
-    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
+    "updatedAt": "2026-12-01T05:27:21.433872+00:00"
   },
   "results": {
     "items": [
@@ -1210,7 +1210,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
+    "updatedAt": "2026-12-01T05:27:21.433872+00:00"
   },
   "schedule": {
     "items": [
@@ -1281,10 +1281,10 @@
           "RSO"
         ],
         "competition": "liga",
-        "date": "2026-12-20",
+        "date": "2026-12-19",
         "home": "FC Barcelona",
         "id": "138443",
-        "kickoff": null,
+        "kickoff": "2026-12-19T20:00:00+00:00",
         "round": "Matchday 17",
         "url": "https://www.fcbarcelona.com/en/matches/138443/fc-barcelona-real-sociedad-la-liga-2026-2027",
         "venue": "Spotify Camp Nou"
@@ -1620,7 +1620,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
+    "updatedAt": "2026-12-01T05:27:21.433872+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5085,6 +5085,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-11-30T05:22:42.842250+00:00"
+    "updatedAt": "2026-12-01T05:27:21.433872+00:00"
   }
 }
