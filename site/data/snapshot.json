@@ -470,49 +470,49 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-02T05:26:42.167315+00:00"
+    "updatedAt": "2026-12-03T05:27:26.084485+00:00"
   },
   "liga": {
     "items": [
       {
         "barca": true,
         "draws": 0,
-        "ga": 16,
-        "gd": 40,
-        "gf": 56,
+        "ga": 17,
+        "gd": 41,
+        "gf": 58,
         "losses": 1,
-        "played": 14,
-        "points": 39,
+        "played": 15,
+        "points": 42,
         "position": 1,
         "team": "FC Barcelona",
-        "wins": 13,
-        "zone": "champions"
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 12,
-        "gd": 17,
-        "gf": 29,
-        "losses": 2,
-        "played": 14,
-        "points": 34,
-        "position": 2,
-        "team": "Atlético de Madrid",
-        "wins": 11,
+        "wins": 14,
         "zone": "champions"
       },
       {
         "barca": false,
         "draws": 0,
         "ga": 13,
-        "gd": 21,
-        "gf": 34,
+        "gd": 25,
+        "gf": 38,
         "losses": 3,
-        "played": 14,
-        "points": 33,
-        "position": 3,
+        "played": 15,
+        "points": 36,
+        "position": 2,
         "team": "Real Madrid",
+        "wins": 12,
+        "zone": "champions"
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 14,
+        "gd": 16,
+        "gf": 30,
+        "losses": 3,
+        "played": 15,
+        "points": 34,
+        "position": 3,
+        "team": "Atlético de Madrid",
         "wins": 11,
         "zone": "champions"
       },
@@ -547,11 +547,11 @@
       {
         "barca": false,
         "draws": 1,
-        "ga": 27,
-        "gd": -2,
+        "ga": 31,
+        "gd": -6,
         "gf": 25,
-        "losses": 6,
-        "played": 14,
+        "losses": 7,
+        "played": 15,
         "points": 22,
         "position": 6,
         "team": "Real Sociedad",
@@ -755,99 +755,118 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-02T05:26:42.167315+00:00"
+    "updatedAt": "2026-12-03T05:27:26.084485+00:00"
   },
   "news": {
     "items": [
       {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T20:56:11+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Atletico Madrid, Julian Alvarez: \"Daremo tutto per vincere. Barcellona? Io mi sento molto bene\"",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNem50MGhhZW5OS3dMTXQ0QU5yVm5JQUNxdTdBQXBhSEtiVFlQSkNGejNFZmw3WUs4dzkzX2JqNUotaFd0SzkzaDZaUGN5Yzd0d2ZFNXZadmJqckFXcGxlRTA4Y19SMDM3eWpPMEJ5azFvVENCNTZCM2FmYVlaOGt1cXZSWi1GcU41RnhlOGotTFNuTE9xNllMUmhvbkdUbGs0MDB1Xy1fTkxheXZ0UElVaW1Wemw1SXdwZ2V3UmNR?oc=5"
-      },
-      {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T20:40:33+00:00",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-03T01:13:48+00:00",
         "publisher": "Goal.com",
         "title": "Barcellona-Atletico Madrid in diretta oggi: dove vedere la partita in TV e streaming",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVTBYVGxXV3hPcHVSV19zM2lWUUVsTUg0WGpRRTJqeGtndl9yR2pkaHNNMm1vT1ZneVk4Nnd3SGZ2MGd2QzJFMW1kWmVGbWY4WUZ6REkwTjI0TlVSZ0tsVVFfbGI2U0ZrNWpUcThNZ3E3SEpWNmxsMVZ5RW9BMENUOGhxQUdFYjBHTXZtcTlPRmdpOWtqR29LOFZVTXRwdkdhYVpHckY5bkN3TDdrUEVmaUFodU52eVRPcTRZZk8xaGluZXRwRUtMdy1vOHJwTXFm?oc=5"
       },
       {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T20:11:00+00:00",
+        "date": "2026-12-03",
+        "publishedAt": "2026-12-02T23:11:40+00:00",
         "publisher": "TUTTOmercatoWEB",
-        "title": "Neymar: \"Non sarei andato via dal Barcellona, lo dissi a Messi. Ma non volevano pagarmi\"",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOM2ZZc08yNjBsazFpckJGcVRlSFpzcHJrVnkwWExfY2t3VGVlbkR4QzRueDlGeVBuVElmUHZ5XzVxcXV1MU8zQUFSZ3ZXZmVqRWZJM2Q1ZjUwRWNORUM3Vlk0SVMybHJvTnJFVkFDeEg4Qnl5QVdkQllmX09ZbFQxdlgwbE5uNUdUQUlzaWFyMldYd19pTDVDaXhTT1VBeVVKbnJXT1lyNHlRZnlIVEhGQ0hRajJZVlJ0aXhNVl9JVVg?oc=5"
+        "title": "Barcellona, paura per l'infortunio di Yamal. Possibile lesione al bicipite femorale",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVJsc1dXTnU4SzFoUmNvLWNGZmUxTFQ4VV9yQWZCS1dfYXlqVHFtcm1xSGpibWh0cjEwU1RVMnVUX19QTEFzMm5BODljeW9xY2Y4UmZtR2dZRDN3b3czendMZ2xVdS1kYlJ2OGswQlBnaHRCaUp0WHctaFNweXg2bWp5c2Y3Sl9sOEctS0Mwd1BFM3kwNm8xblVqdTI2eTc4ZGdnaFNNRVJ0anVzMlp0QS03TEhCa2M1NHNxVlpxdDA?oc=5"
       },
       {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T17:56:41+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "\"Barça o morte\" per davvero: le ceneri dei tifosi riposeranno al Camp Nou. Il listino prezzi",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNb0ZiQjlwNzVpV0s2RHVBcDZqTjVqUWFKbVlTSHBfV3Y1RHZleW81enFiR2hnRmwzTEFsX2h6LVZFS20xTjJJdFpMZWhWQ01QNk41TzlFZHdMeUlKOEJfYjRmTzR3bWpRTmRkU3lkRHY1bFQ1cHFwalliRUxyMVNGNGZlWU9UOGVJWF80SmZzNEpQTnNsb1ctSm1vT2YyUFdfMTJza3FFN3JDV2h3eEw3VndFWU15X1hjRnF3NU9paTg?oc=5"
-      },
-      {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T16:38:35+00:00",
-        "publisher": "Calcio.com",
-        "title": "Barcellona, Lamine Yamal e Raphinha al comando d'Europa: numeri da record nella Liga",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeU84QUItVUdxZENwTE96OEM0TDhuMG5OU3FNX3dmZnNkV3BONURVcWVuOVJoZnhnUldqdndmOGxZR3AtYUYzTWxvNXdmT3I0X1JJOFZyS2J5V1AxcE5NbGtEeGJHeHZZZEd2QzlZai1YeWFzaVVOV3lNbFdFTjJUZmNMZmZ2RkJMb0J5TTIxMHZRNGY4NFRMTG9panVKR2FBSVE0QUZSWFlPUTVkelE?oc=5"
-      },
-      {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T14:00:00+00:00",
-        "publisher": "Tuttosport",
-        "title": "Barcellona-Atletico Madrid, Simeone cerca la rivincita contro Flick",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ2dtOVBJM1JoSFJlck11YjdvSDdIanRHTEw3UzRTMmhYenZvenBWckphQUEtOFpFejl3a3JXSHRTVlBXZ2dCeU5zTktTY3cwS2V2aVhJX1RBSGdjRm8tbGhGMG5NQXhrZGpPV2JBbHJxaGUwMlR5UVR5am51SGlTc3VuYXR3Wk1pQ0lkNmFZeEhad0RiMFBrYkJ2S2lIbDQ1TUJvMXhXdEJTdnYtcVBVQ1RmV3VsbzlLQU5yVmhscXRNZUZ3ek9YNndwcjBJMjZpY1pJ0gHWAUFVX3lxTE11dGRVSnJIU3JBZUpXdUZjN0I0ZDdRRTdVUE9tMUFfMWFWVHpGbGcyLUdnbWVNT3EtTGNhdURXRkYtbVFvX21ZMnd4TVlqemE2SnhaQ19PRy0zV3M2TG1YTU9MaWtVMDZzdGIxSXRXZ3hqcnlieV85M2VobmZKRHpCSG52YV9LYnZuWjNWRDgwRF9hNUlxd0xNcFYwenRCNVl0blN4M2tyUWdibE9BQ0Q3VkMzOEd3Vl8tdFZLZnRDZzhpUmVMVUJtZllZa0UxN0V6NTFieGc?oc=5"
-      },
-      {
-        "date": "2026-12-01",
-        "publishedAt": "2026-12-01T08:56:44+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Aubameyang e il gol al Barcellona: \"Esultanza? Se ti devi scusare è meglio non giocare\"",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTjVCQXEyd1BaTVhiWU54cjNGa1pqOU1vU2VKN2lIOE9PcE5KUzU2eEFtTDVGUndUWTU3enZYb3ZydHBUM0ZVTHlEODU5VVVKVDlibndBRzhzMS05YXBJZzZPbnduYVJScUZGY2s2emY4UzcxZXBkUmdUOGJfdW5SZGhvMlRRRldCRHBwS0hjV05jQ2VRbGJUcjBSd3RMak1WbkVoSGMxNFNlTjBSZURZ?oc=5"
-      },
-      {
-        "date": "2026-11-30",
-        "publishedAt": "2026-11-30T20:42:22+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, la metamorfosi di Raphinha: da esterno a bomber, è lui il re dei gol in Europa",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWWdkSVB0X0ZERGN1dDJ0ZXBrZnFnbjhVTzVGZlZPR1o5cEc0dThmTlIwLWpkRXVjRWhmSV9CYUR4Y045SHdiRFctY0VNY1RxZ0Item51TnBsRTlKanZtWTVCMkI2endmXy1DQVJDMk85TmRkREZEMDYtOFJXTUltNk1wcjVTSGw3MmFFcHFNelE4VmxKUUZhSWJkdXZfMUI4NlZ3R2FmZG1wZ3IyUjVvYWlQOXo?oc=5"
-      },
-      {
-        "date": "2026-11-30",
-        "publishedAt": "2026-11-30T17:56:41+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "De Jong, che sfortuna! Un altro mese di stop per il centrocampista olandese del Barça",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPLWgwQmtBQ3VsTUkyQWNROFNWeTFpU0NxYVFZXzB6YWhXTVktc0dzY1RucDc0R1hNVzhyRFlBaWpLbmtKRXk4ZjlIMEJrMlBSNWktZmd3SzQ0TV9VNnk5S2lFUW9wV2EtODNiV2YtS0U2MGt6U21zNGpUeEVXMUkwYklES1NvYV9BVzdTMG5Sbk5SQnZzSHJtcExKYUFielI4ZGJEbWNodk5fOUJmOVp3?oc=5"
-      },
-      {
-        "date": "2026-11-30",
-        "publishedAt": "2026-11-30T15:34:00+00:00",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T22:43:42+00:00",
         "publisher": "DAZN",
-        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
+        "title": "Barcellona-Atletico Madrid 2-1: highlights su DAZN, gol di Yamal e Raphinha | DAZN News Italia",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG1mblo5MF9zWU5rX295U2NwelowTWcwZnZkOG9PSG5QVDB3a1EtN2dlMnVyVG9rM2hhM0s0QndzWkJpOWN1eVNUaENRMXNGVlprLTM0QmNmMGRZaWxvbnBEZXkycTVzMWNmR3EzUVBZZUNWS28yNzNvc2FvVWhURGNSUlE1WmVrY3JCdVV3OHhWenhWV0hnd0VwUGZBTUJmOUp5MTBMenI2QURHSzNWZ24ydm1aT0g5RGtZTU1UYw?oc=5"
       },
       {
-        "date": "2026-11-30",
-        "publishedAt": "2026-11-29T23:38:18+00:00",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T22:31:43+00:00",
         "publisher": "TUTTOmercatoWEB",
-        "title": "Il Barça allunga, show con polemiche in Premier e ko Dortmund: il punto sul calcio estero",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNjZUR2diUWxfVF9rNXMtVjZsYXE0T2VXR2NyNGVrVFQ3a2FqOXRiUnF0WERMbUJOeG83bWwzVGhVb3JHd09QODhMMGFHd0lDdW5aNnJlUGhQWDVCMTJ2cmdaSnpJYXdaNXlmOEtTQW03azJoRjV6NEF4MTllamk5YXhVRjU2T1Utb292emNsdlRSUG9IaEZTYmV2Z2lDdjNhcldLY0lxLUFUbWR3SjViOG93VTAybk4xajRvckpVSzRrOGthTWc?oc=5"
+        "title": "LaLiga, il Barcellona risponde al Real: 2-1 all’Atletico con Yamal protagonista",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObVlQRm0yQjlPV25CazA1MjBsZjhRdmJPbUpseUpOWk9VQWhsTE5tZHhGS29lenNCcW5nZk8wcmRJbzNhRlVNNmppZGt3TElWOEd1UWJvX0w5QjRzUTQ0WU5hTVh0Sm1STVNtR196ckhDVldKLTNxazIyQ2xUY3Z5UkI5aExmZjFwcmhhcFVTN1hTaFZseHF6NDNUaGQ3QW80aHo1anpnLTZMWnZPaTlSYjh0WEJCVG13RHE2SEV3?oc=5"
       },
       {
-        "date": "2026-11-29",
-        "publishedAt": "2026-11-29T19:56:56+00:00",
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T18:27:27+00:00",
         "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Flick: \"Volevamo offrire una prestazione di alto livello, serviva partire forte\"",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQM3llbHdZSEJndzdJZEJTUHltRDZ4SUZhUGNFYl9DN0RqUGVKY3VNOFZrOGkyS0UxcW1fdWxjWTVEMk9IclFabEZaN0JnZUZjNEplUFBoRDRkNVZXTXZOUkF1d2Y2SkNta3ZURGZXX1BmQ3h2dmNfbGRFNDNXLWQzcjlMT0tHbWxPN1JDV20xbXdSZTByd1BWRGR3alRmUFZDZHY5Y1hrSzRDaHBzcFRlX18tOUZaVkxDdC14Uy1lSGNvMXVNaUEzeTJIS0JYVkU?oc=5"
+        "title": "Barcellona, occhi in Brasile per il terzino destro: piace un talento del Bragantino",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOa3VrLUx3VUQxQVpvZUJyMUxXNDlWYk9BdGp4bGZHUkw3WmpWaU5RZVo1T1NJejBXU0pMc2FHT0ZZdE5RVlhhVHZwQzhqUEpHcXY5a0VBR3Q0Nm1JTFF2VUNDdXdVWVFPNGxfaTVqaWU3dWM5RGdnZ2UwZVpsVTU5TlNYZTJDSlBLS1pHWERsalJIUGZBbmR5YXNLN1BrM1k4WGJ5QjI5UTRwNnRuYmwzU1liMmFFVHNBeUE?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T17:42:37+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Laporta risponde al Real Madrid: \"Pensi ai fatti suoi e ci lasci in pace\"",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazRBazNRX3JveUQyRGh2aXM3emNpLThpcmtMTXlkLUNoX0txRVNiNXhfLWlpdWJqc1U4UGtvTk5SVlU3ZDBIZEJPVHduNk9OTmhJV25Zb2NzQVJOdVh4SF9TcVp4bTZ2UHRmTlQyVU16TkxJTmEzZmo1R25UOTkzRWx3MTBZY0tZcUl4aHBiSE9wekNaeU1ORnNXOHQ0OWdwM1FRYnFIYWxXNEtycEIyNWd6TGR2TVE?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T13:48:10+00:00",
+        "publisher": "Goal.com",
+        "title": "Perché il ritorno di Barcellona-Atletico Madrid si gioca prima della fine del girone d'andata",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTDFmOUhKLXkydWxINUhwdThIdHYtQ2hFVHF4aVdjX29QSUhkSU5MSkxuU0owLXVETUJVZVJndmxpZUEwRHp0UzdVVDg2VFR4TlZxZlQ1SHppNFR3M0NBR1JsOGlzN3ZTcEx3MVVtMFRheXNlUjhhTXhXMGNNTmF6MXMweFMtdmowSHU1LXdEdGZPYXFoTGYtWnp3OG9kb1h0Nm15WWNPNUNvTEdWb0t3RDl2Q2p5Y25Wdy1XZ0JQcXN0RUhscmptejhBY1FNeTR0M2lhbW4tY29TcFJpYWc?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T12:56:32+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Julian Alvarez contro il \"suo\" Barcellona, dopo l'affare sfumato in estate e il cambio d'agente",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWXFaMnNKdnZWNXhjQzM3SkViTEc0bi1pdlZPcWk2STFFMTJRNHREOWFRMk5vTF9nTUp4SE9pbnkxS2dWQjhjWlFGQ0FZbkhPUVlSQVJxU1hZVXYxWlJSM1pnOHpmREZ0Z1hzV3BUTXJnczhxQUZWMEdSWEpDWWdBOGdESFBaUFJMNGdhbGdkd3JZMlJtb294TWtVX1lJcC16MWQ4Y28wUFQ4Sk5oNmMtOGJ6Y3hoTFpJdXZWVlVrRS1DaGhiMWc?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T12:44:40+00:00",
+        "publisher": "Goal.com",
+        "title": "Formazioni Barcellona-Atletico Madrid: le ultime sulla partita e dove vederla in tv e streaming",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPZUlhTUk4Z3oxTEUtR1JRZ0NEOUVka0JNdmJuSDQ1dkM5U1pJWkQ4ZlJmUHF6RTB5RUREU2FyZW95Vld3TjQybjZlRE9xdkVYOFhJUHZaRFZWY2ZwaGUtOF81cU1RSW5Rc25hVWRtYlJJM3hjTlBBLV9kajg5S1U1My0zc2ZkejJ4UC1fZzJ1V0tVR3pUNFlYaDFabVNjS1kxOGZhOXplNlFNTExJeVpaVTJ5Tmw0dUZnYjVZQm9Lb1Y4ckVYWEpUdmdwbFlpTDlLMlMyMmRVdkZMckNPWVpz?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T10:20:17+00:00",
+        "publisher": "Calcio.com",
+        "title": "Barcellona, l'Atletico Madrid è avvisato: Dani Olmo pronto a colpire allo Spotify Camp Nou",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNTW1Pd0xfXzFnaFg0MVJLV1Z2anpNSE5NSUtid2ZtN3dJVDFFTnA2NFE5N2Mtd0hSYmVMVHE5V0sxRXVBWmxMR05IY3RaMGt0YnhwbkVCZDNoc0o0WTIzbGdRSGxKYUxfNHZtZFlNNUdDWFNSZjRyUF95dFQtVVVQU1RxQzdlazF3bTlnSC1nWmdhTmZ2OUxjYXFZNzdGLUhaMHR3VmNkUWc4Nk01ZGpIczVLUlJFUQ?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T10:08:15+00:00",
+        "publisher": "Calcio.com",
+        "title": "Barcellona-Atletico Madrid, tensione e mezzo titolo in palio allo Spotify Camp Nou",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNYnVRbWE4eTdwTllsQTk1dERDdEJvWVh3RXJqclhaVVFLY1Y1dHFCcFI0OEJoWFp6NTVDWUNrTS1McVRRY3hlUWVMMXl6anE4MkxtMlZpSW80c1k5VDdTQVF4b1FIb1RPc2JvNTRSZjlLRGNyR0FwbGdURWxFbU5WZmNBMm00THd5S1NfaHBWSlJxcEtncWdOR21Sd3FfRzBwWHhlbDFsSzFsX281dXhoRXQ1aGh3UQ?oc=5"
+      },
+      {
+        "date": "2026-12-02",
+        "publishedAt": "2026-12-02T09:58:52+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Schlotterbeck può lasciare il Borussia Dortmund. C'è una clausola pro Barcellona",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMC1obW4xdUI3Z0tqVTdFN1ZWZGxuZ0Fkd3dpMHZpUWxlRlUzLXBWY2pYVE5VY1NUZllyWUJycUF4bEQ1R0F3cUVhM2l5NkR4aUtLZ1VlTVhpWFl6REtMQVJDNUY2X2dEaUJaakJfbUV2RW52ZEdRazFaRlFETWYxY0Qza2p1UEdkT2dkQ1JBT21BNXc0eWdKTDNZOEVQSEtJUnVCdzVWQzB4Z1VOZzg2Ym8yX2M2ZHZXVGc?oc=5"
       }
     ],
-    "updatedAt": "2026-12-02T05:26:42.167315+00:00"
+    "updatedAt": "2026-12-03T05:27:26.084485+00:00"
   },
   "results": {
     "items": [
+      {
+        "away": "Atlético Madrid",
+        "badges": [
+          "BCN",
+          "ATM"
+        ],
+        "competition": "liga",
+        "date": "2026-12-02",
+        "home": "FC Barcelona",
+        "id": "138503",
+        "kickoff": "2026-12-02T20:30:00+00:00",
+        "round": "Matchday 23",
+        "score": [
+          2,
+          1
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-madrid-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
       {
         "away": "FC Barcelona",
         "badges": [
@@ -1210,25 +1229,10 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-02T05:26:42.167315+00:00"
+    "updatedAt": "2026-12-03T05:27:26.084485+00:00"
   },
   "schedule": {
     "items": [
-      {
-        "away": "Atlético Madrid",
-        "badges": [
-          "BCN",
-          "ATM"
-        ],
-        "competition": "liga",
-        "date": "2026-12-02",
-        "home": "FC Barcelona",
-        "id": "138503",
-        "kickoff": "2026-12-02T20:30:00+00:00",
-        "round": "Matchday 23",
-        "url": "https://www.fcbarcelona.com/en/matches/138503/fc-barcelona-atletico-madrid-la-liga-2026-2027",
-        "venue": "Spotify Camp Nou"
-      },
       {
         "away": "Celta de Vigo",
         "badges": [
@@ -1620,11 +1624,177 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-02T05:26:42.167315+00:00"
+    "updatedAt": "2026-12-03T05:27:26.084485+00:00"
   },
   "season": 2026,
   "stats": {
     "items": [
+      {
+        "away": "Atlético",
+        "competition": "liga",
+        "date": "2026-12-02",
+        "goals": [
+          {
+            "minute": "27'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "50'",
+            "ownGoal": false,
+            "player": "Lamine Yamal"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882700",
+        "matchMinutes": 90,
+        "metrics": {
+          "accuratePasses": 549.0,
+          "corners": 5.0,
+          "fouls": 10.0,
+          "offsides": 1.0,
+          "possessionPct": 56.9,
+          "redCards": 0.0,
+          "shots": 13.0,
+          "shotsOnTarget": 7.0,
+          "yellowCards": 3.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 62,
+            "player": "Lamine Yamal",
+            "shirt": "10",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 90,
+            "player": "Raphinha",
+            "shirt": "11",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 80,
+            "player": "Dani Olmo",
+            "shirt": "20",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 28,
+            "player": "Karim Adeyemi",
+            "shirt": "14",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pedri",
+            "shirt": "8",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 86,
+            "player": "Anthony Gordon",
+            "shirt": "17",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 10,
+            "player": "Andreas Christensen",
+            "shirt": "15",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Eric García",
+            "shirt": "24",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 4,
+            "player": "Gabriel Jesus",
+            "shirt": "9",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 10,
+            "player": "Gavi",
+            "shirt": "6",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Gerard Martín",
+            "shirt": "18",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Joan García",
+            "shirt": "1",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 4,
+            "player": "João Cancelo",
+            "shirt": "2",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 86,
+            "player": "Jules Koundé",
+            "shirt": "23",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pau Cubarsí",
+            "shirt": "5",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 80,
+            "player": "Rodri",
+            "shirt": "16",
+            "shots": 0
+          }
+        ],
+        "score": [
+          2,
+          1
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882700"
+      },
       {
         "away": "FC Barcelona",
         "competition": "liga",
@@ -5085,6 +5255,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-02T05:26:42.167315+00:00"
+    "updatedAt": "2026-12-03T05:27:26.084485+00:00"
   }
 }
