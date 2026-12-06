@@ -470,22 +470,22 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-05T05:19:08.439600+00:00"
+    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
   },
   "liga": {
     "items": [
       {
         "barca": true,
         "draws": 0,
-        "ga": 17,
-        "gd": 41,
-        "gf": 58,
+        "ga": 18,
+        "gd": 44,
+        "gf": 62,
         "losses": 1,
-        "played": 15,
-        "points": 42,
+        "played": 16,
+        "points": 45,
         "position": 1,
         "team": "FC Barcelona",
-        "wins": 14,
+        "wins": 15,
         "zone": "champions"
       },
       {
@@ -547,16 +547,30 @@
       {
         "barca": false,
         "draws": 1,
-        "ga": 31,
-        "gd": -6,
-        "gf": 25,
-        "losses": 7,
-        "played": 15,
+        "ga": 34,
+        "gd": -8,
+        "gf": 26,
+        "losses": 8,
+        "played": 16,
         "points": 22,
         "position": 6,
         "team": "Real Sociedad",
         "wins": 7,
         "zone": "europa"
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 20,
+        "gd": 4,
+        "gf": 24,
+        "losses": 6,
+        "played": 15,
+        "points": 21,
+        "position": 7,
+        "team": "Villarreal CF",
+        "wins": 6,
+        "zone": "conference"
       },
       {
         "barca": false,
@@ -567,21 +581,21 @@
         "losses": 5,
         "played": 15,
         "points": 20,
-        "position": 7,
+        "position": 8,
         "team": "Deportivo Alavés",
         "wins": 5,
-        "zone": "conference"
+        "zone": null
       },
       {
         "barca": false,
         "draws": 2,
-        "ga": 33,
-        "gd": -10,
-        "gf": 23,
-        "losses": 6,
-        "played": 14,
+        "ga": 35,
+        "gd": -11,
+        "gf": 24,
+        "losses": 7,
+        "played": 15,
         "points": 20,
-        "position": 8,
+        "position": 9,
         "team": "R. Racing Club",
         "wins": 6,
         "zone": null
@@ -595,22 +609,36 @@
         "losses": 4,
         "played": 13,
         "points": 19,
-        "position": 9,
+        "position": 10,
         "team": "Athletic Club",
         "wins": 5,
         "zone": null
       },
       {
         "barca": false,
+        "draws": 6,
+        "ga": 23,
+        "gd": -4,
+        "gf": 19,
+        "losses": 5,
+        "played": 15,
+        "points": 18,
+        "position": 11,
+        "team": "RC Deportivo",
+        "wins": 4,
+        "zone": null
+      },
+      {
+        "barca": false,
         "draws": 3,
-        "ga": 19,
-        "gd": 2,
-        "gf": 21,
+        "ga": 23,
+        "gd": -5,
+        "gf": 18,
         "losses": 6,
         "played": 14,
         "points": 18,
-        "position": 10,
-        "team": "Villarreal CF",
+        "position": 12,
+        "team": "Rayo Vallecano",
         "wins": 5,
         "zone": null
       },
@@ -623,7 +651,7 @@
         "losses": 6,
         "played": 15,
         "points": 17,
-        "position": 11,
+        "position": 13,
         "team": "RCD Espanyol de Barcelona",
         "wins": 4,
         "zone": null
@@ -637,47 +665,19 @@
         "losses": 6,
         "played": 14,
         "points": 16,
-        "position": 12,
+        "position": 14,
         "team": "CA Osasuna",
         "wins": 4,
         "zone": null
       },
       {
         "barca": false,
-        "draws": 6,
-        "ga": 22,
-        "gd": -5,
-        "gf": 17,
-        "losses": 5,
-        "played": 14,
-        "points": 15,
-        "position": 13,
-        "team": "RC Deportivo",
-        "wins": 3,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 3,
-        "ga": 22,
-        "gd": -6,
-        "gf": 16,
-        "losses": 6,
-        "played": 13,
-        "points": 15,
-        "position": 14,
-        "team": "Rayo Vallecano",
-        "wins": 4,
-        "zone": null
-      },
-      {
-        "barca": false,
         "draws": 7,
-        "ga": 14,
-        "gd": -2,
-        "gf": 12,
-        "losses": 5,
-        "played": 14,
+        "ga": 18,
+        "gd": -5,
+        "gf": 13,
+        "losses": 6,
+        "played": 15,
         "points": 13,
         "position": 15,
         "team": "Celta",
@@ -715,11 +715,11 @@
       {
         "barca": false,
         "draws": 6,
-        "ga": 25,
-        "gd": -7,
-        "gf": 18,
-        "losses": 6,
-        "played": 14,
+        "ga": 27,
+        "gd": -8,
+        "gf": 19,
+        "losses": 7,
+        "played": 15,
         "points": 12,
         "position": 18,
         "team": "Levante UD",
@@ -755,10 +755,52 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-05T05:19:08.439600+00:00"
+    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T04:00:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Biglietti Barcellona-Real Sociedad: prezzi, data della partita, acquisti last minute e tutte le informazioni",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1RWTWhLRzJLWjRuZGw4UHpaZXpweDFMenAwU2Nib0tCMmlKMTBhTlQ2Q1dkZTVXTE1wZUpvYl9qalV2dEFmMXdUYXJCam94X19oRXRLX3JfblJFMExzb0U4a3JCTGdreExlZU1rdk5HeTdtZmVzQjJiOWNTNGo4TUlQV2tHM0JBeFlPb1JwZ25OXzMyYm10WFkzb0JlVFMyZk9NU2QyUGV1SVRZRHZMc0lHOV9IRnJ6QjdZbmVZTFhlaTQ0Sm8wRHhTYm5KMEFScTJBZS1NQ2hTOXV0Q2xZb0l3ZjJrOThhQ2hVU1dwdWNFd0EyRDZUSHRpMGNfT0l1RzRaWHlDTQ?oc=5"
+      },
+      {
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T22:28:00+00:00",
+        "publisher": "Tuttosport",
+        "title": "Gavi torna al gol, poi il solito Raphinha: poker Barcellona al Celta Vigo",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0NyajFIT2k3VmtoQ3pVZV92bXhKTEJ6UHlUVzB5eVIxVmlWWjJ4T29pZjNvdWJIYmZxS051T0xfd05WVF9BdnNlOTRncVNBS05qWmt0SUF5RmNFbmFpcmE3Z0JRcVlyeFh3VnZ1RDhRVUtUaWJ3M2pWeDJ4YmJFUjlxeE9qbFVDWjMxZnExMEtOa3plWC1xRnRqdnVPa3UwOXlWSGlhQ3RKWjlxN0pmdlVmQUVYY3JrblhlRGV6V2h0M2RrVnc0ZVd1MjRkTWVFR3FDNGNBenJaSVFqU3fSAeABQVVfeXFMUFcyV1RxVXI1MFNBNTVneTE0S0RqVGUtb0pYM3dlcUhDOHlmVHZEUUtMN0xDb3ctTEx5ejlhTjN3NDR1emhHUlVGTnZRVzljTGpzTlFNTmVLZVNoRU9TNVl6bnYxTEthRUs1MldOVlRLUkxjOHNwNnFZRnZvNUQ3ZkxDUGFyN2ZHU2ZjUWdXUmVHaFVvMXNqRlEyV1RuQVdYc2ZXV0RlbG83TERzQzFDak5LQ1dpT0YwcEdubDNqbDM2azBZTW9SdG5yNUd1UGFBeV8xc1hicG5oemctUlJReVI?oc=5"
+      },
+      {
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T22:23:00+00:00",
+        "publisher": "DAZN",
+        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
+      },
+      {
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T22:19:01+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Liga, il Barcellona non si ferma: 4-1 al Celta Vigo, Raphinha protagonista con una doppietta",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWdpemFCajR0VUJDakhNeEE3cjczLWhPc3FGN2RJMnJwSGktbEkyYTZ2RzFTME80RDZ5V1p5anFsODRtWUYzdVpjRkZyR3dWU25YWlU0eXNvVTB2VzEtaXhnMnNnamtHc09zQ1RWQXRFYWJ0RGE1Q0dwVGdRZlpydUZxUUNlVUwyZzJLMFgzRG9iZElzbk90M3E4MEVMR21UR2c4T1g1dG5FNVREMzczR2NHZGVTN0tQNzFNVlNjMA?oc=5"
+      },
+      {
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T21:38:03+00:00",
+        "publisher": "Goal.com",
+        "title": "Barcellona-Celta Vigo in diretta oggi: dove vederla in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnl6WkpfUE9SWnNrdlBVdXVyTmUxMm5RdkhkempMNTI5OVlib2lqeFZOYjV3dlEtQUROUTVSOXV2bFpqUDA3R0VrYlp6Wkw2V3I4eVNIcGlaaXZ1VWFvempnOFNqel93RDNDWGU2R3NZWDRhSllZS3NJdVBMdzVkMU5XeUVGM1N5YktlSFU0SzJPYTVxU0JEcENtZjR4Y2xhWW1RWUdsYmpCVUYySDdEa2N6M01VZXVJcHZHaw?oc=5"
+      },
+      {
+        "date": "2026-12-05",
+        "publishedAt": "2026-12-05T21:26:01+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Flick spiega le esclusioni di Pedri e Raphinha: \"Dobbiamo fare attenzione\"",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlVvczFXMW9rVmdNSVdvdEV6bTlpVEZJc3MyYzU2TmlqVktuU2lNcmRBQ3Q1Sjh4cF9nUlhyX09vVkZIWXY2eFFLd3J4djFJVi03U1pKQmNrWEt4eEdLb0N6MzNqRmNJZ2hSaWRIekpnOEVkSlFNYnFmUmY5QkdwRDM4QXZkNFNKLVJsXzVJV1h5NzJJUXVLaTI5LWloQTlRZ0pSVGhsdmltei1yVXJWaWJ5cTlyYnp0ZTZGczRGdEw?oc=5"
+      },
       {
         "date": "2026-12-04",
         "publishedAt": "2026-12-04T17:12:07+00:00",
@@ -782,24 +824,10 @@
       },
       {
         "date": "2026-12-03",
-        "publishedAt": "2026-12-03T14:25:00+00:00",
-        "publisher": "DAZN",
-        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
-      },
-      {
-        "date": "2026-12-03",
         "publishedAt": "2026-12-03T14:00:01+00:00",
         "publisher": "DAZN",
         "title": "Infortunio Lamine Yamal, il Barcellona conferma la lesione: l'esito degli esami",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm5hNmRMV25MejNLOXhJMjJKUjhMWjlOeWJjOEkzYVBSOXJpYkE4QTFsLUw5VjZaQ2prczhLcTF2TnUtVmxEM1dyQ3lJT3lkRWF0ZnYwcmpmdWlucGJNX1VMMWJ4WGlCMlp1S2NteG1mTjU4Ync2b2ZTRVQ1d01IRGwzNXg1N3lRS1B5TW1qZkk?oc=5"
-      },
-      {
-        "date": "2026-12-03",
-        "publishedAt": "2026-12-03T09:15:44+00:00",
-        "publisher": "Calcio.com",
-        "title": "Barcellona in fuga nella Liga: i numeri e i protagonisti della macchina da gol di Flick",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYVIxRWJoeXpNM2tzcDhHcy04MlpLT2oxQmJPTFRoWjZ0WWRfSGJVRl9wN013TnlpVmtmVkpEUldyU0xhWXFycThQX3k0UVFoMkludEhFWVJhYnNXTEJTOUNfR1pkTEN6bmVUTWY2cVNaVVU4U1VvclNDVzJtVEtBYzFOeG04WE1aTGdnS2RtdENtZmM2dVpDYVpUSi1xcEx5a012QkNNWDZVRkdobHV0LWF2NnY?oc=5"
       },
       {
         "date": "2026-12-03",
@@ -810,44 +838,35 @@
       },
       {
         "date": "2026-12-03",
-        "publishedAt": "2026-12-03T08:38:30+00:00",
-        "publisher": "Goal.com",
-        "title": "Barcellona-Atletico Madrid in diretta oggi: dove vedere la partita in TV e streaming",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQVTBYVGxXV3hPcHVSV19zM2lWUUVsTUg0WGpRRTJqeGtndl9yR2pkaHNNMm1vT1ZneVk4Nnd3SGZ2MGd2QzJFMW1kWmVGbWY4WUZ6REkwTjI0TlVSZ0tsVVFfbGI2U0ZrNWpUcThNZ3E3SEpWNmxsMVZ5RW9BMENUOGhxQUdFYjBHTXZtcTlPRmdpOWtqR29LOFZVTXRwdkdhYVpHckY5bkN3TDdrUEVmaUFodU52eVRPcTRZZk8xaGluZXRwRUtMdy1vOHJwTXFm?oc=5"
-      },
-      {
-        "date": "2026-12-02",
-        "publishedAt": "2026-12-02T22:43:42+00:00",
-        "publisher": "DAZN",
-        "title": "Barcellona-Atletico Madrid 2-1: highlights su DAZN, gol di Yamal e Raphinha | DAZN News Italia",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVG1mblo5MF9zWU5rX295U2NwelowTWcwZnZkOG9PSG5QVDB3a1EtN2dlMnVyVG9rM2hhM0s0QndzWkJpOWN1eVNUaENRMXNGVlprLTM0QmNmMGRZaWxvbnBEZXkycTVzMWNmR3EzUVBZZUNWS28yNzNvc2FvVWhURGNSUlE1WmVrY3JCdVV3OHhWenhWV0hnd0VwUGZBTUJmOUp5MTBMenI2QURHSzNWZ24ydm1aT0g5RGtZTU1UYw?oc=5"
-      },
-      {
-        "date": "2026-12-02",
-        "publishedAt": "2026-12-02T22:31:43+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "LaLiga, il Barcellona risponde al Real: 2-1 all’Atletico con Yamal protagonista",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObVlQRm0yQjlPV25CazA1MjBsZjhRdmJPbUpseUpOWk9VQWhsTE5tZHhGS29lenNCcW5nZk8wcmRJbzNhRlVNNmppZGt3TElWOEd1UWJvX0w5QjRzUTQ0WU5hTVh0Sm1STVNtR196ckhDVldKLTNxazIyQ2xUY3Z5UkI5aExmZjFwcmhhcFVTN1hTaFZseHF6NDNUaGQ3QW80aHo1anpnLTZMWnZPaTlSYjh0WEJCVG13RHE2SEV3?oc=5"
-      },
-      {
-        "date": "2026-12-02",
-        "publishedAt": "2026-12-02T17:42:37+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Laporta risponde al Real Madrid: \"Pensi ai fatti suoi e ci lasci in pace\"",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOazRBazNRX3JveUQyRGh2aXM3emNpLThpcmtMTXlkLUNoX0txRVNiNXhfLWlpdWJqc1U4UGtvTk5SVlU3ZDBIZEJPVHduNk9OTmhJV25Zb2NzQVJOdVh4SF9TcVp4bTZ2UHRmTlQyVU16TkxJTmEzZmo1R25UOTkzRWx3MTBZY0tZcUl4aHBiSE9wekNaeU1ORnNXOHQ0OWdwM1FRYnFIYWxXNEtycEIyNWd6TGR2TVE?oc=5"
-      },
-      {
-        "date": "2026-12-02",
-        "publishedAt": "2026-12-02T13:48:10+00:00",
-        "publisher": "Goal.com",
-        "title": "Perché il ritorno di Barcellona-Atletico Madrid si gioca prima della fine del girone d'andata",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNTDFmOUhKLXkydWxINUhwdThIdHYtQ2hFVHF4aVdjX29QSUhkSU5MSkxuU0owLXVETUJVZVJndmxpZUEwRHp0UzdVVDg2VFR4TlZxZlQ1SHppNFR3M0NBR1JsOGlzN3ZTcEx3MVVtMFRheXNlUjhhTXhXMGNNTmF6MXMweFMtdmowSHU1LXdEdGZPYXFoTGYtWnp3OG9kb1h0Nm15WWNPNUNvTEdWb0t3RDl2Q2p5Y25Wdy1XZ0JQcXN0RUhscmptejhBY1FNeTR0M2lhbW4tY29TcFJpYWc?oc=5"
+        "publishedAt": "2026-12-03T09:13:44+00:00",
+        "publisher": "Calcio.com",
+        "title": "Barcellona in fuga nella Liga: i numeri e i protagonisti della macchina da gol di Flick",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDN6TU5xNGp6ek9rSWpQaHFtM3BYS2tfREdxelY4VkVaZ2l1R29SZjFLY0l5UWZBeDdKR2p3OFNGdWlLYXl6dkd1WFRDZ2pmT2RTZGxCQzZlU1o0RUVCUkZpVVVUN3V1dkNvQU81dndvOEhTNkp3bDBmeGQ1V2IwMncxSEdHYk9hVnNXUXJpYjE0TjhucVRMaE1fUnBWbkZ2VGtNSFdrRXY0Z3FuRkJqb1B1MW5GbUxhdFBOVg?oc=5"
       }
     ],
-    "updatedAt": "2026-12-05T05:19:08.439600+00:00"
+    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
   },
   "results": {
     "items": [
+      {
+        "away": "Celta de Vigo",
+        "badges": [
+          "BCN",
+          "CLV"
+        ],
+        "competition": "liga",
+        "date": "2026-12-05",
+        "home": "FC Barcelona",
+        "id": "138424",
+        "kickoff": "2026-12-05T20:00:00+00:00",
+        "round": "Matchday 15",
+        "score": [
+          4,
+          1
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138424/fc-barcelona-celta-de-vigo-la-liga-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
       {
         "away": "Atlético Madrid",
         "badges": [
@@ -1229,25 +1248,10 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-05T05:19:08.439600+00:00"
+    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
   },
   "schedule": {
     "items": [
-      {
-        "away": "Celta de Vigo",
-        "badges": [
-          "BCN",
-          "CLV"
-        ],
-        "competition": "liga",
-        "date": "2026-12-05",
-        "home": "FC Barcelona",
-        "id": "138424",
-        "kickoff": "2026-12-05T20:00:00+00:00",
-        "round": "Matchday 15",
-        "url": "https://www.fcbarcelona.com/en/matches/138424/fc-barcelona-celta-de-vigo-la-liga-2026-2027",
-        "venue": "Spotify Camp Nou"
-      },
       {
         "away": "Manchester City",
         "badges": [
@@ -1300,10 +1304,10 @@
           "BCN"
         ],
         "competition": "liga",
-        "date": "2027-01-03",
+        "date": "2027-01-02",
         "home": "Espanyol",
         "id": "138452",
-        "kickoff": null,
+        "kickoff": "2027-01-02T20:00:00+00:00",
         "round": "Matchday 18",
         "url": "https://www.fcbarcelona.com/en/matches/138452/espanyol-fc-barcelona-la-liga-2026-2027",
         "venue": "Stage Front Stadium"
@@ -1624,11 +1628,187 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-05T05:19:08.439600+00:00"
+    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
   },
   "season": 2026,
   "stats": {
     "items": [
+      {
+        "away": "Celta Vigo",
+        "competition": "liga",
+        "date": "2026-12-05",
+        "goals": [
+          {
+            "minute": "42'",
+            "ownGoal": false,
+            "player": "Gavi"
+          },
+          {
+            "minute": "57'",
+            "ownGoal": false,
+            "player": "Anthony Gordon"
+          },
+          {
+            "minute": "68'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "81'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401882783",
+        "matchMinutes": 90,
+        "metrics": {
+          "accuratePasses": 614.0,
+          "corners": 2.0,
+          "fouls": 14.0,
+          "offsides": 0.0,
+          "possessionPct": 63.9,
+          "redCards": 0.0,
+          "shots": 21.0,
+          "shotsOnTarget": 6.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "minutes": 34,
+            "player": "Raphinha",
+            "shirt": "11",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 72,
+            "player": "Anthony Gordon",
+            "shirt": "17",
+            "shots": 4
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 56,
+            "player": "Gavi",
+            "shirt": "6",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Fermín López",
+            "shirt": "7",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Karim Adeyemi",
+            "shirt": "14",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 90,
+            "player": "João Cancelo",
+            "shirt": "2",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 72,
+            "player": "Rodri",
+            "shirt": "16",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 56,
+            "player": "Gabriel Jesus",
+            "shirt": "9",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 10,
+            "player": "Brian Fariñas",
+            "shirt": "4",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 18,
+            "player": "Dani Olmo",
+            "shirt": "20",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 80,
+            "player": "Eric García",
+            "shirt": "24",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 18,
+            "player": "Gerard Martín",
+            "shirt": "18",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Joan García",
+            "shirt": "1",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Jules Koundé",
+            "shirt": "23",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pau Cubarsí",
+            "shirt": "5",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 34,
+            "player": "Pedri",
+            "shirt": "8",
+            "shots": 0
+          }
+        ],
+        "score": [
+          4,
+          1
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882783"
+      },
       {
         "away": "Atlético",
         "competition": "liga",
@@ -5255,6 +5435,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-05T05:19:08.439600+00:00"
+    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
   }
 }
