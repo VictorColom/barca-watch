@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
+    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
   },
   "liga": {
     "items": [
@@ -490,13 +490,13 @@
       },
       {
         "barca": false,
-        "draws": 0,
-        "ga": 13,
+        "draws": 1,
+        "ga": 14,
         "gd": 25,
-        "gf": 38,
+        "gf": 39,
         "losses": 3,
-        "played": 15,
-        "points": 36,
+        "played": 16,
+        "points": 37,
         "position": 2,
         "team": "Real Madrid",
         "wins": 12,
@@ -505,11 +505,11 @@
       {
         "barca": false,
         "draws": 1,
-        "ga": 14,
-        "gd": 16,
-        "gf": 30,
-        "losses": 3,
-        "played": 15,
+        "ga": 20,
+        "gd": 15,
+        "gf": 35,
+        "losses": 4,
+        "played": 16,
         "points": 34,
         "position": 3,
         "team": "Atlético de Madrid",
@@ -519,15 +519,15 @@
       {
         "barca": false,
         "draws": 3,
-        "ga": 17,
-        "gd": 4,
-        "gf": 21,
+        "ga": 22,
+        "gd": 5,
+        "gf": 27,
         "losses": 3,
-        "played": 14,
-        "points": 27,
+        "played": 15,
+        "points": 30,
         "position": 4,
         "team": "Real Betis",
-        "wins": 8,
+        "wins": 9,
         "zone": "champions"
       },
       {
@@ -575,13 +575,27 @@
       {
         "barca": false,
         "draws": 5,
+        "ga": 16,
+        "gd": 4,
+        "gf": 20,
+        "losses": 4,
+        "played": 14,
+        "points": 20,
+        "position": 8,
+        "team": "Athletic Club",
+        "wins": 5,
+        "zone": null
+      },
+      {
+        "barca": false,
+        "draws": 5,
         "ga": 21,
         "gd": 1,
         "gf": 22,
         "losses": 5,
         "played": 15,
         "points": 20,
-        "position": 8,
+        "position": 9,
         "team": "Deportivo Alavés",
         "wins": 5,
         "zone": null
@@ -595,7 +609,7 @@
         "losses": 7,
         "played": 15,
         "points": 20,
-        "position": 9,
+        "position": 10,
         "team": "R. Racing Club",
         "wins": 6,
         "zone": null
@@ -603,14 +617,14 @@
       {
         "barca": false,
         "draws": 4,
-        "ga": 15,
-        "gd": 4,
-        "gf": 19,
-        "losses": 4,
-        "played": 13,
+        "ga": 24,
+        "gd": -8,
+        "gf": 16,
+        "losses": 6,
+        "played": 15,
         "points": 19,
-        "position": 10,
-        "team": "Athletic Club",
+        "position": 11,
+        "team": "CA Osasuna",
         "wins": 5,
         "zone": null
       },
@@ -623,7 +637,7 @@
         "losses": 5,
         "played": 15,
         "points": 18,
-        "position": 11,
+        "position": 12,
         "team": "RC Deportivo",
         "wins": 4,
         "zone": null
@@ -637,7 +651,7 @@
         "losses": 6,
         "played": 14,
         "points": 18,
-        "position": 12,
+        "position": 13,
         "team": "Rayo Vallecano",
         "wins": 5,
         "zone": null
@@ -651,7 +665,7 @@
         "losses": 6,
         "played": 15,
         "points": 17,
-        "position": 13,
+        "position": 14,
         "team": "RCD Espanyol de Barcelona",
         "wins": 4,
         "zone": null
@@ -659,14 +673,14 @@
       {
         "barca": false,
         "draws": 4,
-        "ga": 24,
-        "gd": -10,
-        "gf": 14,
-        "losses": 6,
-        "played": 14,
+        "ga": 21,
+        "gd": -8,
+        "gf": 13,
+        "losses": 7,
+        "played": 15,
         "points": 16,
-        "position": 14,
-        "team": "CA Osasuna",
+        "position": 15,
+        "team": "Valencia CF",
         "wins": 4,
         "zone": null
       },
@@ -679,7 +693,7 @@
         "losses": 6,
         "played": 15,
         "points": 13,
-        "position": 15,
+        "position": 16,
         "team": "Celta",
         "wins": 2,
         "zone": null
@@ -687,25 +701,11 @@
       {
         "barca": false,
         "draws": 4,
-        "ga": 21,
-        "gd": -11,
-        "gf": 10,
-        "losses": 7,
-        "played": 14,
-        "points": 13,
-        "position": 16,
-        "team": "Valencia CF",
-        "wins": 3,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 4,
-        "ga": 21,
-        "gd": -13,
+        "ga": 24,
+        "gd": -16,
         "gf": 8,
-        "losses": 7,
-        "played": 14,
+        "losses": 8,
+        "played": 15,
         "points": 13,
         "position": 17,
         "team": "Getafe CF",
@@ -729,11 +729,11 @@
       {
         "barca": false,
         "draws": 5,
-        "ga": 24,
-        "gd": -7,
+        "ga": 26,
+        "gd": -9,
         "gf": 17,
-        "losses": 7,
-        "played": 14,
+        "losses": 8,
+        "played": 15,
         "points": 11,
         "position": 19,
         "team": "Elche CF",
@@ -755,10 +755,24 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
+    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T17:21:42+00:00",
+        "publisher": "Tuttosport",
+        "title": "Huijsen salva Mourinho. David segna, ma l'Atletico perde clamorosamente al 99' 6-5. Barça in fuga",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZHlYejdFcWJGY1hKRDBoX0RVelczenRTTG9iSG1jZmNYMlJ0OGV3cER2YUJoVTBSZGtZSDZNb0YySFdUV3ZNb2pCY2xHYlVNZWNBWmV4dWhNWkZ4TUxqcDVnQVBRRnpZRlVOY1R2UHVzRjRod2pIVlBzSGJnbU4wMHo5aGl2SzEtSGhoLTNlUE5WOURwQW1wX3FGSkhlU3l3ZDFaTmE2aERYQ2xYWE9mOFpxekx2Wm5NYmNuUXZaS3FFeGswbWZkRFpnelF3UnQ0X2dldEdHajBjb1p5OV9neEw2QTVyVzA2d2fSAewBQVVfeXFMTlp0dVEyckZhajhRV2lneVJOTjBacHhuMzRLellfbHBJaUMtT2g1OTI0eEFyd0w5UU1IaGN0QXJlSlRDWVpCMTMwSWlWSXotaHFZTU9rSmltSjNTYmJyQllqWnNCaEtPYWF4QzJqNDJGZWFfeDlPbUlUbXl1bnZDRVJuTzcydnVvOGhCZTFxakc1UnFzUVFpQWk1ZElVY1Z1dFZtUVVYN1pTME1LNWpUVzh2Ty1wVUw0dDhYR3hQMDhUT2Rvd1JWRXM2WkxKX0tySFBmcmJDX2J1SUMtRnBMVW1BamRIS05fc2FjLS0?oc=5"
+      },
+      {
+        "date": "2026-12-06",
+        "publishedAt": "2026-12-06T13:15:04+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Iniesta sul Barcellona: \"In crescita con Flick, spero che quest'anno vinca la Champions\"",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOW9qRkZoNWZHYVlBbzYtcGlkZk1zOV9idy13N1pRemFSbGVtcVJyNlduRVZpUUJ2OTY5QkpoREh4MGFzNjRoNHBFY3c3dDBneXJIRXhSNDVTOVRwalBtRGJSMDBQa2w0UFpsUUpLZUpFVXA2V3JGeUVGSGdDV0x4NGluSjFmS1F4aWNpRHlwNHlzV2dVNDlQMVQ0bldDSFdvV3M4RC1NQkVGRnBIOXFNcFJ3?oc=5"
+      },
       {
         "date": "2026-12-06",
         "publishedAt": "2026-12-06T04:00:00+00:00",
@@ -828,23 +842,9 @@
         "publisher": "DAZN",
         "title": "Infortunio Lamine Yamal, il Barcellona conferma la lesione: l'esito degli esami",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm5hNmRMV25MejNLOXhJMjJKUjhMWjlOeWJjOEkzYVBSOXJpYkE4QTFsLUw5VjZaQ2prczhLcTF2TnUtVmxEM1dyQ3lJT3lkRWF0ZnYwcmpmdWlucGJNX1VMMWJ4WGlCMlp1S2NteG1mTjU4Ync2b2ZTRVQ1d01IRGwzNXg1N3lRS1B5TW1qZkk?oc=5"
-      },
-      {
-        "date": "2026-12-03",
-        "publishedAt": "2026-12-03T09:15:44+00:00",
-        "publisher": "Calcio.com",
-        "title": "Barcellona-Atletico Madrid 2-1: Raphinha e Lamine Yamal lanciano la fuga blaugrana",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcTNhQUtPZmcxb25uYXZLU3QwdDFFRXdGa09lcXpmdFpRa1Z0MUhtNEpjWFExUGNONFdzS3dkdmx2cmt4ZmFNeXlCS085M0pQLTVNd1ZHQ0hiWXUtUi1VYnZvUEVUQ1hZbVFWLVBHSmVLSVFVbzJmSndsM3U1RjFvUUtFV2s2WktuR2pPTXpjMkNUWGpqSC1PanIwajc1MU5wMUJmREs5WWpPTmFoVXc?oc=5"
-      },
-      {
-        "date": "2026-12-03",
-        "publishedAt": "2026-12-03T09:13:44+00:00",
-        "publisher": "Calcio.com",
-        "title": "Barcellona in fuga nella Liga: i numeri e i protagonisti della macchina da gol di Flick",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDN6TU5xNGp6ek9rSWpQaHFtM3BYS2tfREdxelY4VkVaZ2l1R29SZjFLY0l5UWZBeDdKR2p3OFNGdWlLYXl6dkd1WFRDZ2pmT2RTZGxCQzZlU1o0RUVCUkZpVVVUN3V1dkNvQU81dndvOEhTNkp3bDBmeGQ1V2IwMncxSEdHYk9hVnNXUXJpYjE0TjhucVRMaE1fUnBWbkZ2VGtNSFdrRXY0Z3FuRkJqb1B1MW5GbUxhdFBOVg?oc=5"
       }
     ],
-    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
+    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
   },
   "results": {
     "items": [
@@ -1248,7 +1248,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
+    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
   },
   "schedule": {
     "items": [
@@ -1628,7 +1628,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
+    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5435,6 +5435,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-06T05:19:19.352393+00:00"
+    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
   }
 }
