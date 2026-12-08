@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
+    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
   },
   "liga": {
     "items": [
@@ -533,15 +533,15 @@
       {
         "barca": false,
         "draws": 4,
-        "ga": 22,
-        "gd": 0,
-        "gf": 22,
+        "ga": 23,
+        "gd": 5,
+        "gf": 28,
         "losses": 4,
-        "played": 14,
-        "points": 22,
+        "played": 15,
+        "points": 25,
         "position": 5,
         "team": "Sevilla FC",
-        "wins": 6,
+        "wins": 7,
         "zone": "champions"
       },
       {
@@ -743,11 +743,11 @@
       {
         "barca": false,
         "draws": 5,
-        "ga": 28,
-        "gd": -16,
-        "gf": 12,
-        "losses": 9,
-        "played": 14,
+        "ga": 34,
+        "gd": -21,
+        "gf": 13,
+        "losses": 10,
+        "played": 15,
         "points": 5,
         "position": 20,
         "team": "Málaga CF",
@@ -755,10 +755,52 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
+    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-08T02:51:43+00:00",
+        "publisher": "Goal.com",
+        "title": "Biglietti Espanyol-Barcellona: prezzi del derby, informazioni sulla partita e vendite dell’ultimo minuto",
+        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORDlKdk1WTzhJaVM1SUR5SGNVOWNyb1dLckZzMWhjOFdVaHJNRGJ1YzRjLWtFZVNfZG1xeDhRbjl0YzdVbm40RHNmUVFidU1nZnJheXlzcm9hd0VqenJLUDBHclY4eG81U3R2SlEtTjdySXVLZGtxUUxZeW1kUjZ5R3JDeDdWdENta2YtQnNQNExZSDd3UWI1VVBBQzB4ZkNTMFdMOFk2d3NjWWNBWmM0WHBQWU5yeGdnOUNKS25PZWRTNTN1UTJ4RnZoTTI0eFdjSDVqRXA2SHZicGxjWWFjREE1MG9KdThpeV9BeU4wMmdDYzM5TE80NGp1aTJ1S3JXSGI0?oc=5"
+      },
+      {
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T19:11:43+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Rodri esalta Yamal: \"È al vertice del calcio, sono come un padre per lui\"",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW5ha1pDbDNTbDJQR2VmbkNEd1hrN0gxNXVacGNqMWJDWGNjaEctemdJSjRLNzgzaGtzVzlwMDlwM3lSTGwwWFBlOXpLbmI1ZnZaVW1UZTJKVVJmdEc0ZG5aUVVnTTZWQTR3YmUwUlR5eTE1SUQ0RWhKOTl1RDVtaVVfc05xWnJGNkwwRjNTMlFBalBjeTREd2E3NTFrc0FDVHphQ0syN09LVVE4Z0Rr?oc=5"
+      },
+      {
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T18:26:08+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Flick: \"Giocando ogni tre giorni gli infortuni sono ovvi. Pedri? Non ha problemi\"",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEZpRnZJVUJrNlNDYzNCT1JyRVd6RGZVXzdXNEk5VEY3TDlzbkRTdTdqMnZLZkZrMmx0ZnZuZWFiSG1oYTNKT0hNcXU2bnhVUU43OXZLT0t4c3dCQnNzWnFDaWpGZVFvY2VET1hxdHpEZUhEQ3ctRnkzVjNBYkJHVzBPaXRlSFpaZ29VbS16SjhwdHhjcHRaRmd6ektibVBXSExnOElwakNrTWpKWFE?oc=5"
+      },
+      {
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T13:56:31+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Flick: \"Non mi interessa quello che dice Mou. Vorrei allenare Haaland\"",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFYzLVdYUW56V2lXZ2JWenlHZEhoZFVrMnlwTXNIRHpZbEFwX3puQzhwVU1VWWYxeE1nYzVRUUNNVEFneXZsal9fM2hEdFlHZXMxcGxPZThnd1pRNkpfNXVBR2ZTbVdIaWFGTV9LeHVDdDdDQk9ob2VaMW5yZU82SkpHOS03YlltUVJNNjNHai1tNzFLcDVjOGxOOVdZZFVtalVqTmF4Xy1MclV3aGZ6clpn?oc=5"
+      },
+      {
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T13:49:57+00:00",
+        "publisher": "Goal.com",
+        "title": "Come acquistare i biglietti del Barcellona per la Champions League 2026/27: calendario, prezzi e informazioni utili",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQa2FCdmMzRkg2U3huX0szUXFXSlRrbUFwQUEyc0pSQURMSWxLWktSc0pZWWVNdEdzcjdhNEp1N2hFZk1BaDhja1hySXptcG9LUldIbzdnSEZtd25MME5sODY0NkdDNGtfbm05ZzN2dHFwRF96MXF4dE1VTmxlV2hYOHpiX25xcURlQUN6QVhzOXdGc0xmVlIwS0U5aldWMUVYQTAzOWtlUGFZTUs2OGU0ZGtFSy1YUThhaWVYWXlIdU5YVUtYc2lUMDdrRDNrZ3ZycVozbWVQWEVwRUNYUHlXM1NiYUxETVRZbGZkVE5yVFBzR2RLSE1Eby14STNwTHI4b0ZvN1JhbVZCbloyeVEtMFFn?oc=5"
+      },
+      {
+        "date": "2026-12-07",
+        "publishedAt": "2026-12-07T06:44:57+00:00",
+        "publisher": "Goal.com",
+        "title": "Barcellona-Manchester City, anteprima di Champions League: catalani frenati dagli infortuni, City in difficoltà",
+        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNWY3d1FqT1pCdWlrMXdfc0xRV2YtdXhIT1YySjZMYXlna0lqZXAtWUJBTlZYU1oydEJ1Z3ViSFlTUXR1clRaQzdqVi1sUHc4ZDZmTWxiZVBFU0tDRmNJSVlmUkhKcGFXZy1ybWltX3FGUmluVTVGcUl4MFVhbzJQcXZDX3F2MXUwX2VReGZ4V2dfSXAtWmtBVjJGdGpBT081OWExbXBTdmZMVjh1dk42WW5QVHAyWUVLOVVpb3hFMlZnbUxXdDZ3dGQ5RTRnY0ExSFo4c3o4S2lrZGhDWjFFVW1USzhWYUdUeFp3TkpRN0xvQQ?oc=5"
+      },
       {
         "date": "2026-12-06",
         "publishedAt": "2026-12-06T17:21:42+00:00",
@@ -800,51 +842,9 @@
         "publisher": "TUTTOmercatoWEB",
         "title": "Liga, il Barcellona non si ferma: 4-1 al Celta Vigo, Raphinha protagonista con una doppietta",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWdpemFCajR0VUJDakhNeEE3cjczLWhPc3FGN2RJMnJwSGktbEkyYTZ2RzFTME80RDZ5V1p5anFsODRtWUYzdVpjRkZyR3dWU25YWlU0eXNvVTB2VzEtaXhnMnNnamtHc09zQ1RWQXRFYWJ0RGE1Q0dwVGdRZlpydUZxUUNlVUwyZzJLMFgzRG9iZElzbk90M3E4MEVMR21UR2c4T1g1dG5FNVREMzczR2NHZGVTN0tQNzFNVlNjMA?oc=5"
-      },
-      {
-        "date": "2026-12-05",
-        "publishedAt": "2026-12-05T21:38:03+00:00",
-        "publisher": "Goal.com",
-        "title": "Barcellona-Celta Vigo in diretta oggi: dove vederla in TV e streaming?",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnl6WkpfUE9SWnNrdlBVdXVyTmUxMm5RdkhkempMNTI5OVlib2lqeFZOYjV3dlEtQUROUTVSOXV2bFpqUDA3R0VrYlp6Wkw2V3I4eVNIcGlaaXZ1VWFvempnOFNqel93RDNDWGU2R3NZWDRhSllZS3NJdVBMdzVkMU5XeUVGM1N5YktlSFU0SzJPYTVxU0JEcENtZjR4Y2xhWW1RWUdsYmpCVUYySDdEa2N6M01VZXVJcHZHaw?oc=5"
-      },
-      {
-        "date": "2026-12-05",
-        "publishedAt": "2026-12-05T21:26:01+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Flick spiega le esclusioni di Pedri e Raphinha: \"Dobbiamo fare attenzione\"",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlVvczFXMW9rVmdNSVdvdEV6bTlpVEZJc3MyYzU2TmlqVktuU2lNcmRBQ3Q1Sjh4cF9nUlhyX09vVkZIWXY2eFFLd3J4djFJVi03U1pKQmNrWEt4eEdLb0N6MzNqRmNJZ2hSaWRIekpnOEVkSlFNYnFmUmY5QkdwRDM4QXZkNFNKLVJsXzVJV1h5NzJJUXVLaTI5LWloQTlRZ0pSVGhsdmltei1yVXJWaWJ5cTlyYnp0ZTZGczRGdEw?oc=5"
-      },
-      {
-        "date": "2026-12-04",
-        "publishedAt": "2026-12-04T17:12:07+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barça da record: Flick eguaglia il miglior avvio in Liga e non pareggia da 50 partite",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOTZ0WHJaUVNMd1RtMVZrYXp4RnVyN1pMOU5XQVk4NFp5bjJnVWRJR3FvTE1uSDBaaUpWQ0RqQlFxVzRDckl6MzlSR1ZGTTkzdEJzMjkxa1paeEtTaTdqdkd5RHhydDVoOWNoMHp5UUxZRkJxaEl0M1l3Q3FVVlRsbFBUb0JvYmJ2UXJIOXZtSmpWS2NwanJRSzVtakp6dnFoRFFfd3pvdDhfM0U1eGxQVkhMWERNX3dJYy1aYQ?oc=5"
-      },
-      {
-        "date": "2026-12-04",
-        "publishedAt": "2026-12-04T13:56:35+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Flick rassicura su Yamal: \"Ha solo bisogno di riposo, ma lo riavremo a gennaio\"",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSDdQYWYxalBoZW9QdnlzZmVrWTFERzVRa3J6UFZaNzlOanhzODViQmZMWkd1TFZXb0xta2JVUVRscE8xQ2luNUxKRjJNS0MxQ2pQVE5wQkJ0aWZfbnVCSnBFZ3FUdy1QVjZIX2xtTnZZQmtIUEctNGRyZHV1c01SRWVuajljVmdCYVVXV0ZFN21oa3M3TW0zdTFsN1JjNGFSaHV1dnctMTkwNlBEemRvMlIyaS05dV9aVlVMSlJ3?oc=5"
-      },
-      {
-        "date": "2026-12-04",
-        "publishedAt": "2026-12-04T07:05:43+00:00",
-        "publisher": "Goal.com",
-        "title": "Come acquistare i biglietti per la Supercoppa di Spagna 2027: date, Barcellona-Atletico Madrid, Real Madrid-Real Sociedad, prezzi e altro",
-        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ3IyTGhLTno1bDlzckpsSmNNd2xYZm9aMGtNd2ZHMnlnSFVoNkRELVF5eXFnbkJEeER4VFhuZGl5Mnc0NW9qblBIdEZTeF9HV0FQck5CRExkZlJSNjJJWjh4SDZKMngwV2NScHhqalJ6T2dqVmQyVS0ybllaYUZuaU11TlJpbWY2M2oxZDduYURoLXhoQ09xZnh5a3BVVTctckowU2hqb3ppMnAyRzh0TEZOS3ROb2o1c3RKazA0RmR4UGlnb2tCN09Oc2FiZTBwSy1iUk5pN1NqUUFaUU56Y1Q4Q1I4R3dHX1RXaW9CZTVubk15TlJqX013T1JpSG1abGtyVTlscmZqWjVDbzN4cXhJOFBHbzlzTFo0WUEzRnUwNXBneU5saTV6VlpNN0VaYjZV?oc=5"
-      },
-      {
-        "date": "2026-12-03",
-        "publishedAt": "2026-12-03T14:00:01+00:00",
-        "publisher": "DAZN",
-        "title": "Infortunio Lamine Yamal, il Barcellona conferma la lesione: l'esito degli esami",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUm5hNmRMV25MejNLOXhJMjJKUjhMWjlOeWJjOEkzYVBSOXJpYkE4QTFsLUw5VjZaQ2prczhLcTF2TnUtVmxEM1dyQ3lJT3lkRWF0ZnYwcmpmdWlucGJNX1VMMWJ4WGlCMlp1S2NteG1mTjU4Ync2b2ZTRVQ1d01IRGwzNXg1N3lRS1B5TW1qZkk?oc=5"
       }
     ],
-    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
+    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
   },
   "results": {
     "items": [
@@ -1248,7 +1248,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
+    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
   },
   "schedule": {
     "items": [
@@ -1628,7 +1628,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
+    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5435,6 +5435,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-07T05:22:44.950445+00:00"
+    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
   }
 }
