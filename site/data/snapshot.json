@@ -2,6 +2,19 @@
   "champions": {
     "items": [
       {
+        "barca": true,
+        "draws": 0,
+        "ga": 8,
+        "gd": 12,
+        "gf": 20,
+        "losses": 1,
+        "played": 6,
+        "points": 15,
+        "position": 1,
+        "team": "FC Barcelona",
+        "wins": 5
+      },
+      {
         "barca": false,
         "draws": 0,
         "ga": 8,
@@ -10,20 +23,20 @@
         "losses": 0,
         "played": 5,
         "points": 15,
-        "position": 1,
+        "position": 2,
         "team": "Real Madrid",
         "wins": 5
       },
       {
         "barca": false,
-        "draws": 1,
-        "ga": 7,
+        "draws": 2,
+        "ga": 8,
         "gd": 15,
-        "gf": 22,
+        "gf": 23,
         "losses": 0,
-        "played": 5,
-        "points": 13,
-        "position": 2,
+        "played": 6,
+        "points": 14,
+        "position": 3,
         "team": "Paris Saint-Germain",
         "wins": 4
       },
@@ -36,21 +49,8 @@
         "losses": 1,
         "played": 5,
         "points": 12,
-        "position": 3,
-        "team": "Como",
-        "wins": 4
-      },
-      {
-        "barca": true,
-        "draws": 0,
-        "ga": 7,
-        "gd": 11,
-        "gf": 18,
-        "losses": 1,
-        "played": 5,
-        "points": 12,
         "position": 4,
-        "team": "FC Barcelona",
+        "team": "Como",
         "wins": 4
       },
       {
@@ -94,28 +94,41 @@
       },
       {
         "barca": false,
-        "draws": 1,
-        "ga": 9,
-        "gd": 5,
-        "gf": 14,
+        "draws": 2,
+        "ga": 6,
+        "gd": 4,
+        "gf": 10,
         "losses": 1,
-        "played": 5,
-        "points": 10,
+        "played": 6,
+        "points": 11,
         "position": 8,
-        "team": "Manchester City",
+        "team": "Sporting CP",
         "wins": 3
       },
       {
         "barca": false,
         "draws": 1,
-        "ga": 6,
-        "gd": 4,
-        "gf": 10,
-        "losses": 1,
-        "played": 5,
+        "ga": 8,
+        "gd": 5,
+        "gf": 13,
+        "losses": 2,
+        "played": 6,
         "points": 10,
         "position": 9,
-        "team": "Sporting CP",
+        "team": "Aston Villa",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 11,
+        "gd": 4,
+        "gf": 15,
+        "losses": 2,
+        "played": 6,
+        "points": 10,
+        "position": 10,
+        "team": "Manchester City",
         "wins": 3
       },
       {
@@ -127,21 +140,21 @@
         "losses": 1,
         "played": 5,
         "points": 10,
-        "position": 10,
+        "position": 11,
         "team": "Borussia Dortmund",
         "wins": 3
       },
       {
         "barca": false,
-        "draws": 0,
-        "ga": 7,
-        "gd": 5,
+        "draws": 1,
+        "ga": 12,
+        "gd": 0,
         "gf": 12,
         "losses": 2,
-        "played": 5,
-        "points": 9,
-        "position": 11,
-        "team": "Aston Villa",
+        "played": 6,
+        "points": 10,
+        "position": 12,
+        "team": "Galatasaray",
         "wins": 3
       },
       {
@@ -153,47 +166,60 @@
         "losses": 2,
         "played": 5,
         "points": 9,
-        "position": 12,
+        "position": 13,
         "team": "Internazionale",
         "wins": 3
       },
       {
         "barca": false,
         "draws": 0,
-        "ga": 10,
-        "gd": 1,
-        "gf": 11,
-        "losses": 2,
-        "played": 5,
+        "ga": 12,
+        "gd": 0,
+        "gf": 12,
+        "losses": 3,
+        "played": 6,
         "points": 9,
-        "position": 13,
+        "position": 14,
         "team": "Club Brugge",
         "wins": 3
       },
       {
         "barca": false,
         "draws": 0,
-        "ga": 9,
-        "gd": 0,
-        "gf": 9,
-        "losses": 2,
-        "played": 5,
+        "ga": 16,
+        "gd": -3,
+        "gf": 13,
+        "losses": 3,
+        "played": 6,
         "points": 9,
-        "position": 14,
-        "team": "Galatasaray",
+        "position": 15,
+        "team": "Villarreal",
         "wins": 3
       },
       {
         "barca": false,
         "draws": 2,
-        "ga": 7,
-        "gd": 6,
-        "gf": 13,
-        "losses": 1,
-        "played": 5,
+        "ga": 12,
+        "gd": 4,
+        "gf": 16,
+        "losses": 2,
+        "played": 6,
         "points": 8,
-        "position": 15,
+        "position": 16,
         "team": "Bayern Munich",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 11,
+        "gd": 0,
+        "gf": 11,
+        "losses": 2,
+        "played": 6,
+        "points": 8,
+        "position": 17,
+        "team": "Manchester United",
         "wins": 2
       },
       {
@@ -205,7 +231,7 @@
         "losses": 1,
         "played": 5,
         "points": 8,
-        "position": 16,
+        "position": 18,
         "team": "Fenerbahce",
         "wins": 2
       },
@@ -218,7 +244,7 @@
         "losses": 2,
         "played": 5,
         "points": 7,
-        "position": 17,
+        "position": 19,
         "team": "VfB Stuttgart",
         "wins": 2
       },
@@ -231,21 +257,47 @@
         "losses": 2,
         "played": 5,
         "points": 7,
-        "position": 18,
+        "position": 20,
         "team": "Atlético Madrid",
         "wins": 2
       },
       {
         "barca": false,
         "draws": 1,
-        "ga": 10,
-        "gd": 0,
-        "gf": 10,
-        "losses": 2,
-        "played": 5,
+        "ga": 14,
+        "gd": -2,
+        "gf": 12,
+        "losses": 3,
+        "played": 6,
         "points": 7,
-        "position": 19,
-        "team": "Manchester United",
+        "position": 21,
+        "team": "Viking FK",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 14,
+        "gd": -4,
+        "gf": 10,
+        "losses": 3,
+        "played": 6,
+        "points": 7,
+        "position": 22,
+        "team": "Napoli",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 13,
+        "gd": -4,
+        "gf": 9,
+        "losses": 3,
+        "played": 6,
+        "points": 7,
+        "position": 23,
+        "team": "RB Leipzig",
         "wins": 2
       },
       {
@@ -257,9 +309,22 @@
         "losses": 2,
         "played": 5,
         "points": 7,
-        "position": 20,
+        "position": 24,
         "team": "Bodo/Glimt",
         "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 10,
+        "gd": 2,
+        "gf": 12,
+        "losses": 2,
+        "played": 6,
+        "points": 6,
+        "position": 25,
+        "team": "AS Roma",
+        "wins": 1
       },
       {
         "barca": false,
@@ -270,7 +335,7 @@
         "losses": 3,
         "played": 5,
         "points": 6,
-        "position": 21,
+        "position": 26,
         "team": "LASK Linz",
         "wins": 2
       },
@@ -283,48 +348,9 @@
         "losses": 3,
         "played": 5,
         "points": 6,
-        "position": 22,
+        "position": 27,
         "team": "FC Porto",
         "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 0,
-        "ga": 12,
-        "gd": -4,
-        "gf": 8,
-        "losses": 3,
-        "played": 5,
-        "points": 6,
-        "position": 23,
-        "team": "RB Leipzig",
-        "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 0,
-        "ga": 14,
-        "gd": -5,
-        "gf": 9,
-        "losses": 3,
-        "played": 5,
-        "points": 6,
-        "position": 24,
-        "team": "Villarreal",
-        "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 2,
-        "ga": 10,
-        "gd": 2,
-        "gf": 12,
-        "losses": 2,
-        "played": 5,
-        "points": 5,
-        "position": 25,
-        "team": "AS Roma",
-        "wins": 1
       },
       {
         "barca": false,
@@ -335,34 +361,21 @@
         "losses": 3,
         "played": 5,
         "points": 4,
-        "position": 26,
+        "position": 28,
         "team": "Shakhtar Donetsk",
         "wins": 1
       },
       {
         "barca": false,
         "draws": 1,
-        "ga": 12,
-        "gd": -3,
-        "gf": 9,
-        "losses": 3,
-        "played": 5,
-        "points": 4,
-        "position": 27,
-        "team": "Viking FK",
-        "wins": 1
-      },
-      {
-        "barca": false,
-        "draws": 1,
         "ga": 13,
-        "gd": -5,
-        "gf": 8,
-        "losses": 3,
-        "played": 5,
+        "gd": -3,
+        "gf": 10,
+        "losses": 4,
+        "played": 6,
         "points": 4,
-        "position": 28,
-        "team": "Napoli",
+        "position": 29,
+        "team": "Slavia Prague",
         "wins": 1
       },
       {
@@ -374,7 +387,7 @@
         "losses": 3,
         "played": 5,
         "points": 4,
-        "position": 29,
+        "position": 30,
         "team": "Lille",
         "wins": 1
       },
@@ -387,46 +400,46 @@
         "losses": 3,
         "played": 5,
         "points": 4,
-        "position": 30,
+        "position": 31,
         "team": "PSV Eindhoven",
         "wins": 1
       },
       {
         "barca": false,
-        "draws": 0,
-        "ga": 12,
+        "draws": 1,
+        "ga": 15,
         "gd": -7,
-        "gf": 5,
+        "gf": 8,
         "losses": 4,
-        "played": 5,
-        "points": 3,
-        "position": 31,
+        "played": 6,
+        "points": 4,
+        "position": 32,
         "team": "AEK Athens",
         "wins": 1
       },
       {
         "barca": false,
         "draws": 0,
-        "ga": 12,
-        "gd": -8,
-        "gf": 4,
-        "losses": 4,
-        "played": 5,
+        "ga": 15,
+        "gd": -9,
+        "gf": 6,
+        "losses": 5,
+        "played": 6,
         "points": 3,
-        "position": 32,
+        "position": 33,
         "team": "Feyenoord Rotterdam",
         "wins": 1
       },
       {
         "barca": false,
         "draws": 0,
-        "ga": 14,
-        "gd": -9,
-        "gf": 5,
-        "losses": 4,
-        "played": 5,
+        "ga": 18,
+        "gd": -11,
+        "gf": 7,
+        "losses": 5,
+        "played": 6,
         "points": 3,
-        "position": 33,
+        "position": 34,
         "team": "Sabah FK",
         "wins": 1
       },
@@ -439,22 +452,9 @@
         "losses": 4,
         "played": 5,
         "points": 3,
-        "position": 34,
+        "position": 35,
         "team": "Lens",
         "wins": 1
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 10,
-        "gd": -5,
-        "gf": 5,
-        "losses": 4,
-        "played": 5,
-        "points": 1,
-        "position": 35,
-        "team": "Slavia Prague",
-        "wins": 0
       },
       {
         "barca": false,
@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
+    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
   },
   "liga": {
     "items": [
@@ -755,30 +755,37 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
+    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-08T19:54:19+00:00",
+        "publisher": "Goal.com",
+        "title": "Perché Lamine Yamal non gioca Barcellona-Manchester City: il motivo della sua assenza",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2t0ZzJKVkRnMndkTmN3MWwtX2JjbTRmc25GWGdQemdSbDd1TlJ5SU0yZU1fbG4wY2g3OEVIVUxtZ1VNdmJfN1VLRDlrSzkza293NnNaR0JZd0RhN3lfZ2Z0LWh5ZEtpUUJEM0pPRWZZOHY2R3Z3UUlNZi11WFZ3akhPaFN2OVh3T1lWejJxNkRJaGctdmpJNXhtbWZ4TGxiODY3c0JxY0t6VVg3S0RSV1g0cTN3MmkzRER4V3JUSUNPRFJMYTNORDVvUG9vRVI4Wnc?oc=5"
+      },
+      {
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-08T19:05:44+00:00",
+        "publisher": "Goal.com",
+        "title": "Formazioni ufficiali Barcellona-Manchester City: le ultime sulla partita e dove vederla in tv e streaming",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRk8wNzgyNEpfSi1CUFpWdTAtNHdBdzJfeGViWldSVEFfVFk4ZHVIaEx5Y3BIMUhFdXIzeUZORTFZSEJsNjFiNDU3czEyRldJZ2RBTXBwMXkzZHI0ODJHb3VxOXQ3Y2RyQUZ3UVNHVGJIVk5yUVhzX21kcE5Uc0c1MnhxYnFNTkYzNjJRYmFRSURpU2hHcmNRaU4wMng5TDNpdEJad0o3NjFiRDRlb0RmYVh5c0k3blpPWU9BVWN0M2RpY3duZi1Rc0JTelR3TnpNNEE5VHc0a2hwdkctR3Zn?oc=5"
+      },
+      {
+        "date": "2026-12-08",
+        "publishedAt": "2026-12-08T06:33:27+00:00",
+        "publisher": "Goal.com",
+        "title": "Barcellona-Manchester City, anteprima Champions League: Barça alle prese con gli infortuni, City in difficoltà",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDNUUnIyTXhkLThzS2NmX3NZLWYxa1FMb1Iwb3Q0RnI5UDFHSURaa0NvYXdOWGhOMXNzOHNMd2R3bzlseFlTZGVjOFJVWHMwQUVPd3BlLVU2eTVDTjVNMUxhWXVpbHh2QkdtRnZQbk13aWtYalpYbTh6TlNfajdOYTFDb0EzemloWDZKLWYtMnpDTDU3cjJieUtkdzg2aHlOXzZWaFFjZ2tWajNxalo3QzNPaWg0bElOYVdPUk9lUEtmbTN1dmcteVNiQ1pXVVpVUndncG83eEpOMXF5bC1oTnBHRlBLUXdERUpwdFpCZno?oc=5"
+      },
       {
         "date": "2026-12-08",
         "publishedAt": "2026-12-08T02:51:43+00:00",
         "publisher": "Goal.com",
         "title": "Biglietti Espanyol-Barcellona: prezzi del derby, informazioni sulla partita e vendite dell’ultimo minuto",
         "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORDlKdk1WTzhJaVM1SUR5SGNVOWNyb1dLckZzMWhjOFdVaHJNRGJ1YzRjLWtFZVNfZG1xeDhRbjl0YzdVbm40RHNmUVFidU1nZnJheXlzcm9hd0VqenJLUDBHclY4eG81U3R2SlEtTjdySXVLZGtxUUxZeW1kUjZ5R3JDeDdWdENta2YtQnNQNExZSDd3UWI1VVBBQzB4ZkNTMFdMOFk2d3NjWWNBWmM0WHBQWU5yeGdnOUNKS25PZWRTNTN1UTJ4RnZoTTI0eFdjSDVqRXA2SHZicGxjWWFjREE1MG9KdThpeV9BeU4wMmdDYzM5TE80NGp1aTJ1S3JXSGI0?oc=5"
-      },
-      {
-        "date": "2026-12-07",
-        "publishedAt": "2026-12-07T19:11:43+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Rodri esalta Yamal: \"È al vertice del calcio, sono come un padre per lui\"",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOW5ha1pDbDNTbDJQR2VmbkNEd1hrN0gxNXVacGNqMWJDWGNjaEctemdJSjRLNzgzaGtzVzlwMDlwM3lSTGwwWFBlOXpLbmI1ZnZaVW1UZTJKVVJmdEc0ZG5aUVVnTTZWQTR3YmUwUlR5eTE1SUQ0RWhKOTl1RDVtaVVfc05xWnJGNkwwRjNTMlFBalBjeTREd2E3NTFrc0FDVHphQ0syN09LVVE4Z0Rr?oc=5"
-      },
-      {
-        "date": "2026-12-07",
-        "publishedAt": "2026-12-07T18:26:08+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Flick: \"Giocando ogni tre giorni gli infortuni sono ovvi. Pedri? Non ha problemi\"",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZEZpRnZJVUJrNlNDYzNCT1JyRVd6RGZVXzdXNEk5VEY3TDlzbkRTdTdqMnZLZkZrMmx0ZnZuZWFiSG1oYTNKT0hNcXU2bnhVUU43OXZLT0t4c3dCQnNzWnFDaWpGZVFvY2VET1hxdHpEZUhEQ3ctRnkzVjNBYkJHVzBPaXRlSFpaZ29VbS16SjhwdHhjcHRaRmd6ektibVBXSExnOElwakNrTWpKWFE?oc=5"
       },
       {
         "date": "2026-12-07",
@@ -810,13 +817,6 @@
       },
       {
         "date": "2026-12-06",
-        "publishedAt": "2026-12-06T13:15:04+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Iniesta sul Barcellona: \"In crescita con Flick, spero che quest'anno vinca la Champions\"",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQOW9qRkZoNWZHYVlBbzYtcGlkZk1zOV9idy13N1pRemFSbGVtcVJyNlduRVZpUUJ2OTY5QkpoREh4MGFzNjRoNHBFY3c3dDBneXJIRXhSNDVTOVRwalBtRGJSMDBQa2w0UFpsUUpLZUpFVXA2V3JGeUVGSGdDV0x4NGluSjFmS1F4aWNpRHlwNHlzV2dVNDlQMVQ0bldDSFdvV3M4RC1NQkVGRnBIOXFNcFJ3?oc=5"
-      },
-      {
-        "date": "2026-12-06",
         "publishedAt": "2026-12-06T04:00:00+00:00",
         "publisher": "Goal.com",
         "title": "Biglietti Barcellona-Real Sociedad: prezzi, data della partita, acquisti last minute e tutte le informazioni",
@@ -831,23 +831,42 @@
       },
       {
         "date": "2026-12-05",
-        "publishedAt": "2026-12-05T22:23:00+00:00",
-        "publisher": "DAZN",
-        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
+        "publishedAt": "2026-12-05T21:26:01+00:00",
+        "publisher": "TUTTOmercatoWEB",
+        "title": "Barcellona, Flick spiega le esclusioni di Pedri e Raphinha: \"Dobbiamo fare attenzione\"",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlVvczFXMW9rVmdNSVdvdEV6bTlpVEZJc3MyYzU2TmlqVktuU2lNcmRBQ3Q1Sjh4cF9nUlhyX09vVkZIWXY2eFFLd3J4djFJVi03U1pKQmNrWEt4eEdLb0N6MzNqRmNJZ2hSaWRIekpnOEVkSlFNYnFmUmY5QkdwRDM4QXZkNFNKLVJsXzVJV1h5NzJJUXVLaTI5LWloQTlRZ0pSVGhsdmltei1yVXJWaWJ5cTlyYnp0ZTZGczRGdEw?oc=5"
       },
       {
         "date": "2026-12-05",
-        "publishedAt": "2026-12-05T22:19:01+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Liga, il Barcellona non si ferma: 4-1 al Celta Vigo, Raphinha protagonista con una doppietta",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbWdpemFCajR0VUJDakhNeEE3cjczLWhPc3FGN2RJMnJwSGktbEkyYTZ2RzFTME80RDZ5V1p5anFsODRtWUYzdVpjRkZyR3dWU25YWlU0eXNvVTB2VzEtaXhnMnNnamtHc09zQ1RWQXRFYWJ0RGE1Q0dwVGdRZlpydUZxUUNlVUwyZzJLMFgzRG9iZElzbk90M3E4MEVMR21UR2c4T1g1dG5FNVREMzczR2NHZGVTN0tQNzFNVlNjMA?oc=5"
+        "publishedAt": "2026-12-05T20:00:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Barcellona-Celta Vigo in diretta oggi: dove vederla in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnl6WkpfUE9SWnNrdlBVdXVyTmUxMm5RdkhkempMNTI5OVlib2lqeFZOYjV3dlEtQUROUTVSOXV2bFpqUDA3R0VrYlp6Wkw2V3I4eVNIcGlaaXZ1VWFvempnOFNqel93RDNDWGU2R3NZWDRhSllZS3NJdVBMdzVkMU5XeUVGM1N5YktlSFU0SzJPYTVxU0JEcENtZjR4Y2xhWW1RWUdsYmpCVUYySDdEa2N6M01VZXVJcHZHaw?oc=5"
       }
     ],
-    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
+    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
   },
   "results": {
     "items": [
+      {
+        "away": "Manchester City",
+        "badges": [
+          "BCN",
+          "MCI"
+        ],
+        "competition": "champions",
+        "date": "2026-12-08",
+        "home": "FC Barcelona",
+        "id": "141538",
+        "kickoff": "2026-12-08T20:00:00+00:00",
+        "round": "Matchday 6",
+        "score": [
+          2,
+          1
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027",
+        "venue": "Spotify Camp Nou"
+      },
       {
         "away": "Celta de Vigo",
         "badges": [
@@ -1248,25 +1267,10 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
+    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
   },
   "schedule": {
     "items": [
-      {
-        "away": "Manchester City",
-        "badges": [
-          "BCN",
-          "MCI"
-        ],
-        "competition": "champions",
-        "date": "2026-12-08",
-        "home": "FC Barcelona",
-        "id": "141538",
-        "kickoff": "2026-12-08T20:00:00+00:00",
-        "round": "Matchday 6",
-        "url": "https://www.fcbarcelona.com/en/matches/141538/fc-barcelona-manchester-city-uefa-champions-league-2026-2027",
-        "venue": "Spotify Camp Nou"
-      },
       {
         "away": "FC Barcelona",
         "badges": [
@@ -1628,11 +1632,233 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
+    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
   },
   "season": 2026,
   "stats": {
     "items": [
+      {
+        "away": "Man City",
+        "competition": "champions",
+        "date": "2026-12-08",
+        "goals": [
+          {
+            "minute": "34'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "78'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          }
+        ],
+        "home": "FC Barcelona",
+        "id": "401915285",
+        "matchMinutes": 90,
+        "metrics": {
+          "accuratePasses": 491.0,
+          "corners": 5.0,
+          "distanceKm": 119.611,
+          "fouls": 14.0,
+          "offsides": 2.0,
+          "possessionPct": 57.5,
+          "redCards": 0.0,
+          "shots": 16.0,
+          "shotsOnTarget": 6.0,
+          "yellowCards": 0.0
+        },
+        "playerTracking": {
+          "1": {
+            "distanceKm": 6.767,
+            "minutes": 90
+          },
+          "11": {
+            "distanceKm": 10.964,
+            "minutes": 90
+          },
+          "14": {
+            "distanceKm": 9.052,
+            "minutes": 84
+          },
+          "16": {
+            "distanceKm": 12.743,
+            "minutes": 90
+          },
+          "17": {
+            "distanceKm": 8.324,
+            "minutes": 70
+          },
+          "18": {
+            "distanceKm": 10.84,
+            "minutes": 90
+          },
+          "20": {
+            "distanceKm": 10.999,
+            "minutes": 89
+          },
+          "22": {
+            "distanceKm": 3.338,
+            "minutes": 20
+          },
+          "23": {
+            "distanceKm": 11.269,
+            "minutes": 90
+          },
+          "24": {
+            "distanceKm": 10.639,
+            "minutes": 90
+          },
+          "3": {
+            "distanceKm": 1.48,
+            "minutes": 6
+          },
+          "5": {
+            "distanceKm": 10.458,
+            "minutes": 90
+          },
+          "6": {
+            "distanceKm": 0.923,
+            "minutes": 1
+          },
+          "7": {
+            "distanceKm": 10.355,
+            "minutes": 84
+          },
+          "9": {
+            "distanceKm": 1.453,
+            "minutes": 6
+          }
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 90,
+            "player": "Raphinha",
+            "shirt": "11",
+            "shots": 7
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 84,
+            "player": "Fermín López",
+            "shirt": "7",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 89,
+            "player": "Dani Olmo",
+            "shirt": "20",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 84,
+            "player": "Karim Adeyemi",
+            "shirt": "14",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 70,
+            "player": "Anthony Gordon",
+            "shirt": "17",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Jules Koundé",
+            "shirt": "23",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Rodri",
+            "shirt": "16",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 6,
+            "player": "Alejandro Balde",
+            "shirt": "3",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Eric García",
+            "shirt": "24",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 6,
+            "player": "Gabriel Jesus",
+            "shirt": "9",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 1,
+            "player": "Gavi",
+            "shirt": "6",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Gerard Martín",
+            "shirt": "18",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Joan García",
+            "shirt": "1",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 20,
+            "player": "Marc Bernal",
+            "shirt": "22",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pau Cubarsí",
+            "shirt": "5",
+            "shots": 0
+          }
+        ],
+        "score": [
+          2,
+          1
+        ],
+        "trackingUrl": "https://www.uefa.com/uefachampionsleague/match/2049644--barcelona-vs-man-city/statistics/",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401915285"
+      },
       {
         "away": "Celta Vigo",
         "competition": "liga",
@@ -5435,6 +5661,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-08T05:20:16.024035+00:00"
+    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
   }
 }
