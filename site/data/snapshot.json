@@ -2,6 +2,19 @@
   "champions": {
     "items": [
       {
+        "barca": false,
+        "draws": 0,
+        "ga": 10,
+        "gd": 12,
+        "gf": 22,
+        "losses": 0,
+        "played": 6,
+        "points": 18,
+        "position": 1,
+        "team": "Real Madrid",
+        "wins": 6
+      },
+      {
         "barca": true,
         "draws": 0,
         "ga": 8,
@@ -10,21 +23,8 @@
         "losses": 1,
         "played": 6,
         "points": 15,
-        "position": 1,
-        "team": "FC Barcelona",
-        "wins": 5
-      },
-      {
-        "barca": false,
-        "draws": 0,
-        "ga": 8,
-        "gd": 10,
-        "gf": 18,
-        "losses": 0,
-        "played": 5,
-        "points": 15,
         "position": 2,
-        "team": "Real Madrid",
+        "team": "FC Barcelona",
         "wins": 5
       },
       {
@@ -42,55 +42,55 @@
       },
       {
         "barca": false,
-        "draws": 0,
+        "draws": 1,
         "ga": 6,
         "gd": 14,
         "gf": 20,
         "losses": 1,
-        "played": 5,
-        "points": 12,
+        "played": 6,
+        "points": 13,
         "position": 4,
         "team": "Como",
         "wins": 4
       },
       {
         "barca": false,
-        "draws": 0,
-        "ga": 10,
-        "gd": 7,
-        "gf": 17,
-        "losses": 1,
-        "played": 5,
-        "points": 12,
-        "position": 5,
-        "team": "Liverpool",
-        "wins": 4
-      },
-      {
-        "barca": false,
-        "draws": 0,
+        "draws": 1,
         "ga": 6,
         "gd": 4,
         "gf": 10,
         "losses": 1,
-        "played": 5,
-        "points": 12,
-        "position": 6,
+        "played": 6,
+        "points": 13,
+        "position": 5,
         "team": "Real Betis",
         "wins": 4
       },
       {
         "barca": false,
-        "draws": 2,
-        "ga": 4,
-        "gd": 5,
-        "gf": 9,
-        "losses": 0,
-        "played": 5,
-        "points": 11,
+        "draws": 1,
+        "ga": 7,
+        "gd": 3,
+        "gf": 10,
+        "losses": 1,
+        "played": 6,
+        "points": 13,
+        "position": 6,
+        "team": "Borussia Dortmund",
+        "wins": 4
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 12,
+        "gd": 6,
+        "gf": 18,
+        "losses": 2,
+        "played": 6,
+        "points": 12,
         "position": 7,
-        "team": "Arsenal",
-        "wins": 3
+        "team": "Liverpool",
+        "wins": 4
       },
       {
         "barca": false,
@@ -107,6 +107,19 @@
       },
       {
         "barca": false,
+        "draws": 2,
+        "ga": 8,
+        "gd": 3,
+        "gf": 11,
+        "losses": 1,
+        "played": 6,
+        "points": 11,
+        "position": 9,
+        "team": "Arsenal",
+        "wins": 3
+      },
+      {
+        "barca": false,
         "draws": 1,
         "ga": 8,
         "gd": 5,
@@ -114,7 +127,7 @@
         "losses": 2,
         "played": 6,
         "points": 10,
-        "position": 9,
+        "position": 10,
         "team": "Aston Villa",
         "wins": 3
       },
@@ -127,21 +140,8 @@
         "losses": 2,
         "played": 6,
         "points": 10,
-        "position": 10,
-        "team": "Manchester City",
-        "wins": 3
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 6,
-        "gd": 2,
-        "gf": 8,
-        "losses": 1,
-        "played": 5,
-        "points": 10,
         "position": 11,
-        "team": "Borussia Dortmund",
+        "team": "Manchester City",
         "wins": 3
       },
       {
@@ -160,14 +160,27 @@
       {
         "barca": false,
         "draws": 0,
-        "ga": 6,
-        "gd": 4,
-        "gf": 10,
-        "losses": 2,
-        "played": 5,
+        "ga": 8,
+        "gd": 3,
+        "gf": 11,
+        "losses": 3,
+        "played": 6,
         "points": 9,
         "position": 13,
         "team": "Internazionale",
+        "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 0,
+        "ga": 8,
+        "gd": 1,
+        "gf": 9,
+        "losses": 3,
+        "played": 6,
+        "points": 9,
+        "position": 14,
+        "team": "FC Porto",
         "wins": 3
       },
       {
@@ -179,7 +192,7 @@
         "losses": 3,
         "played": 6,
         "points": 9,
-        "position": 14,
+        "position": 15,
         "team": "Club Brugge",
         "wins": 3
       },
@@ -192,9 +205,22 @@
         "losses": 3,
         "played": 6,
         "points": 9,
-        "position": 15,
+        "position": 16,
         "team": "Villarreal",
         "wins": 3
+      },
+      {
+        "barca": false,
+        "draws": 3,
+        "ga": 13,
+        "gd": -4,
+        "gf": 9,
+        "losses": 1,
+        "played": 6,
+        "points": 9,
+        "position": 17,
+        "team": "Fenerbahce",
+        "wins": 2
       },
       {
         "barca": false,
@@ -205,8 +231,21 @@
         "losses": 2,
         "played": 6,
         "points": 8,
-        "position": 16,
+        "position": 18,
         "team": "Bayern Munich",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 2,
+        "ga": 6,
+        "gd": 1,
+        "gf": 7,
+        "losses": 2,
+        "played": 6,
+        "points": 8,
+        "position": 19,
+        "team": "Atlético Madrid",
         "wins": 2
       },
       {
@@ -218,47 +257,47 @@
         "losses": 2,
         "played": 6,
         "points": 8,
-        "position": 17,
+        "position": 20,
         "team": "Manchester United",
-        "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 2,
-        "ga": 11,
-        "gd": -4,
-        "gf": 7,
-        "losses": 1,
-        "played": 5,
-        "points": 8,
-        "position": 18,
-        "team": "Fenerbahce",
-        "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 6,
-        "gd": 1,
-        "gf": 7,
-        "losses": 2,
-        "played": 5,
-        "points": 7,
-        "position": 19,
-        "team": "VfB Stuttgart",
         "wins": 2
       },
       {
         "barca": false,
         "draws": 1,
         "ga": 5,
-        "gd": 1,
-        "gf": 6,
-        "losses": 2,
-        "played": 5,
+        "gd": 2,
+        "gf": 7,
+        "losses": 3,
+        "played": 6,
         "points": 7,
-        "position": 20,
-        "team": "Atlético Madrid",
+        "position": 21,
+        "team": "Shakhtar Donetsk",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 12,
+        "gd": 0,
+        "gf": 12,
+        "losses": 3,
+        "played": 6,
+        "points": 7,
+        "position": 22,
+        "team": "LASK Linz",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 7,
+        "gd": 0,
+        "gf": 7,
+        "losses": 3,
+        "played": 6,
+        "points": 7,
+        "position": 23,
+        "team": "VfB Stuttgart",
         "wins": 2
       },
       {
@@ -270,7 +309,7 @@
         "losses": 3,
         "played": 6,
         "points": 7,
-        "position": 21,
+        "position": 24,
         "team": "Viking FK",
         "wins": 2
       },
@@ -283,7 +322,7 @@
         "losses": 3,
         "played": 6,
         "points": 7,
-        "position": 22,
+        "position": 25,
         "team": "Napoli",
         "wins": 2
       },
@@ -296,20 +335,33 @@
         "losses": 3,
         "played": 6,
         "points": 7,
-        "position": 23,
+        "position": 26,
         "team": "RB Leipzig",
         "wins": 2
       },
       {
         "barca": false,
         "draws": 1,
-        "ga": 9,
+        "ga": 11,
         "gd": -4,
-        "gf": 5,
-        "losses": 2,
-        "played": 5,
+        "gf": 7,
+        "losses": 3,
+        "played": 6,
         "points": 7,
-        "position": 24,
+        "position": 27,
+        "team": "Lille",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 1,
+        "ga": 13,
+        "gd": -8,
+        "gf": 5,
+        "losses": 3,
+        "played": 6,
+        "points": 7,
+        "position": 28,
         "team": "Bodo/Glimt",
         "wins": 2
       },
@@ -322,47 +374,34 @@
         "losses": 2,
         "played": 6,
         "points": 6,
-        "position": 25,
+        "position": 29,
         "team": "AS Roma",
         "wins": 1
       },
       {
         "barca": false,
         "draws": 0,
+        "ga": 19,
+        "gd": -10,
+        "gf": 9,
+        "losses": 4,
+        "played": 6,
+        "points": 6,
+        "position": 30,
+        "team": "Lens",
+        "wins": 2
+      },
+      {
+        "barca": false,
+        "draws": 2,
         "ga": 10,
-        "gd": 0,
-        "gf": 10,
+        "gd": -5,
+        "gf": 5,
         "losses": 3,
-        "played": 5,
-        "points": 6,
-        "position": 26,
-        "team": "LASK Linz",
-        "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 0,
-        "ga": 7,
-        "gd": 0,
-        "gf": 7,
-        "losses": 3,
-        "played": 5,
-        "points": 6,
-        "position": 27,
-        "team": "FC Porto",
-        "wins": 2
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 5,
-        "gd": -1,
-        "gf": 4,
-        "losses": 3,
-        "played": 5,
-        "points": 4,
-        "position": 28,
-        "team": "Shakhtar Donetsk",
+        "played": 6,
+        "points": 5,
+        "position": 31,
+        "team": "PSV Eindhoven",
         "wins": 1
       },
       {
@@ -374,34 +413,8 @@
         "losses": 4,
         "played": 6,
         "points": 4,
-        "position": 29,
+        "position": 32,
         "team": "Slavia Prague",
-        "wins": 1
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 11,
-        "gd": -5,
-        "gf": 6,
-        "losses": 3,
-        "played": 5,
-        "points": 4,
-        "position": 30,
-        "team": "Lille",
-        "wins": 1
-      },
-      {
-        "barca": false,
-        "draws": 1,
-        "ga": 9,
-        "gd": -5,
-        "gf": 4,
-        "losses": 3,
-        "played": 5,
-        "points": 4,
-        "position": 31,
-        "team": "PSV Eindhoven",
         "wins": 1
       },
       {
@@ -413,7 +426,7 @@
         "losses": 4,
         "played": 6,
         "points": 4,
-        "position": 32,
+        "position": 33,
         "team": "AEK Athens",
         "wins": 1
       },
@@ -426,7 +439,7 @@
         "losses": 5,
         "played": 6,
         "points": 3,
-        "position": 33,
+        "position": 34,
         "team": "Feyenoord Rotterdam",
         "wins": 1
       },
@@ -439,38 +452,25 @@
         "losses": 5,
         "played": 6,
         "points": 3,
-        "position": 34,
+        "position": 35,
         "team": "Sabah FK",
         "wins": 1
       },
       {
         "barca": false,
         "draws": 0,
-        "ga": 19,
-        "gd": -14,
-        "gf": 5,
-        "losses": 4,
-        "played": 5,
-        "points": 3,
-        "position": 35,
-        "team": "Lens",
-        "wins": 1
-      },
-      {
-        "barca": false,
-        "draws": 0,
-        "ga": 19,
-        "gd": -18,
+        "ga": 22,
+        "gd": -21,
         "gf": 1,
-        "losses": 5,
-        "played": 5,
+        "losses": 6,
+        "played": 6,
         "points": 0,
         "position": 36,
         "team": "Slovan Bratislava",
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
+    "updatedAt": "2026-12-10T05:25:19.680140+00:00"
   },
   "liga": {
     "items": [
@@ -546,6 +546,20 @@
       },
       {
         "barca": false,
+        "draws": 5,
+        "ga": 16,
+        "gd": 9,
+        "gf": 25,
+        "losses": 4,
+        "played": 15,
+        "points": 23,
+        "position": 6,
+        "team": "Athletic Club",
+        "wins": 6,
+        "zone": "europa"
+      },
+      {
+        "barca": false,
         "draws": 1,
         "ga": 34,
         "gd": -8,
@@ -553,10 +567,10 @@
         "losses": 8,
         "played": 16,
         "points": 22,
-        "position": 6,
+        "position": 7,
         "team": "Real Sociedad",
         "wins": 7,
-        "zone": "europa"
+        "zone": "conference"
       },
       {
         "barca": false,
@@ -567,23 +581,9 @@
         "losses": 6,
         "played": 15,
         "points": 21,
-        "position": 7,
+        "position": 8,
         "team": "Villarreal CF",
         "wins": 6,
-        "zone": "conference"
-      },
-      {
-        "barca": false,
-        "draws": 5,
-        "ga": 16,
-        "gd": 4,
-        "gf": 20,
-        "losses": 4,
-        "played": 14,
-        "points": 20,
-        "position": 8,
-        "team": "Athletic Club",
-        "wins": 5,
         "zone": null
       },
       {
@@ -645,11 +645,11 @@
       {
         "barca": false,
         "draws": 3,
-        "ga": 23,
-        "gd": -5,
+        "ga": 28,
+        "gd": -10,
         "gf": 18,
-        "losses": 6,
-        "played": 14,
+        "losses": 7,
+        "played": 15,
         "points": 18,
         "position": 13,
         "team": "Rayo Vallecano",
@@ -755,10 +755,31 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
+    "updatedAt": "2026-12-10T05:25:19.680140+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T10:24:40+00:00",
+        "publisher": "Calcio.com",
+        "title": "Barcellona-Manchester City 2-1: Raphinha firma il successo in Champions, City due volte sui legni",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWxVbzJwZWV5ZFZBUldWUjhrTG5WU2ZUSGxtRTFCWjdIeHpodzRzRkhRd1FpZ282NTh3N19EeWFHMUM3cVc5dmpfdzZ6Nl81MnZRYnpsZHg3Y1ZtMlNYZUNoNTVoT1N4WTJYUG5RZy14NWhYb0I2M0x3alJJX1FHN0JkZHU3aXc0NlFyMkFsZGJkUTNqcW1NRmpOTGRnOWdET0JoWGVMVmlSUlg0bDVRUzQwSDdBcGx0UjdLZENCNnRGbXl5SW9tZg?oc=5"
+      },
+      {
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T10:14:20+00:00",
+        "publisher": "Calcio.com",
+        "title": "Champions League, la profezia di Luis Enrique che avverte Barcellona e Real Madrid: \"Primo e secondo avranno una sorpresina\"",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSnZWWnRiZlZpbnFvbmVoOUNNZ2t4UFNYdUdTMWl0MEEtUWpxcVAwczZLY0hIbndqXzRIV3VvX1NLTXFvRDdlczNQMFR1bHVFbjloX2kxcWRlRFR6TmEwUFBuY2FQeHI4YUR0NlAwX1dQeTZTUHl2bkh0LVdkYUhremhETFJSdjI1dUhxNXF4SVhtcEJEWEJOeThJODZBdEpnbTFPTFpGWW1aR1RZTi1NMngzWjhZTDZKNlF5VU52bm1od2VSa0pTeWtXYkNRSTVMSkJyMVllMHNnNDNQOEpnb3dRZWplTWRhYUE?oc=5"
+      },
+      {
+        "date": "2026-12-09",
+        "publishedAt": "2026-12-09T03:48:27+00:00",
+        "publisher": "Goal.com",
+        "title": "Come acquistare i biglietti del Barcellona per la Champions League 2026/27: calendario, prezzi e informazioni utili",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQa2FCdmMzRkg2U3huX0szUXFXSlRrbUFwQUEyc0pSQURMSWxLWktSc0pZWWVNdEdzcjdhNEp1N2hFZk1BaDhja1hySXptcG9LUldIbzdnSEZtd25MME5sODY0NkdDNGtfbm05ZzN2dHFwRF96MXF4dE1VTmxlV2hYOHpiX25xcURlQUN6QVhzOXdGc0xmVlIwS0U5aldWMUVYQTAzOWtlUGFZTUs2OGU0ZGtFSy1YUThhaWVYWXlIdU5YVUtYc2lUMDdrRDNrZ3ZycVozbWVQWEVwRUNYUHlXM1NiYUxETVRZbGZkVE5yVFBzR2RLSE1Eby14STNwTHI4b0ZvN1JhbVZCbloyeVEtMFFn?oc=5"
+      },
       {
         "date": "2026-12-08",
         "publishedAt": "2026-12-08T19:54:19+00:00",
@@ -789,20 +810,6 @@
       },
       {
         "date": "2026-12-07",
-        "publishedAt": "2026-12-07T13:56:31+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Flick: \"Non mi interessa quello che dice Mou. Vorrei allenare Haaland\"",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSFYzLVdYUW56V2lXZ2JWenlHZEhoZFVrMnlwTXNIRHpZbEFwX3puQzhwVU1VWWYxeE1nYzVRUUNNVEFneXZsal9fM2hEdFlHZXMxcGxPZThnd1pRNkpfNXVBR2ZTbVdIaWFGTV9LeHVDdDdDQk9ob2VaMW5yZU82SkpHOS03YlltUVJNNjNHai1tNzFLcDVjOGxOOVdZZFVtalVqTmF4Xy1MclV3aGZ6clpn?oc=5"
-      },
-      {
-        "date": "2026-12-07",
-        "publishedAt": "2026-12-07T13:49:57+00:00",
-        "publisher": "Goal.com",
-        "title": "Come acquistare i biglietti del Barcellona per la Champions League 2026/27: calendario, prezzi e informazioni utili",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQa2FCdmMzRkg2U3huX0szUXFXSlRrbUFwQUEyc0pSQURMSWxLWktSc0pZWWVNdEdzcjdhNEp1N2hFZk1BaDhja1hySXptcG9LUldIbzdnSEZtd25MME5sODY0NkdDNGtfbm05ZzN2dHFwRF96MXF4dE1VTmxlV2hYOHpiX25xcURlQUN6QVhzOXdGc0xmVlIwS0U5aldWMUVYQTAzOWtlUGFZTUs2OGU0ZGtFSy1YUThhaWVYWXlIdU5YVUtYc2lUMDdrRDNrZ3ZycVozbWVQWEVwRUNYUHlXM1NiYUxETVRZbGZkVE5yVFBzR2RLSE1Eby14STNwTHI4b0ZvN1JhbVZCbloyeVEtMFFn?oc=5"
-      },
-      {
-        "date": "2026-12-07",
         "publishedAt": "2026-12-07T06:44:57+00:00",
         "publisher": "Goal.com",
         "title": "Barcellona-Manchester City, anteprima di Champions League: catalani frenati dagli infortuni, City in difficoltà",
@@ -817,6 +824,13 @@
       },
       {
         "date": "2026-12-06",
+        "publishedAt": "2026-12-06T08:00:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Barcellona-Celta Vigo in diretta oggi: dove vederla in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnl6WkpfUE9SWnNrdlBVdXVyTmUxMm5RdkhkempMNTI5OVlib2lqeFZOYjV3dlEtQUROUTVSOXV2bFpqUDA3R0VrYlp6Wkw2V3I4eVNIcGlaaXZ1VWFvempnOFNqel93RDNDWGU2R3NZWDRhSllZS3NJdVBMdzVkMU5XeUVGM1N5YktlSFU0SzJPYTVxU0JEcENtZjR4Y2xhWW1RWUdsYmpCVUYySDdEa2N6M01VZXVJcHZHaw?oc=5"
+      },
+      {
+        "date": "2026-12-06",
         "publishedAt": "2026-12-06T04:00:00+00:00",
         "publisher": "Goal.com",
         "title": "Biglietti Barcellona-Real Sociedad: prezzi, data della partita, acquisti last minute e tutte le informazioni",
@@ -828,23 +842,9 @@
         "publisher": "Tuttosport",
         "title": "Gavi torna al gol, poi il solito Raphinha: poker Barcellona al Celta Vigo",
         "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPS0NyajFIT2k3VmtoQ3pVZV92bXhKTEJ6UHlUVzB5eVIxVmlWWjJ4T29pZjNvdWJIYmZxS051T0xfd05WVF9BdnNlOTRncVNBS05qWmt0SUF5RmNFbmFpcmE3Z0JRcVlyeFh3VnZ1RDhRVUtUaWJ3M2pWeDJ4YmJFUjlxeE9qbFVDWjMxZnExMEtOa3plWC1xRnRqdnVPa3UwOXlWSGlhQ3RKWjlxN0pmdlVmQUVYY3JrblhlRGV6V2h0M2RrVnc0ZVd1MjRkTWVFR3FDNGNBenJaSVFqU3fSAeABQVVfeXFMUFcyV1RxVXI1MFNBNTVneTE0S0RqVGUtb0pYM3dlcUhDOHlmVHZEUUtMN0xDb3ctTEx5ejlhTjN3NDR1emhHUlVGTnZRVzljTGpzTlFNTmVLZVNoRU9TNVl6bnYxTEthRUs1MldOVlRLUkxjOHNwNnFZRnZvNUQ3ZkxDUGFyN2ZHU2ZjUWdXUmVHaFVvMXNqRlEyV1RuQVdYc2ZXV0RlbG83TERzQzFDak5LQ1dpT0YwcEdubDNqbDM2azBZTW9SdG5yNUd1UGFBeV8xc1hicG5oemctUlJReVI?oc=5"
-      },
-      {
-        "date": "2026-12-05",
-        "publishedAt": "2026-12-05T21:26:01+00:00",
-        "publisher": "TUTTOmercatoWEB",
-        "title": "Barcellona, Flick spiega le esclusioni di Pedri e Raphinha: \"Dobbiamo fare attenzione\"",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOYlVvczFXMW9rVmdNSVdvdEV6bTlpVEZJc3MyYzU2TmlqVktuU2lNcmRBQ3Q1Sjh4cF9nUlhyX09vVkZIWXY2eFFLd3J4djFJVi03U1pKQmNrWEt4eEdLb0N6MzNqRmNJZ2hSaWRIekpnOEVkSlFNYnFmUmY5QkdwRDM4QXZkNFNKLVJsXzVJV1h5NzJJUXVLaTI5LWloQTlRZ0pSVGhsdmltei1yVXJWaWJ5cTlyYnp0ZTZGczRGdEw?oc=5"
-      },
-      {
-        "date": "2026-12-05",
-        "publishedAt": "2026-12-05T20:00:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Barcellona-Celta Vigo in diretta oggi: dove vederla in TV e streaming?",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnl6WkpfUE9SWnNrdlBVdXVyTmUxMm5RdkhkempMNTI5OVlib2lqeFZOYjV3dlEtQUROUTVSOXV2bFpqUDA3R0VrYlp6Wkw2V3I4eVNIcGlaaXZ1VWFvempnOFNqel93RDNDWGU2R3NZWDRhSllZS3NJdVBMdzVkMU5XeUVGM1N5YktlSFU0SzJPYTVxU0JEcENtZjR4Y2xhWW1RWUdsYmpCVUYySDdEa2N6M01VZXVJcHZHaw?oc=5"
       }
     ],
-    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
+    "updatedAt": "2026-12-10T05:25:19.680140+00:00"
   },
   "results": {
     "items": [
@@ -1267,7 +1267,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
+    "updatedAt": "2026-12-10T05:25:19.680140+00:00"
   },
   "schedule": {
     "items": [
@@ -1632,7 +1632,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
+    "updatedAt": "2026-12-10T05:25:19.680140+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5661,6 +5661,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-09T05:24:35.438580+00:00"
+    "updatedAt": "2026-12-10T05:25:19.680140+00:00"
   }
 }
