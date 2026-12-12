@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-11T05:24:46.480250+00:00"
+    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
   },
   "liga": {
     "items": [
@@ -532,13 +532,13 @@
       },
       {
         "barca": false,
-        "draws": 4,
+        "draws": 5,
         "ga": 23,
         "gd": 5,
         "gf": 28,
         "losses": 4,
-        "played": 15,
-        "points": 25,
+        "played": 16,
+        "points": 26,
         "position": 5,
         "team": "Sevilla FC",
         "wins": 7,
@@ -728,13 +728,13 @@
       },
       {
         "barca": false,
-        "draws": 5,
+        "draws": 6,
         "ga": 26,
         "gd": -9,
         "gf": 17,
         "losses": 8,
-        "played": 15,
-        "points": 11,
+        "played": 16,
+        "points": 12,
         "position": 19,
         "team": "Elche CF",
         "wins": 2,
@@ -755,7 +755,7 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-11T05:24:46.480250+00:00"
+    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
   },
   "news": {
     "items": [
@@ -775,10 +775,10 @@
       },
       {
         "date": "2026-12-09",
-        "publishedAt": "2026-12-09T10:08:19+00:00",
+        "publishedAt": "2026-12-09T10:14:20+00:00",
         "publisher": "Calcio.com",
         "title": "Champions League, la profezia di Luis Enrique che avverte Barcellona e Real Madrid: \"Primo e secondo avranno una sorpresina\"",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGN6RlVRUE11aXZYMDJ3bmVUdkcwV1JIWUF5RWJzVUhSSnF3TVVtTC1jNDFhQTI1UnpDaks4TmZNQUdSZ1E5OVd0bS0tWE5pNDNzbDFtbVU4V1JOTEtGRTVWbXQ1NGEwRW0xX0V0T3JtZGhZX1l2RGowczFISzkyZ2dVTnlKZkNJNGNyTkhBQmxVakZoQmVxaktMelFKYTZDbDE3cUZ2Y2tDQ3FLYkI5d3VjWFJOWTZyc2FXNGJKN3lNcmtVY19OTU51bGp0ZUx0LVVvcTZqSEdYYkFYMkZDUEpB?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSnZWWnRiZlZpbnFvbmVoOUNNZ2t4UFNYdUdTMWl0MEEtUWpxcVAwczZLY0hIbndqXzRIV3VvX1NLTXFvRDdlczNQMFR1bHVFbjloX2kxcWRlRFR6TmEwUFBuY2FQeHI4YUR0NlAwX1dQeTZTUHl2bkh0LVdkYUhremhETFJSdjI1dUhxNXF4SVhtcEJEWEJOeThJODZBdEpnbTFPTFpGWW1aR1RZTi1NMngzWjhZTDZKNlF5VU52bm1od2VSa0pTeWtXYkNRSTVMSkJyMVllMHNnNDNQOEpnb3dRZWplTWRhYUE?oc=5"
       },
       {
         "date": "2026-12-08",
@@ -844,7 +844,7 @@
         "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1RWTWhLRzJLWjRuZGw4UHpaZXpweDFMenAwU2Nib0tCMmlKMTBhTlQ2Q1dkZTVXTE1wZUpvYl9qalV2dEFmMXdUYXJCam94X19oRXRLX3JfblJFMExzb0U4a3JCTGdreExlZU1rdk5HeTdtZmVzQjJiOWNTNGo4TUlQV2tHM0JBeFlPb1JwZ25OXzMyYm10WFkzb0JlVFMyZk9NU2QyUGV1SVRZRHZMc0lHOV9IRnJ6QjdZbmVZTFhlaTQ0Sm8wRHhTYm5KMEFScTJBZS1NQ2hTOXV0Q2xZb0l3ZjJrOThhQ2hVU1dwdWNFd0EyRDZUSHRpMGNfT0l1RzRaWHlDTQ?oc=5"
       }
     ],
-    "updatedAt": "2026-12-11T05:24:46.480250+00:00"
+    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
   },
   "results": {
     "items": [
@@ -1267,7 +1267,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-11T05:24:46.480250+00:00"
+    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
   },
   "schedule": {
     "items": [
@@ -1632,7 +1632,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-11T05:24:46.480250+00:00"
+    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5661,6 +5661,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-11T05:24:46.480250+00:00"
+    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
   }
 }
