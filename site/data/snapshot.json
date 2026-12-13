@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
+    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
   },
   "liga": {
     "items": [
@@ -478,14 +478,14 @@
         "barca": true,
         "draws": 0,
         "ga": 18,
-        "gd": 44,
-        "gf": 62,
+        "gd": 50,
+        "gf": 68,
         "losses": 1,
-        "played": 16,
-        "points": 45,
+        "played": 17,
+        "points": 48,
         "position": 1,
         "team": "FC Barcelona",
-        "wins": 15,
+        "wins": 16,
         "zone": "champions"
       },
       {
@@ -518,13 +518,13 @@
       },
       {
         "barca": false,
-        "draws": 3,
-        "ga": 22,
+        "draws": 4,
+        "ga": 23,
         "gd": 5,
-        "gf": 27,
+        "gf": 28,
         "losses": 3,
-        "played": 15,
-        "points": 30,
+        "played": 16,
+        "points": 31,
         "position": 4,
         "team": "Real Betis",
         "wins": 9,
@@ -546,6 +546,20 @@
       },
       {
         "barca": false,
+        "draws": 3,
+        "ga": 20,
+        "gd": 6,
+        "gf": 26,
+        "losses": 6,
+        "played": 16,
+        "points": 24,
+        "position": 6,
+        "team": "Villarreal CF",
+        "wins": 7,
+        "zone": "europa"
+      },
+      {
+        "barca": false,
         "draws": 5,
         "ga": 16,
         "gd": 9,
@@ -553,10 +567,10 @@
         "losses": 4,
         "played": 15,
         "points": 23,
-        "position": 6,
+        "position": 7,
         "team": "Athletic Club",
         "wins": 6,
-        "zone": "europa"
+        "zone": "conference"
       },
       {
         "barca": false,
@@ -567,34 +581,20 @@
         "losses": 8,
         "played": 16,
         "points": 22,
-        "position": 7,
+        "position": 8,
         "team": "Real Sociedad",
         "wins": 7,
-        "zone": "conference"
-      },
-      {
-        "barca": false,
-        "draws": 3,
-        "ga": 20,
-        "gd": 4,
-        "gf": 24,
-        "losses": 6,
-        "played": 15,
-        "points": 21,
-        "position": 8,
-        "team": "Villarreal CF",
-        "wins": 6,
         "zone": null
       },
       {
         "barca": false,
-        "draws": 5,
-        "ga": 21,
+        "draws": 6,
+        "ga": 24,
         "gd": 1,
-        "gf": 22,
+        "gf": 25,
         "losses": 5,
-        "played": 15,
-        "points": 20,
+        "played": 16,
+        "points": 21,
         "position": 9,
         "team": "Deportivo Alavés",
         "wins": 5,
@@ -602,13 +602,13 @@
       },
       {
         "barca": false,
-        "draws": 2,
-        "ga": 35,
+        "draws": 3,
+        "ga": 36,
         "gd": -11,
-        "gf": 24,
+        "gf": 25,
         "losses": 7,
-        "played": 15,
-        "points": 20,
+        "played": 16,
+        "points": 21,
         "position": 10,
         "team": "R. Racing Club",
         "wins": 6,
@@ -645,11 +645,11 @@
       {
         "barca": false,
         "draws": 3,
-        "ga": 28,
-        "gd": -10,
+        "ga": 30,
+        "gd": -12,
         "gf": 18,
-        "losses": 7,
-        "played": 15,
+        "losses": 8,
+        "played": 16,
         "points": 18,
         "position": 13,
         "team": "Rayo Vallecano",
@@ -700,6 +700,20 @@
       },
       {
         "barca": false,
+        "draws": 7,
+        "ga": 30,
+        "gd": -8,
+        "gf": 22,
+        "losses": 7,
+        "played": 16,
+        "points": 13,
+        "position": 17,
+        "team": "Levante UD",
+        "wins": 2,
+        "zone": null
+      },
+      {
+        "barca": false,
         "draws": 4,
         "ga": 24,
         "gd": -16,
@@ -707,23 +721,9 @@
         "losses": 8,
         "played": 15,
         "points": 13,
-        "position": 17,
+        "position": 18,
         "team": "Getafe CF",
         "wins": 3,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 6,
-        "ga": 27,
-        "gd": -8,
-        "gf": 19,
-        "losses": 7,
-        "played": 15,
-        "points": 12,
-        "position": 18,
-        "team": "Levante UD",
-        "wins": 2,
         "zone": "relegation"
       },
       {
@@ -743,11 +743,11 @@
       {
         "barca": false,
         "draws": 5,
-        "ga": 34,
-        "gd": -21,
+        "ga": 40,
+        "gd": -27,
         "gf": 13,
-        "losses": 10,
-        "played": 15,
+        "losses": 11,
+        "played": 16,
         "points": 5,
         "position": 20,
         "team": "Málaga CF",
@@ -755,16 +755,44 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
+    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
   },
   "news": {
     "items": [
       {
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-12T19:59:29+00:00",
+        "publisher": "DAZN",
+        "title": "Highlights Malaga-Barcellona 0-6: rivedi tutti i gol su DAZN | DAZN News Italia",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPaGo1eHBvdWVGRlV0Ql9ndkxuM0FqUUlfTDQ5NS04RG9yRXl2cm52dnJGOUdrb2VvYmZ1cXBQSUs2OE5LUFpvU3gtUjZWbTlaaFFaaU50MUxOcmpvb3VrdXFiUUVQZmtQV1U3czJMVnEzYTJuV0I0STBuclNNQW12NWVxTjBOMTRoeXNSTFM1NnRRNnBDZTVDbjVGbTd2NjRvWGhoVEpja195S3pVQmxxSF9MM1BJZTF4T2QtT3FXV2REbXhvTzZoNVlxSWNrWmtUX0ZkNDEzTmJuUDRpRld0MGRma0MwS19QbWJN?oc=5"
+      },
+      {
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-12T19:37:00+00:00",
+        "publisher": "DAZN",
+        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
+      },
+      {
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-12T19:34:35+00:00",
+        "publisher": "Tuttosport",
+        "title": "Il Barcellona asfalta il Malaga: sei gol dei blaugrana. Pari spettacolo tra Levante e Alaves",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMlZnRzRDeW9weGJtWlhsbHo1M0h0VzFYZGlQMHdnZ2NjSUt2WVRRdlhkckhvUXVfbDh1em9KalBnNko0VnI5LWJQSHNteUNzVWNKSnBzV25XSXFaSjJZdjBaQUEweVk2RDZ4bWRmaXMwZHl4bmctS1Q4WURsRVVOb2FlZUNUeUVlWEdhVW1hV2N5VVhzdENIUWFkTXpyTFN0QkpmQjlpUk1ST01NQmJUU29FUVZUYkIyRmFaY1VVZW5HdXJDektKMlVQTk9vRmgta3M4THZaVnlpTWdiemI2OE0xN1h0YjhTYnhnWl9EMksxYkNaQUhYcEdUX1B3QdIBgAJBVV95cUxQUDYxUkdWUV9aM3dDLXd4Y2F4ZGw4clNQY1VLR0hyeU9tY0dad0xMbzJ1NHZnM3ZVbXo1ZURVMHp3cVFXREh5dmFoelNUamhyZnhpZFJQek9feURnWUlrcWwxQjBrZ1VmaXgwOXVRNUdkdmxYMXgtUGR4NDhQbkc1THhHNnpRelhJQmRyWnVGdHlXQTl6SXduTllqb2lUYW1lc1MwM0VINVNvYnlXektYdUpsNFNhV1h5MEdPRnN3WGVFNHlxeWhBNndENVU2MzBYbDd2V1pDUm1TM21vaTN5dUNzQ0NhaDJCdUFWVWF4djVfMWtzMkstRFgwb1FYMVhv?oc=5"
+      },
+      {
+        "date": "2026-12-12",
+        "publishedAt": "2026-12-12T19:19:38+00:00",
+        "publisher": "Goal.com",
+        "title": "Malaga-Barcellona in diretta oggi: dove vedere la partita in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFpKb3FVc3F1dFZIcElnRXJ4ekdnNUtKOWR0d01UWGFVcFpOZG5UWnZ0UWpUcVVGSjQ5WllHR1ljOXBMSFJNU25yQlRIRTBLMllKOUt1eFR6TmRpOTZkQjdfeGNNLU5yYS1JOWFOWW9oLW9mckZ6SUNydEo2NG1QU2lHVEx0bE5NOGltclFzSjlkMk0xWEVEaERnSUFrWlFCT3g5VHZtSmx6SnpweE1GOHFxQ1lGREZZc29hNFhiR2xPdFk0?oc=5"
+      },
+      {
         "date": "2026-12-10",
-        "publishedAt": "2026-12-10T18:10:13+00:00",
+        "publishedAt": "2026-12-10T14:37:17+00:00",
         "publisher": "Calcio.com",
         "title": "Barcellona-Manchester City, una vittoria da quasi 14 milioni di euro",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWG1RRTNYaUNQcDl4a1lNdkRzSWY4SGhFY2N6c2FOajBucmxwYzhrQUpSOUstX3NCWTAyR0FkN2pOVHp2UEpMQ284Uk1jZEJ3Z2szdllnc0M1TXRTNGl3WE0tUG1aWi1BZDNmN2VfdGZCRUQ5dHE0eEVoM2dLQTN1bFZaRjcyX1pqMWFyOHRHN21yNkhCVWs0M3JNc0FRRWdfNEtj?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTJ4cW9nbDVrSlM3X0lxMVgtVEFvMk5SQk1WQk5PTXBEbEk2bGFLQTFLYjQ3ZElYT3RObU1tTG9OSXpiMmRtbkpzN0dGOC1UVFBKaGY1QnhaeHVaN2RpQ3FsWksycm9zb2FMZC03SzUxMmRVeG5JYzFwLXlhVlRkeDE1dzJib0xUMW44S0k5ZEpUOFFGU2lhd0JWVQ?oc=5"
       },
       {
         "date": "2026-12-09",
@@ -814,40 +842,31 @@
         "publisher": "Goal.com",
         "title": "Barcellona-Manchester City, anteprima Champions League: Barça alle prese con gli infortuni, City in difficoltà",
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDNUUnIyTXhkLThzS2NmX3NZLWYxa1FMb1Iwb3Q0RnI5UDFHSURaa0NvYXdOWGhOMXNzOHNMd2R3bzlseFlTZGVjOFJVWHMwQUVPd3BlLVU2eTVDTjVNMUxhWXVpbHh2QkdtRnZQbk13aWtYalpYbTh6TlNfajdOYTFDb0EzemloWDZKLWYtMnpDTDU3cjJieUtkdzg2aHlOXzZWaFFjZ2tWajNxalo3QzNPaWg0bElOYVdPUk9lUEtmbTN1dmcteVNiQ1pXVVpVUndncG83eEpOMXF5bC1oTnBHRlBLUXdERUpwdFpCZno?oc=5"
-      },
-      {
-        "date": "2026-12-07",
-        "publishedAt": "2026-12-07T06:44:57+00:00",
-        "publisher": "Goal.com",
-        "title": "Barcellona-Manchester City, anteprima di Champions League: catalani frenati dagli infortuni, City in difficoltà",
-        "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQNWY3d1FqT1pCdWlrMXdfc0xRV2YtdXhIT1YySjZMYXlna0lqZXAtWUJBTlZYU1oydEJ1Z3ViSFlTUXR1clRaQzdqVi1sUHc4ZDZmTWxiZVBFU0tDRmNJSVlmUkhKcGFXZy1ybWltX3FGUmluVTVGcUl4MFVhbzJQcXZDX3F2MXUwX2VReGZ4V2dfSXAtWmtBVjJGdGpBT081OWExbXBTdmZMVjh1dk42WW5QVHAyWUVLOVVpb3hFMlZnbUxXdDZ3dGQ5RTRnY0ExSFo4c3o4S2lrZGhDWjFFVW1USzhWYUdUeFp3TkpRN0xvQQ?oc=5"
-      },
-      {
-        "date": "2026-12-06",
-        "publishedAt": "2026-12-06T17:21:42+00:00",
-        "publisher": "Tuttosport",
-        "title": "Huijsen salva Mourinho. David segna, ma l'Atletico perde clamorosamente al 99' 6-5. Barça in fuga",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQZHlYejdFcWJGY1hKRDBoX0RVelczenRTTG9iSG1jZmNYMlJ0OGV3cER2YUJoVTBSZGtZSDZNb0YySFdUV3ZNb2pCY2xHYlVNZWNBWmV4dWhNWkZ4TUxqcDVnQVBRRnpZRlVOY1R2UHVzRjRod2pIVlBzSGJnbU4wMHo5aGl2SzEtSGhoLTNlUE5WOURwQW1wX3FGSkhlU3l3ZDFaTmE2aERYQ2xYWE9mOFpxekx2Wm5NYmNuUXZaS3FFeGswbWZkRFpnelF3UnQ0X2dldEdHajBjb1p5OV9neEw2QTVyVzA2d2fSAewBQVVfeXFMTlp0dVEyckZhajhRV2lneVJOTjBacHhuMzRLellfbHBJaUMtT2g1OTI0eEFyd0w5UU1IaGN0QXJlSlRDWVpCMTMwSWlWSXotaHFZTU9rSmltSjNTYmJyQllqWnNCaEtPYWF4QzJqNDJGZWFfeDlPbUlUbXl1bnZDRVJuTzcydnVvOGhCZTFxakc1UnFzUVFpQWk1ZElVY1Z1dFZtUVVYN1pTME1LNWpUVzh2Ty1wVUw0dDhYR3hQMDhUT2Rvd1JWRXM2WkxKX0tySFBmcmJDX2J1SUMtRnBMVW1BamRIS05fc2FjLS0?oc=5"
-      },
-      {
-        "date": "2026-12-06",
-        "publishedAt": "2026-12-06T08:00:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Barcellona-Celta Vigo in diretta oggi: dove vederla in TV e streaming?",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVnl6WkpfUE9SWnNrdlBVdXVyTmUxMm5RdkhkempMNTI5OVlib2lqeFZOYjV3dlEtQUROUTVSOXV2bFpqUDA3R0VrYlp6Wkw2V3I4eVNIcGlaaXZ1VWFvempnOFNqel93RDNDWGU2R3NZWDRhSllZS3NJdVBMdzVkMU5XeUVGM1N5YktlSFU0SzJPYTVxU0JEcENtZjR4Y2xhWW1RWUdsYmpCVUYySDdEa2N6M01VZXVJcHZHaw?oc=5"
-      },
-      {
-        "date": "2026-12-06",
-        "publishedAt": "2026-12-06T04:00:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Biglietti Barcellona-Real Sociedad: prezzi, data della partita, acquisti last minute e tutte le informazioni",
-        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPY1RWTWhLRzJLWjRuZGw4UHpaZXpweDFMenAwU2Nib0tCMmlKMTBhTlQ2Q1dkZTVXTE1wZUpvYl9qalV2dEFmMXdUYXJCam94X19oRXRLX3JfblJFMExzb0U4a3JCTGdreExlZU1rdk5HeTdtZmVzQjJiOWNTNGo4TUlQV2tHM0JBeFlPb1JwZ25OXzMyYm10WFkzb0JlVFMyZk9NU2QyUGV1SVRZRHZMc0lHOV9IRnJ6QjdZbmVZTFhlaTQ0Sm8wRHhTYm5KMEFScTJBZS1NQ2hTOXV0Q2xZb0l3ZjJrOThhQ2hVU1dwdWNFd0EyRDZUSHRpMGNfT0l1RzRaWHlDTQ?oc=5"
       }
     ],
-    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
+    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
   },
   "results": {
     "items": [
+      {
+        "away": "FC Barcelona",
+        "badges": [
+          "MAL",
+          "BCN"
+        ],
+        "competition": "liga",
+        "date": "2026-12-12",
+        "home": "Málaga",
+        "id": "138436",
+        "kickoff": "2026-12-12T17:30:00+00:00",
+        "round": "Matchday 16",
+        "score": [
+          0,
+          6
+        ],
+        "url": "https://www.fcbarcelona.com/en/matches/138436/malaga-fc-barcelona-la-liga-2026-2027",
+        "venue": "La Rosaleda"
+      },
       {
         "away": "Manchester City",
         "badges": [
@@ -1267,25 +1286,10 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
+    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
   },
   "schedule": {
     "items": [
-      {
-        "away": "FC Barcelona",
-        "badges": [
-          "MAL",
-          "BCN"
-        ],
-        "competition": "liga",
-        "date": "2026-12-12",
-        "home": "Málaga",
-        "id": "138436",
-        "kickoff": "2026-12-12T17:30:00+00:00",
-        "round": "Matchday 16",
-        "url": "https://www.fcbarcelona.com/en/matches/138436/malaga-fc-barcelona-la-liga-2026-2027",
-        "venue": "La Rosaleda"
-      },
       {
         "away": "Real Sociedad",
         "badges": [
@@ -1632,11 +1636,197 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
+    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
   },
   "season": 2026,
   "stats": {
     "items": [
+      {
+        "away": "FC Barcelona",
+        "competition": "liga",
+        "date": "2026-12-12",
+        "goals": [
+          {
+            "minute": "15'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "33'",
+            "ownGoal": false,
+            "player": "Fermín López"
+          },
+          {
+            "minute": "45'+4'",
+            "ownGoal": false,
+            "player": "Raphinha"
+          },
+          {
+            "minute": "76'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          },
+          {
+            "minute": "80'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          },
+          {
+            "minute": "85'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          }
+        ],
+        "home": "Málaga",
+        "id": "401882770",
+        "matchMinutes": 90,
+        "metrics": {
+          "accuratePasses": 846.0,
+          "corners": 5.0,
+          "fouls": 6.0,
+          "offsides": 2.0,
+          "possessionPct": 80.2,
+          "redCards": 0.0,
+          "shots": 21.0,
+          "shotsOnTarget": 12.0,
+          "yellowCards": 0.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "minutes": 58,
+            "player": "Fermín López",
+            "shirt": "7",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 2,
+            "minutes": 32,
+            "player": "Gabriel Jesus",
+            "shirt": "9",
+            "shots": 4
+          },
+          {
+            "assists": 1,
+            "goals": 1,
+            "minutes": 90,
+            "player": "Karim Adeyemi",
+            "shirt": "14",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 1,
+            "minutes": 74,
+            "player": "Raphinha",
+            "shirt": "11",
+            "shots": 2
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 32,
+            "player": "Alejandro Balde",
+            "shirt": "3",
+            "shots": 0
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Gerard Martín",
+            "shirt": "18",
+            "shots": 0
+          },
+          {
+            "assists": 1,
+            "goals": 0,
+            "minutes": 32,
+            "player": "João Cancelo",
+            "shirt": "2",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Dani Olmo",
+            "shirt": "20",
+            "shots": 5
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 58,
+            "player": "Anthony Gordon",
+            "shirt": "17",
+            "shots": 2
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Jules Koundé",
+            "shirt": "23",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 58,
+            "player": "Eric García",
+            "shirt": "24",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 16,
+            "player": "Gavi",
+            "shirt": "6",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Joan García",
+            "shirt": "1",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 45,
+            "player": "Marc Bernal",
+            "shirt": "22",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Pau Cubarsí",
+            "shirt": "5",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 45,
+            "player": "Rodri",
+            "shirt": "16",
+            "shots": 0
+          }
+        ],
+        "score": [
+          0,
+          6
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401882770"
+      },
       {
         "away": "Man City",
         "competition": "champions",
@@ -5661,6 +5851,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-12T05:23:09.762782+00:00"
+    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
   }
 }
