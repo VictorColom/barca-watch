@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
+    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
   },
   "liga": {
     "items": [
@@ -492,25 +492,25 @@
         "barca": false,
         "draws": 1,
         "ga": 14,
-        "gd": 25,
-        "gf": 39,
+        "gd": 30,
+        "gf": 44,
         "losses": 3,
-        "played": 16,
-        "points": 37,
+        "played": 17,
+        "points": 40,
         "position": 2,
         "team": "Real Madrid",
-        "wins": 12,
+        "wins": 13,
         "zone": "champions"
       },
       {
         "barca": false,
-        "draws": 1,
-        "ga": 20,
+        "draws": 2,
+        "ga": 22,
         "gd": 15,
-        "gf": 35,
+        "gf": 37,
         "losses": 4,
-        "played": 16,
-        "points": 34,
+        "played": 17,
+        "points": 35,
         "position": 3,
         "team": "Atlético de Madrid",
         "wins": 11,
@@ -546,27 +546,27 @@
       },
       {
         "barca": false,
-        "draws": 3,
-        "ga": 20,
-        "gd": 6,
-        "gf": 26,
-        "losses": 6,
-        "played": 16,
-        "points": 24,
+        "draws": 1,
+        "ga": 34,
+        "gd": -6,
+        "gf": 28,
+        "losses": 8,
+        "played": 17,
+        "points": 25,
         "position": 6,
-        "team": "Villarreal CF",
-        "wins": 7,
+        "team": "Real Sociedad",
+        "wins": 8,
         "zone": "europa"
       },
       {
         "barca": false,
-        "draws": 5,
-        "ga": 16,
+        "draws": 6,
+        "ga": 17,
         "gd": 9,
-        "gf": 25,
+        "gf": 26,
         "losses": 4,
-        "played": 15,
-        "points": 23,
+        "played": 16,
+        "points": 24,
         "position": 7,
         "team": "Athletic Club",
         "wins": 6,
@@ -574,15 +574,15 @@
       },
       {
         "barca": false,
-        "draws": 1,
-        "ga": 34,
-        "gd": -8,
+        "draws": 3,
+        "ga": 20,
+        "gd": 6,
         "gf": 26,
-        "losses": 8,
+        "losses": 6,
         "played": 16,
-        "points": 22,
+        "points": 24,
         "position": 8,
-        "team": "Real Sociedad",
+        "team": "Villarreal CF",
         "wins": 7,
         "zone": null
       },
@@ -616,30 +616,30 @@
       },
       {
         "barca": false,
-        "draws": 4,
+        "draws": 7,
         "ga": 24,
-        "gd": -8,
-        "gf": 16,
-        "losses": 6,
-        "played": 15,
+        "gd": -4,
+        "gf": 20,
+        "losses": 5,
+        "played": 16,
         "points": 19,
         "position": 11,
-        "team": "CA Osasuna",
-        "wins": 5,
+        "team": "RC Deportivo",
+        "wins": 4,
         "zone": null
       },
       {
         "barca": false,
-        "draws": 6,
-        "ga": 23,
-        "gd": -4,
-        "gf": 19,
-        "losses": 5,
-        "played": 15,
-        "points": 18,
+        "draws": 4,
+        "ga": 29,
+        "gd": -13,
+        "gf": 16,
+        "losses": 7,
+        "played": 16,
+        "points": 19,
         "position": 12,
-        "team": "RC Deportivo",
-        "wins": 4,
+        "team": "CA Osasuna",
+        "wins": 5,
         "zone": null
       },
       {
@@ -672,13 +672,13 @@
       },
       {
         "barca": false,
-        "draws": 4,
-        "ga": 21,
+        "draws": 5,
+        "ga": 23,
         "gd": -8,
-        "gf": 13,
+        "gf": 15,
         "losses": 7,
-        "played": 15,
-        "points": 16,
+        "played": 16,
+        "points": 17,
         "position": 15,
         "team": "Valencia CF",
         "wins": 4,
@@ -715,11 +715,11 @@
       {
         "barca": false,
         "draws": 4,
-        "ga": 24,
-        "gd": -16,
+        "ga": 26,
+        "gd": -18,
         "gf": 8,
-        "losses": 8,
-        "played": 15,
+        "losses": 9,
+        "played": 16,
         "points": 13,
         "position": 18,
         "team": "Getafe CF",
@@ -755,10 +755,17 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
+    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-14",
+        "publishedAt": "2026-12-14T00:53:56+00:00",
+        "publisher": "Calcio.com",
+        "title": "Barcellona-Manchester City, una vittoria da quasi 14 milioni di euro",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWG1RRTNYaUNQcDl4a1lNdkRzSWY4SGhFY2N6c2FOajBucmxwYzhrQUpSOUstX3NCWTAyR0FkN2pOVHp2UEpMQ284Uk1jZEJ3Z2szdllnc0M1TXRTNGl3WE0tUG1aWi1BZDNmN2VfdGZCRUQ5dHE0eEVoM2dLQTN1bFZaRjcyX1pqMWFyOHRHN21yNkhCVWs0M3JNc0FRRWdfNEtj?oc=5"
+      },
       {
         "date": "2026-12-12",
         "publishedAt": "2026-12-12T19:59:29+00:00",
@@ -786,13 +793,6 @@
         "publisher": "Goal.com",
         "title": "Malaga-Barcellona in diretta oggi: dove vedere la partita in TV e streaming?",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFpKb3FVc3F1dFZIcElnRXJ4ekdnNUtKOWR0d01UWGFVcFpOZG5UWnZ0UWpUcVVGSjQ5WllHR1ljOXBMSFJNU25yQlRIRTBLMllKOUt1eFR6TmRpOTZkQjdfeGNNLU5yYS1JOWFOWW9oLW9mckZ6SUNydEo2NG1QU2lHVEx0bE5NOGltclFzSjlkMk0xWEVEaERnSUFrWlFCT3g5VHZtSmx6SnpweE1GOHFxQ1lGREZZc29hNFhiR2xPdFk0?oc=5"
-      },
-      {
-        "date": "2026-12-10",
-        "publishedAt": "2026-12-10T14:37:17+00:00",
-        "publisher": "Calcio.com",
-        "title": "Barcellona-Manchester City, una vittoria da quasi 14 milioni di euro",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWTJ4cW9nbDVrSlM3X0lxMVgtVEFvMk5SQk1WQk5PTXBEbEk2bGFLQTFLYjQ3ZElYT3RObU1tTG9OSXpiMmRtbkpzN0dGOC1UVFBKaGY1QnhaeHVaN2RpQ3FsWksycm9zb2FMZC03SzUxMmRVeG5JYzFwLXlhVlRkeDE1dzJib0xUMW44S0k5ZEpUOFFGU2lhd0JWVQ?oc=5"
       },
       {
         "date": "2026-12-09",
@@ -844,7 +844,7 @@
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDNUUnIyTXhkLThzS2NmX3NZLWYxa1FMb1Iwb3Q0RnI5UDFHSURaa0NvYXdOWGhOMXNzOHNMd2R3bzlseFlTZGVjOFJVWHMwQUVPd3BlLVU2eTVDTjVNMUxhWXVpbHh2QkdtRnZQbk13aWtYalpYbTh6TlNfajdOYTFDb0EzemloWDZKLWYtMnpDTDU3cjJieUtkdzg2aHlOXzZWaFFjZ2tWajNxalo3QzNPaWg0bElOYVdPUk9lUEtmbTN1dmcteVNiQ1pXVVpVUndncG83eEpOMXF5bC1oTnBHRlBLUXdERUpwdFpCZno?oc=5"
       }
     ],
-    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
+    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
   },
   "results": {
     "items": [
@@ -1286,7 +1286,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
+    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
   },
   "schedule": {
     "items": [
@@ -1636,7 +1636,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
+    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5851,6 +5851,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-13T05:22:47.602032+00:00"
+    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
   }
 }
