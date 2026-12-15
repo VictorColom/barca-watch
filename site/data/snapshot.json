@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
+    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
   },
   "liga": {
     "items": [
@@ -644,6 +644,20 @@
       },
       {
         "barca": false,
+        "draws": 6,
+        "ga": 17,
+        "gd": 0,
+        "gf": 17,
+        "losses": 6,
+        "played": 16,
+        "points": 18,
+        "position": 13,
+        "team": "RCD Espanyol de Barcelona",
+        "wins": 4,
+        "zone": null
+      },
+      {
+        "barca": false,
         "draws": 3,
         "ga": 30,
         "gd": -12,
@@ -651,23 +665,9 @@
         "losses": 8,
         "played": 16,
         "points": 18,
-        "position": 13,
+        "position": 14,
         "team": "Rayo Vallecano",
         "wins": 5,
-        "zone": null
-      },
-      {
-        "barca": false,
-        "draws": 5,
-        "ga": 16,
-        "gd": 0,
-        "gf": 16,
-        "losses": 6,
-        "played": 15,
-        "points": 17,
-        "position": 14,
-        "team": "RCD Espanyol de Barcelona",
-        "wins": 4,
         "zone": null
       },
       {
@@ -686,13 +686,13 @@
       },
       {
         "barca": false,
-        "draws": 7,
-        "ga": 18,
+        "draws": 8,
+        "ga": 19,
         "gd": -5,
-        "gf": 13,
+        "gf": 14,
         "losses": 6,
-        "played": 15,
-        "points": 13,
+        "played": 16,
+        "points": 14,
         "position": 16,
         "team": "Celta",
         "wins": 2,
@@ -755,7 +755,7 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
+    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
   },
   "news": {
     "items": [
@@ -775,13 +775,6 @@
       },
       {
         "date": "2026-12-12",
-        "publishedAt": "2026-12-12T19:37:00+00:00",
-        "publisher": "DAZN",
-        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
-      },
-      {
-        "date": "2026-12-12",
         "publishedAt": "2026-12-12T19:34:35+00:00",
         "publisher": "Tuttosport",
         "title": "Il Barcellona asfalta il Malaga: sei gol dei blaugrana. Pari spettacolo tra Levante e Alaves",
@@ -789,7 +782,7 @@
       },
       {
         "date": "2026-12-12",
-        "publishedAt": "2026-12-12T19:19:38+00:00",
+        "publishedAt": "2026-12-12T17:30:00+00:00",
         "publisher": "Goal.com",
         "title": "Malaga-Barcellona in diretta oggi: dove vedere la partita in TV e streaming?",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFpKb3FVc3F1dFZIcElnRXJ4ekdnNUtKOWR0d01UWGFVcFpOZG5UWnZ0UWpUcVVGSjQ5WllHR1ljOXBMSFJNU25yQlRIRTBLMllKOUt1eFR6TmRpOTZkQjdfeGNNLU5yYS1JOWFOWW9oLW9mckZ6SUNydEo2NG1QU2lHVEx0bE5NOGltclFzSjlkMk0xWEVEaERnSUFrWlFCT3g5VHZtSmx6SnpweE1GOHFxQ1lGREZZc29hNFhiR2xPdFk0?oc=5"
@@ -803,17 +796,10 @@
       },
       {
         "date": "2026-12-09",
-        "publishedAt": "2026-12-09T10:14:20+00:00",
+        "publishedAt": "2026-12-09T10:08:19+00:00",
         "publisher": "Calcio.com",
         "title": "Champions League, la profezia di Luis Enrique che avverte Barcellona e Real Madrid: \"Primo e secondo avranno una sorpresina\"",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQSnZWWnRiZlZpbnFvbmVoOUNNZ2t4UFNYdUdTMWl0MEEtUWpxcVAwczZLY0hIbndqXzRIV3VvX1NLTXFvRDdlczNQMFR1bHVFbjloX2kxcWRlRFR6TmEwUFBuY2FQeHI4YUR0NlAwX1dQeTZTUHl2bkh0LVdkYUhremhETFJSdjI1dUhxNXF4SVhtcEJEWEJOeThJODZBdEpnbTFPTFpGWW1aR1RZTi1NMngzWjhZTDZKNlF5VU52bm1od2VSa0pTeWtXYkNRSTVMSkJyMVllMHNnNDNQOEpnb3dRZWplTWRhYUE?oc=5"
-      },
-      {
-        "date": "2026-12-08",
-        "publishedAt": "2026-12-08T19:54:19+00:00",
-        "publisher": "Goal.com",
-        "title": "Perché Lamine Yamal non gioca Barcellona-Manchester City: il motivo della sua assenza",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQa2t0ZzJKVkRnMndkTmN3MWwtX2JjbTRmc25GWGdQemdSbDd1TlJ5SU0yZU1fbG4wY2g3OEVIVUxtZ1VNdmJfN1VLRDlrSzkza293NnNaR0JZd0RhN3lfZ2Z0LWh5ZEtpUUJEM0pPRWZZOHY2R3Z3UUlNZi11WFZ3akhPaFN2OVh3T1lWejJxNkRJaGctdmpJNXhtbWZ4TGxiODY3c0JxY0t6VVg3S0RSV1g0cTN3MmkzRER4V3JUSUNPRFJMYTNORDVvUG9vRVI4Wnc?oc=5"
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGN6RlVRUE11aXZYMDJ3bmVUdkcwV1JIWUF5RWJzVUhSSnF3TVVtTC1jNDFhQTI1UnpDaks4TmZNQUdSZ1E5OVd0bS0tWE5pNDNzbDFtbVU4V1JOTEtGRTVWbXQ1NGEwRW0xX0V0T3JtZGhZX1l2RGowczFISzkyZ2dVTnlKZkNJNGNyTkhBQmxVakZoQmVxaktMelFKYTZDbDE3cUZ2Y2tDQ3FLYkI5d3VjWFJOWTZyc2FXNGJKN3lNcmtVY19OTU51bGp0ZUx0LVVvcTZqSEdYYkFYMkZDUEpB?oc=5"
       },
       {
         "date": "2026-12-08",
@@ -844,7 +830,7 @@
         "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDNUUnIyTXhkLThzS2NmX3NZLWYxa1FMb1Iwb3Q0RnI5UDFHSURaa0NvYXdOWGhOMXNzOHNMd2R3bzlseFlTZGVjOFJVWHMwQUVPd3BlLVU2eTVDTjVNMUxhWXVpbHh2QkdtRnZQbk13aWtYalpYbTh6TlNfajdOYTFDb0EzemloWDZKLWYtMnpDTDU3cjJieUtkdzg2aHlOXzZWaFFjZ2tWajNxalo3QzNPaWg0bElOYVdPUk9lUEtmbTN1dmcteVNiQ1pXVVpVUndncG83eEpOMXF5bC1oTnBHRlBLUXdERUpwdFpCZno?oc=5"
       }
     ],
-    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
+    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
   },
   "results": {
     "items": [
@@ -1286,7 +1272,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
+    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
   },
   "schedule": {
     "items": [
@@ -1636,7 +1622,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
+    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
   },
   "season": 2026,
   "stats": {
@@ -5851,6 +5837,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-14T05:26:31.894889+00:00"
+    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
   }
 }
