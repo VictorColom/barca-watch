@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
+    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
   },
   "liga": {
     "items": [
@@ -755,16 +755,51 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
+    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T20:16:34+00:00",
+        "publisher": "Goal.com",
+        "title": "Bayern Monaco-Barcellona oggi in diretta: dove vedere la partita in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdXZ6TEFKWHZyc3BFSU1WZUhIU3podDVuV2dtUnFxbTBMQV9KWjF0Ym1jUFV1UHNXaHlBdlRJcEJOdmxVWWQwRlJCLVZIVk84YmRaODExc2lsSU1HWmNuNWxDdFVqM1pNYWVXeHo3NFlSSUhVXy1jZDNHMlpRVGJwVWRDc29qR004WDI0RGlmSHM4RUFZN2tNTTJEcm9OU2pEcEdqZWxiNmJBSGxTRFd4a0paUjB3cXg3Vm1SZ21JUG9CV3Z1UExVM1ZNM2Fsdw?oc=5"
+      },
+      {
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T19:47:45+00:00",
+        "publisher": "Goal.com",
+        "title": "Come acquistare i biglietti per la Supercoppa di Spagna 2027: date, Barcellona-Atletico Madrid, Real Madrid-Real Sociedad, prezzi e altro",
+        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNQ3IyTGhLTno1bDlzckpsSmNNd2xYZm9aMGtNd2ZHMnlnSFVoNkRELVF5eXFnbkJEeER4VFhuZGl5Mnc0NW9qblBIdEZTeF9HV0FQck5CRExkZlJSNjJJWjh4SDZKMngwV2NScHhqalJ6T2dqVmQyVS0ybllaYUZuaU11TlJpbWY2M2oxZDduYURoLXhoQ09xZnh5a3BVVTctckowU2hqb3ppMnAyRzh0TEZOS3ROb2o1c3RKazA0RmR4UGlnb2tCN09Oc2FiZTBwSy1iUk5pN1NqUUFaUU56Y1Q4Q1I4R3dHX1RXaW9CZTVubk15TlJqX013T1JpSG1abGtyVTlscmZqWjVDbzN4cXhJOFBHbzlzTFo0WUEzRnUwNXBneU5saTV6VlpNN0VaYjZV?oc=5"
+      },
+      {
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T19:11:27+00:00",
+        "publisher": "Goal.com",
+        "title": "Real Saragozza-Barcellona in diretta oggi: chi trasmette la partita in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmdPd180bFRoQXotNk5xTXJNaGtTcjRzQXJsNENJN3Y4Y1E0Y0h6emJVLTRTUlpDYWhhd1V2RlM2YkQ4TjVrektLRUQ4OTBUbWNkb0RLQURHdjFVT09KV0ZLbmdUYWFyY3drX0lRVzVqNEpFTUhxTjktTjkxNXBHWDRqa3dPN3ZKRGx1QkV1cmFMSmRwTGRuVmxTeVpJaENna3lWeExCZi1rOU02SUtqbmQ3dEFiamJQVTNrOV9qbG81UzZ1X2ZQemd2YmVOdFFEX1E?oc=5"
+      },
+      {
+        "date": "2026-12-15",
+        "publishedAt": "2026-12-15T15:04:21+00:00",
+        "publisher": "DAZN",
+        "title": "Inizia la Copa del Rey su Dazn: le trasferte assurde di Real Madrid, Barcellona e Atletico",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORnNpcDNWZVk5SDlfV2VTc1U4amZqZDV0YW5KYmwycGpldU02MWFNLVh0YXhfYXJEaWNHNG1sUkM3elNPc2ttOVY2OG5HRG9ybTVMckVHb2lLNGpGU0ZENDJzdlhJZEpjTTdRUG94cU15d19oWHpNNmlDR1RERkU0b2wtX3JuQnJnc0RtR2dQTlB2dm9fdktPVlNDNDloWDlkZmNUdXJaQzdxcEFITGUzc3RoaHJtYWFrS2ZIU1pVOVBXYi1UaVFHTUxKRTQ0czJ1S3VUZ01qdVN0M0NVMGxYSi12OFVfclplNlE?oc=5"
+      },
       {
         "date": "2026-12-14",
         "publishedAt": "2026-12-14T00:53:56+00:00",
         "publisher": "Calcio.com",
         "title": "Barcellona-Manchester City, una vittoria da quasi 14 milioni di euro",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWG1RRTNYaUNQcDl4a1lNdkRzSWY4SGhFY2N6c2FOajBucmxwYzhrQUpSOUstX3NCWTAyR0FkN2pOVHp2UEpMQ284Uk1jZEJ3Z2szdllnc0M1TXRTNGl3WE0tUG1aWi1BZDNmN2VfdGZCRUQ5dHE0eEVoM2dLQTN1bFZaRjcyX1pqMWFyOHRHN21yNkhCVWs0M3JNc0FRRWdfNEtj?oc=5"
+      },
+      {
+        "date": "2026-12-13",
+        "publishedAt": "2026-12-13T08:00:00+00:00",
+        "publisher": "Goal.com",
+        "title": "Malaga-Barcellona in diretta oggi: dove vedere la partita in TV e streaming?",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFpKb3FVc3F1dFZIcElnRXJ4ekdnNUtKOWR0d01UWGFVcFpOZG5UWnZ0UWpUcVVGSjQ5WllHR1ljOXBMSFJNU25yQlRIRTBLMllKOUt1eFR6TmRpOTZkQjdfeGNNLU5yYS1JOWFOWW9oLW9mckZ6SUNydEo2NG1QU2lHVEx0bE5NOGltclFzSjlkMk0xWEVEaERnSUFrWlFCT3g5VHZtSmx6SnpweE1GOHFxQ1lGREZZc29hNFhiR2xPdFk0?oc=5"
       },
       {
         "date": "2026-12-12",
@@ -775,17 +810,17 @@
       },
       {
         "date": "2026-12-12",
+        "publishedAt": "2026-12-12T19:37:00+00:00",
+        "publisher": "DAZN",
+        "title": "Calendario Barcellona 2026/27: partite, risultati e dove vederle",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNDViOHhmODVTUFFnZFJLNFF4V1RCblhwZTdpSXZJd0VpS2hWZGt2Z0ZTeG02eG5mZzFPM0JzNHdGRlZjNnB5dExjUlJ2a1RidWV4MXB2cFJXd2xEcVVYMUpSUzA5MS1ER09MS2Zwa0pDY012S3RPQ0NfMUVDZnktZV9obHlHUk1Sd2RoMGhKNEk0aWxkcjRqRjNpbGpySkdkS3AybzhzV01rSmdMQVM3NlZ1cHBTanNVcDF4cA?oc=5"
+      },
+      {
+        "date": "2026-12-12",
         "publishedAt": "2026-12-12T19:34:35+00:00",
         "publisher": "Tuttosport",
         "title": "Il Barcellona asfalta il Malaga: sei gol dei blaugrana. Pari spettacolo tra Levante e Alaves",
         "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQMlZnRzRDeW9weGJtWlhsbHo1M0h0VzFYZGlQMHdnZ2NjSUt2WVRRdlhkckhvUXVfbDh1em9KalBnNko0VnI5LWJQSHNteUNzVWNKSnBzV25XSXFaSjJZdjBaQUEweVk2RDZ4bWRmaXMwZHl4bmctS1Q4WURsRVVOb2FlZUNUeUVlWEdhVW1hV2N5VVhzdENIUWFkTXpyTFN0QkpmQjlpUk1ST01NQmJUU29FUVZUYkIyRmFaY1VVZW5HdXJDektKMlVQTk9vRmgta3M4THZaVnlpTWdiemI2OE0xN1h0YjhTYnhnWl9EMksxYkNaQUhYcEdUX1B3QdIBgAJBVV95cUxQUDYxUkdWUV9aM3dDLXd4Y2F4ZGw4clNQY1VLR0hyeU9tY0dad0xMbzJ1NHZnM3ZVbXo1ZURVMHp3cVFXREh5dmFoelNUamhyZnhpZFJQek9feURnWUlrcWwxQjBrZ1VmaXgwOXVRNUdkdmxYMXgtUGR4NDhQbkc1THhHNnpRelhJQmRyWnVGdHlXQTl6SXduTllqb2lUYW1lc1MwM0VINVNvYnlXektYdUpsNFNhV1h5MEdPRnN3WGVFNHlxeWhBNndENVU2MzBYbDd2V1pDUm1TM21vaTN5dUNzQ0NhaDJCdUFWVWF4djVfMWtzMkstRFgwb1FYMVhv?oc=5"
-      },
-      {
-        "date": "2026-12-12",
-        "publishedAt": "2026-12-12T17:30:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Malaga-Barcellona in diretta oggi: dove vedere la partita in TV e streaming?",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPRFpKb3FVc3F1dFZIcElnRXJ4ekdnNUtKOWR0d01UWGFVcFpOZG5UWnZ0UWpUcVVGSjQ5WllHR1ljOXBMSFJNU25yQlRIRTBLMllKOUt1eFR6TmRpOTZkQjdfeGNNLU5yYS1JOWFOWW9oLW9mckZ6SUNydEo2NG1QU2lHVEx0bE5NOGltclFzSjlkMk0xWEVEaERnSUFrWlFCT3g5VHZtSmx6SnpweE1GOHFxQ1lGREZZc29hNFhiR2xPdFk0?oc=5"
       },
       {
         "date": "2026-12-09",
@@ -800,37 +835,9 @@
         "publisher": "Calcio.com",
         "title": "Champions League, la profezia di Luis Enrique che avverte Barcellona e Real Madrid: \"Primo e secondo avranno una sorpresina\"",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQTGN6RlVRUE11aXZYMDJ3bmVUdkcwV1JIWUF5RWJzVUhSSnF3TVVtTC1jNDFhQTI1UnpDaks4TmZNQUdSZ1E5OVd0bS0tWE5pNDNzbDFtbVU4V1JOTEtGRTVWbXQ1NGEwRW0xX0V0T3JtZGhZX1l2RGowczFISzkyZ2dVTnlKZkNJNGNyTkhBQmxVakZoQmVxaktMelFKYTZDbDE3cUZ2Y2tDQ3FLYkI5d3VjWFJOWTZyc2FXNGJKN3lNcmtVY19OTU51bGp0ZUx0LVVvcTZqSEdYYkFYMkZDUEpB?oc=5"
-      },
-      {
-        "date": "2026-12-08",
-        "publishedAt": "2026-12-08T19:05:44+00:00",
-        "publisher": "Goal.com",
-        "title": "Formazioni ufficiali Barcellona-Manchester City: le ultime sulla partita e dove vederla in tv e streaming",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNRk8wNzgyNEpfSi1CUFpWdTAtNHdBdzJfeGViWldSVEFfVFk4ZHVIaEx5Y3BIMUhFdXIzeUZORTFZSEJsNjFiNDU3czEyRldJZ2RBTXBwMXkzZHI0ODJHb3VxOXQ3Y2RyQUZ3UVNHVGJIVk5yUVhzX21kcE5Uc0c1MnhxYnFNTkYzNjJRYmFRSURpU2hHcmNRaU4wMng5TDNpdEJad0o3NjFiRDRlb0RmYVh5c0k3blpPWU9BVWN0M2RpY3duZi1Rc0JTelR3TnpNNEE5VHc0a2hwdkctR3Zn?oc=5"
-      },
-      {
-        "date": "2026-12-08",
-        "publishedAt": "2026-12-08T08:00:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Come acquistare i biglietti del Barcellona per la Champions League 2026/27: calendario, prezzi e informazioni utili",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQa2FCdmMzRkg2U3huX0szUXFXSlRrbUFwQUEyc0pSQURMSWxLWktSc0pZWWVNdEdzcjdhNEp1N2hFZk1BaDhja1hySXptcG9LUldIbzdnSEZtd25MME5sODY0NkdDNGtfbm05ZzN2dHFwRF96MXF4dE1VTmxlV2hYOHpiX25xcURlQUN6QVhzOXdGc0xmVlIwS0U5aldWMUVYQTAzOWtlUGFZTUs2OGU0ZGtFSy1YUThhaWVYWXlIdU5YVUtYc2lUMDdrRDNrZ3ZycVozbWVQWEVwRUNYUHlXM1NiYUxETVRZbGZkVE5yVFBzR2RLSE1Eby14STNwTHI4b0ZvN1JhbVZCbloyeVEtMFFn?oc=5"
-      },
-      {
-        "date": "2026-12-08",
-        "publishedAt": "2026-12-08T08:00:00+00:00",
-        "publisher": "Goal.com",
-        "title": "Biglietti Espanyol-Barcellona: prezzi del derby, informazioni sulla partita e vendite dell’ultimo minuto",
-        "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxORDlKdk1WTzhJaVM1SUR5SGNVOWNyb1dLckZzMWhjOFdVaHJNRGJ1YzRjLWtFZVNfZG1xeDhRbjl0YzdVbm40RHNmUVFidU1nZnJheXlzcm9hd0VqenJLUDBHclY4eG81U3R2SlEtTjdySXVLZGtxUUxZeW1kUjZ5R3JDeDdWdENta2YtQnNQNExZSDd3UWI1VVBBQzB4ZkNTMFdMOFk2d3NjWWNBWmM0WHBQWU5yeGdnOUNKS25PZWRTNTN1UTJ4RnZoTTI0eFdjSDVqRXA2SHZicGxjWWFjREE1MG9KdThpeV9BeU4wMmdDYzM5TE80NGp1aTJ1S3JXSGI0?oc=5"
-      },
-      {
-        "date": "2026-12-08",
-        "publishedAt": "2026-12-08T06:33:27+00:00",
-        "publisher": "Goal.com",
-        "title": "Barcellona-Manchester City, anteprima Champions League: Barça alle prese con gli infortuni, City in difficoltà",
-        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPNDNUUnIyTXhkLThzS2NmX3NZLWYxa1FMb1Iwb3Q0RnI5UDFHSURaa0NvYXdOWGhOMXNzOHNMd2R3bzlseFlTZGVjOFJVWHMwQUVPd3BlLVU2eTVDTjVNMUxhWXVpbHh2QkdtRnZQbk13aWtYalpYbTh6TlNfajdOYTFDb0EzemloWDZKLWYtMnpDTDU3cjJieUtkdzg2aHlOXzZWaFFjZ2tWajNxalo3QzNPaWg0bElOYVdPUk9lUEtmbTN1dmcteVNiQ1pXVVpVUndncG83eEpOMXF5bC1oTnBHRlBLUXdERUpwdFpCZno?oc=5"
       }
     ],
-    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
+    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
   },
   "results": {
     "items": [
@@ -1272,7 +1279,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
+    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
   },
   "schedule": {
     "items": [
@@ -1622,11 +1629,182 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
+    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
   },
   "season": 2026,
   "stats": {
     "items": [
+      {
+        "away": "FC Barcelona",
+        "competition": "copa",
+        "date": "2026-12-15",
+        "goals": [
+          {
+            "minute": "7'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          },
+          {
+            "minute": "12'",
+            "ownGoal": false,
+            "player": "Karim Adeyemi"
+          },
+          {
+            "minute": "42'",
+            "ownGoal": false,
+            "player": "Gabriel Jesus"
+          }
+        ],
+        "home": "Real Zaragoza",
+        "id": "401938080",
+        "matchMinutes": 90,
+        "metrics": {
+          "accuratePasses": 622.0,
+          "corners": 5.0,
+          "fouls": 14.0,
+          "offsides": 8.0,
+          "possessionPct": 65.7,
+          "redCards": 1.0,
+          "shots": 9.0,
+          "shotsOnTarget": 6.0,
+          "yellowCards": 1.0
+        },
+        "players": [
+          {
+            "assists": 0,
+            "goals": 2,
+            "minutes": 90,
+            "player": "Gabriel Jesus",
+            "shirt": "9",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 1,
+            "minutes": 45,
+            "player": "Karim Adeyemi",
+            "shirt": "14",
+            "shots": 1
+          },
+          {
+            "assists": 3,
+            "goals": 0,
+            "minutes": 66,
+            "player": "João Cancelo",
+            "shirt": "2",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 45,
+            "player": "Anthony Gordon",
+            "shirt": "17",
+            "shots": 3
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 45,
+            "player": "Dani Olmo",
+            "shirt": "20",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Eric García",
+            "shirt": "24",
+            "shots": 1
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 83,
+            "player": "Alejandro Balde",
+            "shirt": "3",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 82,
+            "player": "Brian Fariñas",
+            "shirt": "4",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 7,
+            "player": "Fermín López",
+            "shirt": "7",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 74,
+            "player": "Gavi",
+            "shirt": "6",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 16,
+            "player": "Gerard Martín",
+            "shirt": "18",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Joan García",
+            "shirt": "1",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Jules Koundé",
+            "shirt": "23",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 90,
+            "player": "Marc Bernal",
+            "shirt": "22",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 45,
+            "player": "Orian Goren",
+            "shirt": "32",
+            "shots": 0
+          },
+          {
+            "assists": 0,
+            "goals": 0,
+            "minutes": 8,
+            "player": "Álex Campos",
+            "shirt": "41",
+            "shots": 0
+          }
+        ],
+        "score": [
+          0,
+          3
+        ],
+        "url": "https://www.espn.com/soccer/match/_/gameId/401938080"
+      },
       {
         "away": "FC Barcelona",
         "competition": "liga",
@@ -5837,6 +6015,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-15T05:25:47.358003+00:00"
+    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
   }
 }
