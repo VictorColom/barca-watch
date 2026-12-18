@@ -470,7 +470,7 @@
         "wins": 0
       }
     ],
-    "updatedAt": "2026-12-17T05:19:14.616223+00:00"
+    "updatedAt": "2026-12-18T05:19:04.304420+00:00"
   },
   "liga": {
     "items": [
@@ -755,10 +755,17 @@
         "zone": "relegation"
       }
     ],
-    "updatedAt": "2026-12-17T05:19:14.616223+00:00"
+    "updatedAt": "2026-12-18T05:19:04.304420+00:00"
   },
   "news": {
     "items": [
+      {
+        "date": "2026-12-17",
+        "publishedAt": "2026-12-17T14:25:55+00:00",
+        "publisher": "Goal.com",
+        "title": "Come acquistare i biglietti per Osasuna-Barcellona: prezzi, data della partita e vendite dell’ultimo minuto",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPQ2dLX1ExRWFDSk84S2FrdTFXSGtneEhPeFZGaWxmaFc1cW45MnQzWHkzelhJcy1KXzBYdGdYaWVieXNnRzhoYzJlV3VIQ1ZyMFpWUVo3SjdTU2owaWNSQWlmdFlWT1h0SE9tcjZBRUl5WGxGcHRRU29admw2eFlycjUzbXdYR2pPTjNvVGtDbGVMYnJyS1hLYmVySWh0QnZ4anRFNE5qZThfUmpJTVdIaUVkVmxJaHk0UEQ2VGFGOC10UndycjI3QUxfbHRoWDcyT1pLRmdKQVRmT2FXaHlmU0lBZG1tbDMtMjFUWERPSlV1eFVxWmpYQXVaTHJqS3dCc2p3T2c4VQ?oc=5"
+      },
       {
         "date": "2026-12-16",
         "publishedAt": "2026-12-16T16:15:56+00:00",
@@ -775,7 +782,7 @@
       },
       {
         "date": "2026-12-15",
-        "publishedAt": "2026-12-15T19:11:27+00:00",
+        "publishedAt": "2026-12-15T20:00:00+00:00",
         "publisher": "Goal.com",
         "title": "Real Saragozza-Barcellona in diretta oggi: chi trasmette la partita in TV e streaming?",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbmdPd180bFRoQXotNk5xTXJNaGtTcjRzQXJsNENJN3Y4Y1E0Y0h6emJVLTRTUlpDYWhhd1V2RlM2YkQ4TjVrektLRUQ4OTBUbWNkb0RLQURHdjFVT09KV0ZLbmdUYWFyY3drX0lRVzVqNEpFTUhxTjktTjkxNXBHWDRqa3dPN3ZKRGx1QkV1cmFMSmRwTGRuVmxTeVpJaENna3lWeExCZi1rOU02SUtqbmQ3dEFiamJQVTNrOV9qbG81UzZ1X2ZQemd2YmVOdFFEX1E?oc=5"
@@ -837,7 +844,7 @@
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOb1dXV0xPR3FTMThHSjEydm1Vc2YyZHVQQk1jOFhzN29RRWR4LVVQRF85bEV4VHNUdkRKOXdSV2tHZC14VUNYTlFOVW5sX3hzZFYxd1ZMRmdDQmJhUjJ5V0Fadnp3S2pTaFhhUGZnN3ZWN2IwN3FaS2s0Qk1ZQWNrQUZYc3hjMFFTRlJUSkgxOHBRempjWnhoTy13NlF0NDRYekktd3B4Vk9nMEFqQlgweER6QnI0NVkyWjNZM1ExNXdPblBtMXc?oc=5"
       }
     ],
-    "updatedAt": "2026-12-17T05:19:14.616223+00:00"
+    "updatedAt": "2026-12-18T05:19:04.304420+00:00"
   },
   "results": {
     "items": [
@@ -1279,7 +1286,7 @@
         "venue": "Martínez Valero"
       }
     ],
-    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
+    "updatedAt": "2026-12-18T05:19:04.304420+00:00"
   },
   "schedule": {
     "items": [
@@ -1323,7 +1330,7 @@
         "date": "2027-01-10",
         "home": "Osasuna",
         "id": "138467",
-        "kickoff": null,
+        "kickoff": "2027-01-10T20:00:00+00:00",
         "round": "Matchday 19",
         "url": "https://www.fcbarcelona.com/en/matches/138467/osasuna-fc-barcelona-la-liga-2026-2027",
         "venue": "El Sadar"
@@ -1629,7 +1636,7 @@
         "venue": "Estadio Coliseum"
       }
     ],
-    "updatedAt": "2026-12-16T05:19:15.207493+00:00"
+    "updatedAt": "2026-12-18T05:19:04.304420+00:00"
   },
   "season": 2026,
   "stats": {
@@ -6015,6 +6022,6 @@
         "url": "https://www.espn.com/soccer/match/_/gameId/401882913"
       }
     ],
-    "updatedAt": "2026-12-17T05:19:14.616223+00:00"
+    "updatedAt": "2026-12-18T05:19:04.304420+00:00"
   }
 }
